@@ -1,0 +1,53 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "00008020-001A39010285002E",
+        "deviceName" : "iPhone",
+        "exportedFileName" : "1661692A-01E9-434A-B029-332E62F79C5D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "T5 Full take, Thumb scroll alone_0_FC562BBC-8B02-4B40-AE84-4DC7709AA778.png",
+        "timestamp" : 1796031639.795
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "00008020-001A39010285002E",
+        "deviceName" : "iPhone",
+        "exportedFileName" : "D0A808D1-EB24-4BB8-AECE-4807CF05F4D6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "T4 Split take, Good distance alone_0_FAA74D00-C0C0-4CF0-B0FE-ACE26B3C2B80.png",
+        "timestamp" : 1796031633.171
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "00008020-001A39010285002E",
+        "deviceName" : "iPhone",
+        "exportedFileName" : "70CB1F5B-1A8F-4CFA-8B4D-F9A0210F2FB8.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "T3 the camera after the tips_0_9D005330-8BFC-4795-BBF9-325E305BDD58.png",
+        "timestamp" : 1796031618.518
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "00008020-001A39010285002E",
+        "deviceName" : "iPhone",
+        "exportedFileName" : "69C071B9-C44A-464E-899E-BD9E20FFF6AE.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "T2 Thumb scroll, 2 of 2_0_35E78259-F17F-413A-9010-379A496E1269.png",
+        "timestamp" : 1796031617.558
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "00008020-001A39010285002E",
+        "deviceName" : "iPhone",
+        "exportedFileName" : "D7BCFA14-96C5-40F8-8B5A-5F82F5DC4308.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "T1 Good distance, 1 of 2_0_6EC81164-BF5C-43FF-9852-51A95CB71AFC.png",
+        "timestamp" : 1796031614.4
+      }
+    ],
+    "testIdentifier" : "DeviceChecks/testTheRecordingTips()",
+    "testIdentifierURL" : "test://com.apple.xcode/Sayfie/SayfieUITests/DeviceChecks/testTheRecordingTips"
+  }
+]

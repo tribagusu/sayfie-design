@@ -1,0 +1,164 @@
+{
+  "pack": "rafie-series v1 (revision 1: A/B/C choices, no purple)",
+  "status": "design proposal for founder review; nothing approved, posted, sent or scheduled",
+  "generated": "2026-11-12",
+  "finalDeliverables": [
+    {
+      "path": "opening-frame.png",
+      "type": "image/png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "6e28fa2caf972f74c305150cf6c1b3b2e9c59b6030eef2b8c4455f9a9691aa2c",
+      "description": "Opening frame proposal, Sydney airport arrival (composition study)"
+    },
+    {
+      "path": "components-board.png",
+      "type": "image/png",
+      "width": 3480,
+      "height": 4171,
+      "sha256": "492f2b8d741d1a7fb19ca2d39cf78e869954c1130cba5952930e1c1a9e73bce1",
+      "description": "Reusable component board with states, rev 1 (A/B/C cards, no purple)"
+    },
+    {
+      "path": "you-decide-frame.png",
+      "type": "image/png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "6f15211861ec17b7cbb66d60dabab6834bf5a176d96222089ab994f5dad9d63d",
+      "description": "A/B/C choice overlay demo in scene: letter tile plus placeholder sentence, C = \"Other suggestion...\""
+    },
+    {
+      "path": "index.html",
+      "type": "text/html",
+      "description": "Self-contained editable review board and single source for all PNG exports; relative refs to assets/ and fonts/ only, no network"
+    },
+    {
+      "path": "design-notes.md",
+      "type": "text/markdown"
+    },
+    {
+      "path": "manifest.json",
+      "type": "application/json"
+    },
+    {
+      "path": "verification.md",
+      "type": "text/markdown"
+    }
+  ],
+  "editableSources": [
+    {
+      "path": "index.html",
+      "role": "UI, tokens, frame layout (HTML/CSS)"
+    },
+    {
+      "path": "src/scene/airport.swift",
+      "role": "Procedural 3D airport scene (SceneKit, real geometry)"
+    },
+    {
+      "path": "assets/airport-scene.scn",
+      "role": "Exported SceneKit scene file (the hall and carousel; Fie is not in it)"
+    },
+    {
+      "path": "src/tools/cutout.swift",
+      "role": "Matte and upscale of Fie from the concept sheet"
+    },
+    {
+      "path": "src/tools/hueguard.swift",
+      "role": "Palette pass on exported PNGs (1 px anti-alias fringes)"
+    },
+    {
+      "path": "src/tools/purplecheck.sh",
+      "role": "No-purple scan of PNGs, assets and source hexes"
+    },
+    {
+      "path": "src/tools/audit.sh",
+      "role": "DOM audit (fonts, safe area, clipping, Option text)"
+    }
+  ],
+  "exportScripts": [
+    {
+      "path": "src/tools/export.sh",
+      "command": "zsh src/tools/export.sh [--scene] [--scratch]"
+    },
+    {
+      "path": "src/scene/render.sh",
+      "command": "zsh src/scene/render.sh [--draft]"
+    },
+    {
+      "path": "src/tools/cutout.sh",
+      "command": "zsh src/tools/cutout.sh"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/plate-a-bg.png",
+      "width": 1080,
+      "height": 1920,
+      "note": "3D render, hall"
+    },
+    {
+      "path": "assets/plate-a-fg.png",
+      "width": 1080,
+      "height": 1920,
+      "note": "3D render, carousel with transparency"
+    },
+    {
+      "path": "assets/fie-cutout.png",
+      "width": 1040,
+      "height": 940,
+      "note": "Cutout of generated 2D concept art, NOT a 3D model"
+    },
+    {
+      "path": "fonts/BricolageGrotesque.ttf"
+    },
+    {
+      "path": "fonts/PlusJakartaSans.ttf"
+    },
+    {
+      "path": "fonts/OFL-BricolageGrotesque.txt"
+    },
+    {
+      "path": "fonts/OFL-PlusJakartaSans.txt"
+    }
+  ],
+  "checks": [
+    "checks/audit-opening.json",
+    "checks/audit-decide.json",
+    "checks/audit-decide-stress.json",
+    "checks/audit-components.json",
+    "checks/contrast.txt",
+    "checks/purple-scan.txt",
+    "checks/hueguard-log.txt",
+    "checks/phone/opening-frame-360x640.png",
+    "checks/phone/you-decide-frame-360x640.png",
+    "checks/phone/you-decide-stress-360x640.png"
+  ],
+  "previousVersions": "exports/previous/ (timestamped earlier exports, kept, not deliverables). Revision 0 (purple, two-choice) full copy: exports/previous/rev0-purple-AB-20261112-185509/",
+  "inputsReadOnly": [
+    "design/rafie-3d/concepts/rafie-character-sheet-v4.png",
+    "design/rafie-3d/v1/character-direction-update.md",
+    "marketing/say-it-next-story-bible.md",
+    "marketing/brand/brand.md"
+  ],
+  "safeArea": {
+    "top": 200,
+    "bottom": 320,
+    "left": 72,
+    "right": 160,
+    "frame": "1080x1920",
+    "guides": "review mode only"
+  },
+  "palette": {
+    "saffron": "#F0B449",
+    "ink": "#1A1300",
+    "navy": "#0A1A4A",
+    "cobalt": "#1B4FD8",
+    "teal": "#12B5B0",
+    "coral": "#FF6F59",
+    "mint": "#8BE5B5",
+    "sky": "#E4EEFF",
+    "navyInk": "#0C2270",
+    "paper": "#FFFCF5",
+    "purple": "none (scan: 0 purple-range pixels in final PNGs, hue 248 to 335)"
+  }
+}

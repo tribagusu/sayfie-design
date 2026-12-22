@@ -1,0 +1,3 @@
+91f1eb12f983d97fe5617f961b659b402a831e30a8896eb7f48cc8c17b3c9785  opening-frame.png
+c055e81e3a3fbf15eeacefd714978adbf690660fd4fbb87fae0b4373d59b93de  you-decide-frame.png
+1ae369108bcc80e3e9aacb5b4366d81cdc35abf620564914f7309a35bcbcf9e1  components-board.png

@@ -1,0 +1,142 @@
+[
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.backward",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "headphones",
+    "w" : 163,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "record.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 160,
+    "name" : "keyboard.chevron.compact.down",
+    "w" : 193,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "exclamationmark.triangle",
+    "w" : 159,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "clock.arrow.circlepath",
+    "w" : 154,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "clock",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 177,
+    "name" : "square.and.arrow.up",
+    "w" : 147,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 49,
+    "name" : "ellipsis",
+    "w" : 143,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "rectangle.split.3x1",
+    "w" : 180,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "star.fill",
+    "w" : 167,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "shift",
+    "w" : 161,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "delete.left",
+    "w" : 165,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "globe",
+    "w" : 150,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "mic",
+    "w" : 128,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "face.smiling",
+    "w" : 150,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

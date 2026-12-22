@@ -1,0 +1,3 @@
+shot-opening-frame.png: hue guard adjusted 966 of 2073600 pixels (0.0466%)
+shot-you-decide-frame.png: hue guard adjusted 963 of 2073600 pixels (0.0464%)
+shot-components-board.png: hue guard adjusted 20905 of 14515080 pixels (0.1440%)

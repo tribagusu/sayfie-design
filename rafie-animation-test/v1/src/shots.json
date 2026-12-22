@@ -1,0 +1,99 @@
+{
+ "_note": "Editable composition source for the three COMPOSITION STUDIES (not animation keyframes). Plates: existing environment-only renders from design/rafie-series/v1/assets (no character in them). Character layers: cutouts from ../references/native (source pixels, only scaled). Coordinates in output pixels (1080x1920). plate_window = x,y,w,h in plate pixels (9:16). caption_band = y range kept free of face/key detail for later captions (review guide only, nothing is written in the artwork).",
+ "plate_bg": "/Users/agent/biz/sayfie/design/rafie-series/v1/assets/plate-a-bg.png",
+ "plate_fg": "/Users/agent/biz/sayfie/design/rafie-series/v1/assets/plate-a-fg.png",
+ "shots": {
+  "shot1-establishing-arrivals": {
+   "plate_window": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "extra_blur": 0,
+   "warm_glow": {
+    "cx": 760,
+    "cy": 1420,
+    "r": 820,
+    "strength": 0.5
+   },
+   "cool_vignette": 0.5,
+   "fie": {
+    "file": "three-quarter-cutout-CHARCOAL-GLASSES-EDIT.png",
+    "scale": 1.0,
+    "feet_x": 640,
+    "feet_y": 1500
+   },
+   "contact_shadow": {
+    "w": 190,
+    "h": 34,
+    "opacity": 0.45
+   },
+   "use_fg": false,
+   "caption_band": [
+    1580,
+    1780
+   ]
+  },
+  "shot2-medium-notices-signage": {
+   "plate_window": [
+    216,
+    300,
+    864,
+    1536
+   ],
+   "extra_blur": 2,
+   "warm_glow": {
+    "cx": 620,
+    "cy": 900,
+    "r": 760,
+    "strength": 0.4
+   },
+   "cool_vignette": 0.5,
+   "fie": {
+    "file": "portrait-hero-cutout.png",
+    "scale": 1.8,
+    "left": -30,
+    "bottom": 1430
+   },
+   "use_fg": true,
+   "fg_window": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "caption_band": [
+    1520,
+    1760
+   ]
+  },
+  "shot3-closeup-thoughtful": {
+   "plate_window": [
+    324,
+    380,
+    648,
+    1152
+   ],
+   "extra_blur": 6,
+   "warm_glow": {
+    "cx": 760,
+    "cy": 1250,
+    "r": 800,
+    "strength": 0.42
+   },
+   "cool_vignette": 0.55,
+   "fie": {
+    "file": "expr-thinking-cutout.png",
+    "scale": 5.0,
+    "left": 40,
+    "bottom": 1990
+   },
+   "use_fg": false,
+   "caption_band": [
+    600,
+    860
+   ]
+  }
+ }
+}

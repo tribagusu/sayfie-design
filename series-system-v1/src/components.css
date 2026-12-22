@@ -1,0 +1,59 @@
+/* Rafie Series Design System v1 - the 6 essential overlay components (PROPOSED). Reused from design/rafie-series/v1 rev 1
+   (same shapes, colours and sizes), trimmed to what Episode 1 needs. Tokens live in tokens.css. */
+.d { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-stretch: 100%; }
+
+/* 1. DAY chip: saffron, number in its own ink tile so "DAY 12" does not break the chip */
+.chip-day { display: inline-flex; align-items: center; gap: 16px; height: 88px; padding: 0 22px 0 30px; border-radius: var(--radius-chip);
+  background: var(--saffron); color: var(--ink); box-shadow: 0 9px 0 var(--saffron-sh), var(--drop);
+  font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: var(--fs-chip); letter-spacing: .02em; white-space: nowrap; }
+.chip-day .num { display: inline-grid; place-items: center; min-width: 58px; height: 58px; padding: 0 12px; border-radius: 18px; background: var(--ink); color: var(--saffron); }
+
+/* 2. Location chip: cream pill, cobalt pin tile. Sits on the same row as the DAY chip */
+.chip-loc { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 30px 0 16px; border-radius: 38px; background: var(--cream); color: var(--ink);
+  box-shadow: 0 7px 0 var(--cream-sh), var(--drop); font-family: var(--font-body); font-weight: 700; font-size: var(--fs-label); white-space: nowrap; }
+.chip-loc svg { width: 46px; height: 46px; flex: none; }
+
+/* 3. Spoken caption: solid navy strip, white Jakarta 700 50 px, centred, max 2 lines, bottom of the text area.
+      Optional: the word being spoken in saffron (as in talking-sample-v4). Lines are pre-broken by the editor (.ln), never auto-wrapped to 3. */
+.speech { display: flex; flex-direction: column; align-items: center; width: fit-content; max-width: var(--col); padding: 22px 40px 24px; border-radius: var(--radius-strip);
+  background: rgba(10,26,74,.94); color: var(--white); box-shadow: 0 10px 0 var(--navy-sh), 0 24px 34px rgba(4,14,48,.45);
+  font-family: var(--font-body); font-weight: 700; font-size: var(--fs-speech); line-height: 1.26; text-align: center; }
+.speech .ln { display: block; white-space: nowrap; }
+.speech .on { color: var(--saffron); }
+
+/* 4. Thought cloud: pale sky fill, dotted cobalt edge, THINKING tag, Bricolage 600 46 px (different family, weight, colour and shape from speech),
+      dot tail toward the head. Upper text area, near the head, max 2 lines. */
+.thought { position: relative; display: inline-block; max-width: 640px; padding: 26px 44px 34px; border-radius: 84px; background: var(--sky); color: var(--navy-ink);
+  border: 7px dotted var(--cobalt); box-shadow: 0 10px 0 var(--sky-sh), 0 24px 30px rgba(4,12,52,.3);
+  font-family: var(--font-display); font-variation-settings: "opsz" 48; font-weight: 600; font-size: var(--fs-thought); line-height: 1.18; }
+.thought .tag { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; font: 800 var(--fs-label)/1 var(--font-body); letter-spacing: .04em; color: var(--cobalt); }
+.thought .tag svg { width: 46px; height: 32px; flex: none; }
+.thought .ln { display: block; white-space: nowrap; }
+.thought .dot { position: absolute; border-radius: 50%; background: var(--sky); border: 6px solid var(--cobalt); }
+/* tail toward bottom-left (head below-left of the cloud) */
+.thought.tail-bl .d1 { width: 46px; height: 46px; left: 90px; bottom: -64px; }
+.thought.tail-bl .d2 { width: 30px; height: 30px; left: 58px; bottom: -110px; }
+.thought.tail-bl .d3 { width: 20px; height: 20px; border-width: 5px; left: 36px; bottom: -142px; }
+
+/* 5. YOU DECIDE header: cobalt, with the three letter colours as a preview. No helper line, no rules, no deadline */
+.decide-head { display: flex; align-items: center; gap: 22px; width: var(--col); height: 144px; padding: 0 36px 0 40px; border-radius: 40px; background: var(--cobalt); color: var(--white);
+  box-shadow: 0 12px 0 var(--cobalt-sh), 0 26px 36px rgba(4,12,52,.4);
+  font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: var(--fs-display); line-height: 1; letter-spacing: -.005em; white-space: nowrap; }
+.decide-head .abc { display: inline-flex; gap: 8px; margin-left: auto; padding: 8px; border-radius: 26px; background: var(--ink); }   /* ink tray: keeps coral off cobalt (no mauve edge) */
+.decide-head .abc i { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; font: normal 800 40px var(--font-display); color: var(--ink); }
+.decide-head .abc i:nth-child(1) { background: var(--saffron); } .decide-head .abc i:nth-child(2) { background: var(--teal); } .decide-head .abc i:nth-child(3) { background: var(--coral); }
+
+/* 6. Choice card A / B / C: letter tile + sentence only (no "Option A" heading). All three identical size; C is a full card, not a footer or a button */
+.opt { display: flex; align-items: center; gap: 26px; width: var(--col); height: 192px; padding: 0 34px 0 30px; border-radius: var(--radius-card); color: var(--ink); }
+.opt .tile { flex: none; display: grid; place-items: center; width: 128px; height: 128px; border-radius: 34px; background: var(--ink);
+  font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 92px; line-height: 1; }
+.opt .tx { min-width: 0; flex: 1; }
+.opt .h { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: var(--fs-choice); line-height: 1.08; }
+.opt .p { margin-top: 6px; font-family: var(--font-body); font-weight: 700; font-size: var(--fs-choice-sub); line-height: 1.2; }
+.opt.a { background: var(--saffron); box-shadow: 0 12px 0 var(--saffron-sh), 0 26px 34px rgba(4,12,52,.36); } .opt.a .tile { color: var(--saffron); }
+.opt.b { background: var(--teal);    box-shadow: 0 12px 0 var(--teal-sh),    0 26px 34px rgba(4,12,52,.36); } .opt.b .tile { color: var(--teal); }
+.opt.c { background: var(--coral);   box-shadow: 0 12px 0 var(--coral-sh),   0 26px 34px rgba(4,12,52,.36); } .opt.c .tile { color: var(--coral); }
+
+/* Choice tray (layout helper): solid navy dock that holds the cards and hides the bust's flat lower crop */
+.tray { position: absolute; left: 0; right: 0; bottom: 0; background: var(--navy); border-radius: 56px 56px 0 0; box-shadow: 0 -18px 40px rgba(4,14,48,.45); }
+.tray::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; border-radius: 56px 56px 0 0; background: rgba(255,244,220,.22); }

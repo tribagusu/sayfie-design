@@ -1,0 +1,19 @@
+Contrast ratios (WCAG), rev 1 palette. Computed locally with a perl script on 2026-11-12.
+DAY chip ink on saffron: 10.0:1
+Choice A sentence ink on saffron: 10.0:1
+Choice B sentence ink on teal: 7.3:1
+Choice C sentence ink on coral: 6.7:1
+Letter tile A: saffron letter on ink: 10.0:1
+Letter tile B: teal letter on ink: 7.3:1
+Letter tile C: coral letter on ink: 6.7:1
+YOU DECIDE white on cobalt: 6.7:1
+Header helper line D6E4FF on cobalt: 5.2:1
+Subtitle white on navy: 16.7:1
+Thought text navy-ink on sky: 12.2:1
+Thought THINKS tag cobalt on sky: 5.7:1
+Language answer ink on mint: 12.3:1
+Location chip ink on paper: 18.0:1
+Result tag white on cobalt: 6.7:1
+Closed header D0DCF5 on 3A4C80: 6.0:1
+Comment flag 5C3D08 on FFE3A8: 7.9:1
+Chosen flag white on ink: 18.5:1

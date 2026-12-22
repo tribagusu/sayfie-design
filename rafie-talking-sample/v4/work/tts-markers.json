@@ -1,0 +1,168 @@
+{
+  "voice" : "com.apple.voice.super-compact.en-GB.Daniel",
+  "samples" : 206731,
+  "sampleRate" : 22050,
+  "markers" : [
+    {
+      "text" : "Okay.",
+      "sample" : 7717,
+      "type" : 1,
+      "phoneme" : "",
+      "phrase" : "Okay. I made it."
+    },
+    {
+      "sample" : 71021,
+      "phoneme" : "",
+      "type" : 1,
+      "text" : "I",
+      "phrase" : "Okay. I made it."
+    },
+    {
+      "phrase" : "Okay. I made it.",
+      "text" : " I made it.",
+      "phoneme" : "",
+      "type" : 2,
+      "sample" : 71021
+    },
+    {
+      "phoneme" : "",
+      "text" : "made",
+      "phrase" : "Okay. I made it.",
+      "sample" : 84925,
+      "type" : 1
+    },
+    {
+      "sample" : 104509,
+      "text" : "it.",
+      "phrase" : "Okay. I made it.",
+      "phoneme" : "",
+      "type" : 1
+    },
+    {
+      "phrase" : "Sydney!",
+      "text" : "Sydney!",
+      "type" : 1,
+      "phoneme" : "",
+      "sample" : 46342
+    },
+    {
+      "phrase" : "Hi, I'm Rafie, from Bali.",
+      "type" : 1,
+      "sample" : 69199,
+      "text" : "Hi,",
+      "phoneme" : ""
+    },
+    {
+      "sample" : 126415,
+      "text" : "I'm",
+      "phoneme" : "",
+      "phrase" : "Hi, I'm Rafie, from Bali.",
+      "type" : 1
+    },
+    {
+      "type" : 1,
+      "sample" : 141919,
+      "phoneme" : "",
+      "phrase" : "Hi, I'm Rafie, from Bali.",
+      "text" : "Rafie,"
+    },
+    {
+      "type" : 1,
+      "sample" : 203151,
+      "phrase" : "Hi, I'm Rafie, from Bali.",
+      "text" : "from",
+      "phoneme" : ""
+    },
+    {
+      "type" : 1,
+      "phrase" : "Hi, I'm Rafie, from Bali.",
+      "sample" : 218655,
+      "text" : "Bali.",
+      "phoneme" : ""
+    },
+    {
+      "phrase" : "I study I.T.",
+      "text" : "I",
+      "type" : 1,
+      "sample" : 125385,
+      "phoneme" : ""
+    },
+    {
+      "phoneme" : "",
+      "text" : "study",
+      "phrase" : "I study I.T.",
+      "sample" : 136057,
+      "type" : 1
+    },
+    {
+      "phrase" : "I study I.T.",
+      "type" : 1,
+      "phoneme" : "",
+      "text" : "I.T.",
+      "sample" : 170329
+    },
+    {
+      "text" : "And",
+      "sample" : 159540,
+      "phrase" : "And I have no idea where the bus is.",
+      "type" : 1,
+      "phoneme" : ""
+    },
+    {
+      "sample" : 173476,
+      "phrase" : "And I have no idea where the bus is.",
+      "text" : "I",
+      "type" : 1,
+      "phoneme" : ""
+    },
+    {
+      "text" : "have",
+      "sample" : 185716,
+      "type" : 1,
+      "phrase" : "And I have no idea where the bus is.",
+      "phoneme" : ""
+    },
+    {
+      "text" : "no",
+      "phrase" : "And I have no idea where the bus is.",
+      "sample" : 203668,
+      "phoneme" : "",
+      "type" : 1
+    },
+    {
+      "sample" : 216724,
+      "phrase" : "And I have no idea where the bus is.",
+      "type" : 1,
+      "text" : "idea",
+      "phoneme" : ""
+    },
+    {
+      "sample" : 248548,
+      "phoneme" : "",
+      "type" : 1,
+      "phrase" : "And I have no idea where the bus is.",
+      "text" : "where"
+    },
+    {
+      "text" : "the",
+      "type" : 1,
+      "sample" : 270580,
+      "phrase" : "And I have no idea where the bus is.",
+      "phoneme" : ""
+    },
+    {
+      "type" : 1,
+      "text" : "bus",
+      "phoneme" : "",
+      "phrase" : "And I have no idea where the bus is.",
+      "sample" : 279556
+    },
+    {
+      "text" : "is.",
+      "sample" : 303220,
+      "phrase" : "And I have no idea where the bus is.",
+      "phoneme" : "",
+      "type" : 1
+    }
+  ]
+}

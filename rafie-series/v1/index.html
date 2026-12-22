@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rafie series v1 - static visual development pack (review board)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  Rafie series v1: static design review board. One file is the single source for all three PNG exports.
+  Review mode: open this file in a browser. Export mode: index.html?export=opening | decide | components
+  Re-export everything: zsh src/tools/export.sh
+  No remote requests. Fonts and images load from ./fonts and ./assets (copied from local brand files).
+  Everything here is a design PROPOSAL. Wording is placeholder. Nothing is approved, posted or scheduled.
+-->
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/BricolageGrotesque.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-display: block; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans.ttf") format("truetype"); font-weight: 200 800; font-display: block; }
+
+/* ============ DESIGN TOKENS (edit here, or use the live controls in review mode) ============ */
+:root {
+  /* Sayfie fixed logo palette (do not change) */
+  --saffron: #F0B449;      /* logo tile, Day chip, Choice A */
+  --ink: #1A1300;          /* logo ink, text on saffron, teal, coral, mint; letter tiles */
+  --white: #FFFFFF;
+  /* Series palette, rev 1: no purple, violet or periwinkle anywhere. Saturated teal, cobalt, saffron, coral, navy, cream. */
+  --night: #0A1A4A;        /* deep navy: subtitle strip, choice tray, board */
+  --cobalt: #1B4FD8;       /* true cobalt blue: YOU DECIDE header, result tag, scene walls (hue about 222) */
+  --navy-ink: #0C2270;     /* text on the thought bubble */
+  --teal: #12B5B0;         /* Choice B */
+  --coral: #FF6F59;        /* Choice C (Other suggestion...) */
+  --mint: #8BE5B5;         /* Learn family: language answer card */
+  --sky: #E4EEFF;          /* inner thought bubble (pale cobalt tint) */
+  --paper: #FFFCF5;        /* brand raised paper: location chip, comment card */
+  /* tactile shadow colours (solid offset under each block) */
+  --saffron-sh: #B67A1B; --teal-sh: #0B7473; --coral-sh: #B33F2E; --mint-sh: #3A9F73; --cobalt-sh: #102F8C; --paper-sh: #B9B1A0; --sky-sh: #8EA8DE; --night-sh: #040E30;
+  /* type scale in px on a 1080 wide frame, multiplied by --ts */
+  --ts: 1;
+  --fs-display: 96px; --fs-choice: 50px; --fs-choice-sub: 38px; --fs-title: 58px; --fs-chip: 46px; --fs-sub: 50px; --fs-body: 40px; --fs-caption: 34px;
+  --fs-lab: 30px;      /* annotation text on the components board only, never inside a story frame */
+  --font-display: "Bricolage Grotesque", "Arial Black", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  /* safe area for essential text on 1080x1920 (review guides only) */
+  --safe-top: 200px; --safe-bottom: 320px; --safe-left: 72px; --safe-right: 160px;
+  --review-scale: 0.36;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: #061236; color: #fff; font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+.fs { font-size: calc(var(--s) * var(--ts)); }
+.d { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-stretch: 100%; }
+.b { font-family: var(--font-body); }
+
+/* ============ FRAME (1080 x 1920) ============ */
+.frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--night); transform-origin: 0 0; isolation: isolate; }
+.frame .layer { position: absolute; inset: 0; }
+.frame img.fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.guides { position: absolute; inset: 0; pointer-events: none; z-index: 90; display: none; }
+body.show-guides .guides { display: block; }
+.guides i { position: absolute; background: rgba(255,214,102,.30); }
+.guides .gt { left: 0; right: 0; top: 0; height: var(--safe-top); }
+.guides .gb { left: 0; right: 0; bottom: 0; height: var(--safe-bottom); }
+.guides .gl { left: 0; top: var(--safe-top); bottom: var(--safe-bottom); width: var(--safe-left); }
+.guides .gr { right: 0; top: var(--safe-top); bottom: var(--safe-bottom); width: var(--safe-right); }
+.guides b { position: absolute; left: 12px; font: 700 26px var(--font-body); color: #fff; background: rgba(110,70,0,.92); padding: 2px 10px; border-radius: 8px; }
+
+/* ============ COMPONENTS ============ */
+/* 1. Day / chapter chip */
+.chip-day { display: inline-flex; align-items: center; gap: 16px; height: 88px; padding: 0 22px 0 30px; border-radius: 26px; background: var(--saffron); color: var(--ink); box-shadow: 0 9px 0 var(--saffron-sh), 0 22px 30px rgba(4,12,52,.38); font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-chip) * var(--ts)); letter-spacing: .02em; white-space: nowrap; }
+.chip-day .num { display: inline-grid; place-items: center; min-width: 58px; height: 58px; padding: 0 12px; border-radius: 18px; background: var(--ink); color: var(--saffron); font-size: calc(var(--fs-chip) * var(--ts)); }
+.chip-day.chapter { background: var(--teal); box-shadow: 0 9px 0 var(--teal-sh), 0 22px 30px rgba(4,12,52,.38); }
+.chip-day.chapter .num { color: var(--teal); }
+.chip-day.quiet { background: rgba(10,26,74,.86); color: #fff; box-shadow: 0 9px 0 var(--night-sh); }
+.chip-day.quiet .num { background: var(--saffron); color: var(--ink); }
+/* 2. Location chip */
+.chip-loc { display: inline-flex; align-items: center; gap: 14px; height: 76px; padding: 0 28px 0 18px; border-radius: 38px; background: var(--paper); color: var(--ink); box-shadow: 0 7px 0 var(--paper-sh), 0 20px 28px rgba(4,12,52,.34); font-family: var(--font-body); font-weight: 700; font-size: calc(var(--fs-caption) * var(--ts)); white-space: nowrap; }
+.chip-loc svg { width: 44px; height: 44px; flex: none; }
+.chip-loc.compact { padding-right: 22px; }
+.chip-loc.dark { background: rgba(10,26,74,.86); color: #fff; box-shadow: 0 7px 0 var(--night-sh); }
+/* 3. YOU DECIDE header (compact in frames; the helper line is optional and shown in the lab) */
+.decide-head { width: 848px; border-radius: 40px; background: var(--cobalt); color: #fff; padding: 24px 36px 28px 40px; box-shadow: 0 12px 0 var(--cobalt-sh), 0 26px 36px rgba(4,12,52,.4); position: relative; }
+.decide-head .t { display: flex; align-items: center; gap: 22px; font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-display) * var(--ts)); line-height: .95; letter-spacing: -.005em; }
+.decide-head .abc { display: inline-flex; gap: 8px; margin-left: auto; }
+.decide-head .abc i { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; font: 800 40px var(--font-display); font-style: normal; color: var(--ink); }
+.decide-head .abc i:nth-child(1) { background: var(--saffron); }
+.decide-head .abc i:nth-child(2) { background: var(--teal); }
+.decide-head .abc i:nth-child(3) { background: var(--coral); }
+.decide-head .s { margin-top: 12px; font-weight: 600; font-size: calc(var(--fs-caption) * var(--ts)); color: #D6E4FF; line-height: 1.25; }
+.decide-head.closed { background: #3A4C80; box-shadow: 0 12px 0 #1B2756, 0 26px 36px rgba(4,12,52,.4); }
+.decide-head.closed .s { color: #D0DCF5; }
+.decide-head.closed .abc i { opacity: .5; }
+/* 4. Choice cards A / B / C. Letter tile + the choice sentence only. No "Option A" heading: the tile already says which one it is.
+      All three cards are the same size and weight. C is a real card (coral), not a platform button: no chevron, no pill, no tap cue. */
+.opt { display: flex; align-items: center; gap: 26px; width: 848px; min-height: 192px; padding: 14px 34px 14px 30px; border-radius: 44px; color: var(--ink); position: relative; }
+.opt .tile { flex: none; display: grid; place-items: center; width: 128px; height: 128px; border-radius: 34px; background: var(--ink); font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 92px; line-height: 1; }
+.opt .tx { min-width: 0; flex: 1; }
+.opt .tx .h { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-choice) * var(--ts)); line-height: 1.08; }
+
+.opt .tx .p { margin-top: 6px; font-weight: 700; font-size: calc(var(--fs-choice-sub) * var(--ts)); line-height: 1.2; }
+.opt.a { background: var(--saffron); box-shadow: 0 12px 0 var(--saffron-sh), 0 26px 34px rgba(4,12,52,.36); }
+.opt.a .tile { color: var(--saffron); }
+.opt.b { background: var(--teal); box-shadow: 0 12px 0 var(--teal-sh), 0 26px 34px rgba(4,12,52,.36); }
+.opt.b .tile { color: var(--teal); }
+.opt.c { background: var(--coral); box-shadow: 0 12px 0 var(--coral-sh), 0 26px 34px rgba(4,12,52,.36); }
+.opt.c .tile { color: var(--coral); }
+.opt .flag { position: absolute; right: 22px; top: -26px; display: none; align-items: center; gap: 10px; height: 52px; padding: 0 20px 0 14px; border-radius: 26px; background: var(--ink); color: #fff; font-weight: 800; font-size: 32px; white-space: nowrap; }
+.opt .flag svg { width: 30px; height: 30px; }
+.opt.picked { outline: 10px solid #fff; outline-offset: 4px; }
+.opt.picked .flag { display: inline-flex; }
+.opt.dim { filter: saturate(.35) brightness(.78); box-shadow: 0 6px 0 rgba(4,14,48,.55); }
+/* choice tray: solid dock that holds the cards and hides the cutout's flat lower edge */
+.tray { position: absolute; left: 0; right: 0; bottom: 0; background: var(--night); border-radius: 56px 56px 0 0; box-shadow: 0 -18px 40px rgba(4,14,48,.45); }
+.tray::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; border-radius: 56px 56px 0 0; background: rgba(255,244,220,.22); }
+/* soft contact shadow on Fie only (masked by his own cutout) so the flat crop sinks behind the foreground edge. It is shading, not body geometry. */
+.fie-shade { position: absolute; background: linear-gradient(to bottom, rgba(4,14,48,0) var(--sh0), rgba(4,14,48,.82) var(--sh1)); -webkit-mask-image: url("assets/fie-cutout.png"); -webkit-mask-size: 100% 100%; mask-image: url("assets/fie-cutout.png"); mask-size: 100% 100%; pointer-events: none; }
+/* 5. Inner thought bubble (cloud, dotted edge, pale cobalt tint, tail made of dots) */
+.thought { position: relative; display: inline-block; max-width: 640px; padding: 34px 44px 38px; border-radius: 80px; background: var(--sky); color: var(--navy-ink); border: 7px dotted var(--cobalt); box-shadow: 0 10px 0 var(--sky-sh), 0 24px 30px rgba(4,12,52,.3); font-family: var(--font-display); font-variation-settings: "opsz" 48; font-weight: 600; font-size: calc(var(--fs-sub) * var(--ts) * .92); line-height: 1.18; }
+.thought .mark { display: block; margin-bottom: 8px; font: 800 calc(var(--fs-caption) * var(--ts) * .88) var(--font-body); letter-spacing: .02em; color: var(--cobalt); }
+.thought .dot { position: absolute; border-radius: 50%; background: var(--sky); border: 6px solid var(--cobalt); }
+.thought .d1 { width: 46px; height: 46px; left: 66px; bottom: -66px; }
+.thought .d2 { width: 28px; height: 28px; left: 38px; bottom: -112px; }
+.thought .d3 { width: 20px; height: 20px; border-width: 5px; left: 20px; bottom: -142px; }
+/* 6. Spoken subtitle strip (max 2 lines) */
+.sub { width: 848px; padding: 24px 40px 26px; border-radius: 32px; background: rgba(10,26,74,.94); color: #fff; box-shadow: 0 10px 0 var(--night-sh), 0 24px 34px rgba(4,14,48,.45); font-weight: 700; font-size: calc(var(--fs-sub) * var(--ts)); line-height: 1.26; max-height: calc(var(--fs-sub) * var(--ts) * 1.26 * 2 + 50px); overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.sub .ln { display: block; white-space: nowrap; overflow: hidden; text-overflow: clip; }
+/* 7. Quick language answer card (Learn family: mint, ticket notches, no letter tile) */
+.reveal { position: relative; width: 848px; padding: 30px 40px 34px 52px; border-radius: 28px; background: var(--mint); color: var(--ink); box-shadow: 0 12px 0 var(--mint-sh), 0 26px 34px rgba(4,12,52,.36); }
+.reveal::before, .reveal::after { content: ""; position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; background: var(--night); }
+.reveal::before { left: -22px; } .reveal::after { right: -22px; }
+.reveal .k { display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 18px; border-radius: 24px; background: var(--ink); color: var(--mint); font-weight: 800; font-size: 32px; }
+.reveal .ph { margin-top: 14px; font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-title) * var(--ts) * 1.1); line-height: 1.02; }
+.reveal .mn { margin-top: 10px; font-weight: 600; font-size: calc(var(--fs-caption) * var(--ts)); line-height: 1.25; }
+.reveal.hidden .ph { color: transparent; background: repeating-linear-gradient(90deg, rgba(26,19,0,.85) 0 220px, transparent 220px 240px); height: 22px; border-radius: 11px; margin-top: 34px; width: 560px; }
+.reveal.hidden .mn { opacity: .75; }
+/* vote result tag (Decide family): same family as A/B cards, never mint */
+.result { display: inline-flex; align-items: center; gap: 18px; height: 96px; padding: 0 34px 0 18px; border-radius: 48px; background: var(--cobalt); color: #fff; box-shadow: 0 9px 0 var(--cobalt-sh), 0 22px 30px rgba(4,12,52,.38); font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-chip) * var(--ts)); white-space: nowrap; }
+.result i { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 22px; background: var(--saffron); color: var(--ink); font-style: normal; font-size: 44px; }
+/* 8. Viewer comment attribution card */
+.comment { position: relative; width: 848px; padding: 30px 38px 30px 38px; border-radius: 36px; background: var(--paper); color: var(--ink); box-shadow: 0 12px 0 var(--paper-sh), 0 26px 34px rgba(4,12,52,.36); }
+.comment .flagrow { display: flex; align-items: center; gap: 14px; }
+.comment .ph { display: inline-flex; align-items: center; height: 54px; padding: 0 20px; border-radius: 27px; background: #FFE3A8; border: 3px dashed #8A5D12; font-weight: 800; font-size: 32px; color: #5C3D08; white-space: nowrap; }
+.comment .who { display: flex; align-items: center; gap: 22px; margin-top: 22px; }
+.comment .av { flex: none; width: 84px; height: 84px; border-radius: 50%; background: #E6DCC6; display: grid; place-items: center; }
+.comment .av svg { width: 52px; height: 52px; }
+.comment .nm { font-weight: 800; font-size: calc(var(--fs-body) * var(--ts)); line-height: 1.1; }
+.comment .nm small { display: block; margin-top: 6px; font-weight: 600; font-size: 32px; color: #6B5F43; }
+.comment .tx { margin-top: 18px; font-weight: 600; font-size: calc(var(--fs-body) * var(--ts)); line-height: 1.28; }
+.comment .ft { margin-top: 18px; padding-top: 16px; border-top: 3px solid #E4DECE; font-weight: 700; font-size: 32px; color: #6B5F43; }
+/* 9. Continuation marker */
+.cont { display: inline-flex; align-items: center; gap: 20px; height: 96px; padding: 0 22px 0 38px; border-radius: 48px; background: var(--night); color: #fff; box-shadow: 0 9px 0 var(--night-sh), 0 22px 30px rgba(4,14,48,.4); border: 5px solid var(--saffron); font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: calc(var(--fs-chip) * var(--ts) * .92); white-space: nowrap; }
+.cont .chev { display: inline-flex; gap: 0; }
+.cont .chev svg { width: 40px; height: 52px; margin-left: -10px; }
+.cont .go { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: var(--saffron); }
+.cont.resolved { border-color: var(--mint); }
+.cont.resolved .go { background: var(--mint); }
+
+.grain { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"); opacity: .22; mix-blend-mode: overlay; pointer-events: none; }
+/* ============ OPENING FRAME ============ */
+#opening .plate { filter: none; }
+#opening .fie { position: absolute; left: -120px; top: 540px; width: 1190px; height: auto; filter: drop-shadow(0 0 28px rgba(20,100,210,.45)); }
+#opening .fie-shade { left: -120px; top: 540px; width: 1190px; height: 1075px; --sh0: 540px; --sh1: 850px; }
+#opening .rimglow { background: radial-gradient(ellipse 520px 560px at 470px 860px, rgba(255,190,100,.16), rgba(255,190,100,0) 70%); }
+#opening .scrim-bottom { background: linear-gradient(to bottom, rgba(10,26,74,0) 0%, rgba(10,26,74,0) 62%, rgba(10,26,74,.72) 100%); }
+#opening .scrim-top { background: linear-gradient(to bottom, rgba(10,26,74,.55) 0%, rgba(10,26,74,0) 22%); }
+#opening .meta { position: absolute; left: var(--safe-left); top: 214px; display: flex; align-items: center; gap: 22px; }
+#opening .subtitle { position: absolute; left: var(--safe-left); bottom: 344px; }
+
+/* ============ CHOICE FRAME ============ */
+/* Layout budget (1080 x 1920): header 200 to 348, Fie's face and neck 366 to 908, tray 908 to 1920, three cards 960 to 1580 (inside the 1600 limit).
+   The cards are 192 px tall so a real choice sentence of up to three lines at 50 px still fits without shrinking type. */
+#decide .fie { position: absolute; left: -64px; top: 352px; width: 940px; height: auto; filter: drop-shadow(0 0 26px rgba(20,100,210,.45)); }
+#decide .fie-shade { left: -64px; top: 352px; width: 940px; height: 850px; --sh0: 330px; --sh1: 556px; }
+#decide .veil { background: rgba(10,26,74,.14); }
+#decide .plate { transform: translateY(-110px); }
+#decide .head { position: absolute; left: var(--safe-left); top: 200px; }
+#decide .tray { top: 908px; padding: 52px 0 0 var(--safe-left); display: flex; flex-direction: column; gap: 22px; }
+
+/* ============ COMPONENTS BOARD (2400 px wide) ============ */
+.board { width: 3480px; min-height: 4171px; background: var(--night); color: #fff; padding: 60px 60px 60px; position: relative; overflow: hidden; transform-origin: 0 0; }
+.board h1 { margin: 0; font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 84px; line-height: 1; }
+.board .lede { margin: 14px 0 0; font-weight: 600; font-size: 34px; color: #C6D6FF; max-width: 1700px; line-height: 1.3; }
+.board .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 44px; margin-top: 40px; align-items: start; }
+.board .col { display: flex; flex-direction: column; gap: 44px; }
+.panel { border-radius: 40px; background: #102766; padding: 34px 38px 40px; }
+.panel .ph { display: flex; align-items: baseline; gap: 20px; }
+.panel .ph h2 { margin: 0; font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 48px; line-height: 1.05; }
+.panel .ph span { font-weight: 700; font-size: var(--fs-lab); color: var(--mint); }
+.panel .note { margin: 10px 0 0; font-weight: 500; font-size: var(--fs-lab); line-height: 1.35; color: #C6D6FF; max-width: 980px; }
+.stage { margin-top: 26px; border-radius: 28px; padding: 40px 40px 46px; position: relative; background: #1D4BB8 url("assets/plate-a-bg.png") 30% 60% / 1500px auto; overflow: hidden; }
+.stage::before { content: ""; position: absolute; inset: 0; background: rgba(10,26,74,.38); }
+.stage > * { position: relative; }
+.stage .lab { display: block; margin: 0 0 14px; font-weight: 800; font-size: var(--fs-lab); color: #fff; text-shadow: 0 2px 0 rgba(4,14,48,.6); }
+.stage .row { display: flex; gap: 40px; flex-wrap: wrap; align-items: flex-end; }
+.stage .item + .item { margin-top: 44px; }
+.stage .item .lab::before { content: ""; }
+.stage.flat { background: #17408F; }
+.stage.flat::before { display: none; }
+.stage.cutbg { background: #0F2E7A; }
+.stage.cutbg::before { display: none; }
+.usage { margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
+.usage i { font-style: normal; font-weight: 700; font-size: 28px; padding: 6px 16px; border-radius: 18px; background: rgba(255,255,255,.12); }
+.usage i.on { background: var(--saffron); color: var(--ink); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: start; }
+.pair .reveal, .pair .comment { width: 100%; }
+.dont { margin-top: 20px; font-weight: 700; font-size: var(--fs-lab); color: #FFB59E; }
+
+/* ============ REVIEW SHELL ============ */
+.shell { max-width: 1760px; margin: 0 auto; padding: 28px 32px 120px; }
+.shell h1.title { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 44px; margin: 0; }
+.shell .sub-title { margin: 6px 0 0; font-size: 18px; color: #C6D6FF; max-width: 900px; line-height: 1.45; }
+.banner { margin: 18px 0; padding: 14px 18px; border-radius: 14px; background: #17408F; font-size: 16px; line-height: 1.5; max-width: 1100px; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; padding: 16px 18px; border-radius: 16px; background: #0C2160; margin: 18px 0 8px; position: sticky; top: 0; z-index: 200; }
+.controls label { font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+.controls input[type=color] { width: 40px; height: 30px; border: 0; padding: 0; background: none; cursor: pointer; }
+.controls input[type=range] { width: 130px; }
+.controls button { font: 700 14px var(--font-body); border: 0; border-radius: 10px; padding: 8px 12px; background: var(--saffron); color: var(--ink); cursor: pointer; }
+.row-review { display: flex; gap: 36px; flex-wrap: wrap; align-items: flex-start; margin-top: 28px; }
+.fig { flex: none; }
+.fig figcaption { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: #C6D6FF; max-width: 420px; }
+.fig .stagebox { overflow: hidden; border-radius: 18px; box-shadow: 0 0 0 2px rgba(255,255,255,.14); }
+h2.sec { font-family: var(--font-display); font-variation-settings: "opsz" 96; font-weight: 800; font-size: 30px; margin: 46px 0 0; }
+.phone { display: inline-block; margin-left: 12px; }
+a { color: var(--saffron); }
+.token-list { font-size: 14px; line-height: 1.6; color: #C6D6FF; }
+
+/* ============ EXPORT MODE: only the requested artboard, native size, no guides ============ */
+body.export { background: #000; overflow: hidden; }
+body.export .shell > :not(.row-review) { display: none !important; }
+body.export .row-review { margin: 0; display: block; gap: 0; }
+body.export .shell { max-width: none; padding: 0; margin: 0; }
+body.export .export-target { display: block !important; margin: 0; padding: 0; }
+body.export .stagebox { width: auto !important; height: auto !important; overflow: visible !important; border-radius: 0; box-shadow: none; }
+body.export .frame, body.export .board { transform: none !important; }
+body.export .fig figcaption, body.export .row-review > :not(.export-target) { display: none !important; }
+.export-target { display: block; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <h1 class="title">Rafie series v1, revision 1: static visual development pack</h1>
+  <p class="sub-title">Design review board for the founder. Portrait 9:16 story frames with audience-choice overlays. Still images only: no episode script, no animation, nothing approved, posted or scheduled. Revision 1 applies the founder feedback: three choices (A, B, C), no "Option A / Option B" headings, and no purple anywhere.</p>
+  <div class="banner">
+    <b>How the art is made.</b> Environment: original 3D scene built from real geometry, materials, lights and cameras in Apple SceneKit (<code>src/scene/airport.swift</code>, scene file <code>assets/airport-scene.scn</code>), rendered locally. Fie: a flat cutout of the generated concept art (<code>rafie-character-sheet-v4.png</code>), which is an image, <b>not a 3D model</b>. He is composited into the 3D plate, so this is a composition study. Final scene art with a real Fie model is pending. A soft contact shadow on his lower edge is shading only, it does not add body. Story wording in the frames is placeholder.
+  </div>
+  <div class="controls" id="controls">
+    <strong>Controls</strong>
+    <label><input type="checkbox" id="c-guides"> Safe-area guides</label>
+    <label><input type="checkbox" id="c-phone"> Phone-scale preview</label>
+    <label><input type="checkbox" id="c-stress"> Long-sentence stress test</label>
+    <label>Type scale <input type="range" id="c-ts" min="0.8" max="1.3" step="0.02" value="1"><output id="o-ts">1.00</output></label>
+    <label>Saffron (A) <input type="color" id="k-saffron" data-token="--saffron" value="#F0B449"></label>
+    <label>Teal (B) <input type="color" id="k-teal" data-token="--teal" value="#12B5B0"></label>
+    <label>Coral (C) <input type="color" id="k-coral" data-token="--coral" value="#FF6F59"></label>
+    <label>Cobalt <input type="color" id="k-cobalt" data-token="--cobalt" value="#1B4FD8"></label>
+    <label>Navy <input type="color" id="k-night" data-token="--night" value="#0A1A4A"></label>
+    <label>Learn mint <input type="color" id="k-mint" data-token="--mint" value="#8BE5B5"></label>
+    <button id="c-reset">Reset tokens</button>
+  </div>
+  <div class="token-list">Saffron and ink are the fixed Sayfie logo colours: changing them here is for what-if review only. All other tokens are series proposals. The colour pickers are for what-if review: pick purple and you will get purple, the exported PNGs use the defaults. Full table in <a href="design-notes.md">design-notes.md</a>.</div>
+
+  <h2 class="sec">1. Opening frame proposal: Sydney airport arrival (1080 x 1920)</h2>
+  <div class="row-review">
+    <figure class="fig export-target" data-export="opening" style="margin:0">
+      <div class="stagebox" data-w="1080" data-h="1920">
+      <div class="frame" id="opening">
+        <img class="fill plate" src="assets/plate-a-bg.png" alt="">
+        <div class="layer rimglow"></div>
+        <img class="fie" src="assets/fie-cutout.png" alt="Fie, from the generated concept art, composited">
+        <div class="fie-shade"></div>
+        <img class="fill" src="assets/plate-a-fg.png" alt="">
+        <div class="layer grain"></div>
+        <div class="layer scrim-top"></div>
+        <div class="layer scrim-bottom"></div>
+        <div class="meta">
+          <span class="chip-day" data-essential><span class="t">DAY</span><span class="num">1</span></span>
+          <span class="chip-loc" data-essential><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1B4FD8"/><path d="M22 10c-5.5 0-9 4-9 8.8 0 6.2 9 15.2 9 15.2s9-9 9-15.2C31 14 27.500 10 22 10zm0 12a3.600 3.600 0 110-7.200 3.600 3.600 0 010 7.200z" fill="#fff"/></svg><span class="t">Sydney, arrivals</span></span>
+        </div>
+        <div class="subtitle sub" data-essential data-lines="2"><span class="ln">Subtitle placeholder, first line</span><span class="ln">Second line, two lines at most</span></div>
+        <div class="guides"><i class="gt"></i><i class="gb"></i><i class="gl"></i><i class="gr"></i><b style="top:8px">top 200</b><b style="bottom:8px">bottom 320</b></div>
+      </div>
+      </div>
+      <figcaption>Opening frame. Components used: Day chip, location chip, spoken subtitle strip. No vote UI here on purpose. Dominant Fie, 3D environment depth (window, aircraft, sign with suitcase and arrow pictograms), carousel in front hides the cutout's lower edge, with a soft contact shadow on his lower hoodie so the crop line is less harsh. Not an approved opening plot.</figcaption>
+    </figure>
+
+    <figure class="fig export-target" data-export="decide" style="margin:0">
+      <div class="stagebox" data-w="1080" data-h="1920">
+      <div class="frame" id="decide">
+        <img class="fill plate" src="assets/plate-a-bg.png" alt="">
+        <div class="layer veil"></div>
+        <img class="fie" src="assets/fie-cutout.png" alt="Fie, from the generated concept art, composited">
+        <div class="fie-shade"></div>
+        <div class="layer grain"></div>
+        <div class="head"><div class="decide-head" data-essential><div class="t"><span>YOU DECIDE</span><span class="abc"><i>A</i><i>B</i><i>C</i></span></div></div></div>
+        <div class="tray">
+          <div class="opt a" data-essential><div class="tile">A</div><div class="tx"><div class="h" data-long="Placeholder: a longer sentence for choice A that takes three lines.">Placeholder: first choice sentence goes here.</div></div></div>
+          <div class="opt b" data-essential><div class="tile">B</div><div class="tx"><div class="h" data-long="Placeholder: a longer sentence for choice B that takes three lines.">Placeholder: second choice sentence goes here.</div></div></div>
+          <div class="opt c" data-essential><div class="tile">C</div><div class="tx"><div class="h">Other suggestion...</div><div class="p">Tell Fie in the comments.</div></div></div>
+        </div>
+        <div class="guides"><i class="gt"></i><i class="gb"></i><i class="gl"></i><i class="gr"></i><b style="top:8px">top 200</b><b style="bottom:8px">bottom 320</b></div>
+      </div>
+      </div>
+      <figcaption>Choice frame demo. Components used: YOU DECIDE header, then A, B and C cards inside a solid choice tray. Each card is a letter tile plus its sentence, no "Option" heading. A and B use marked placeholder sentences, C is "Other suggestion..." with a short instruction. Fie's face area (about y 366 to 830) has no overlay. All three cards end at y 1580, above the bottom 320 px reserve. Not a finished narrative.</figcaption>
+    </figure>
+  </div>
+
+  <h2 class="sec">2. Component lab (board at native 1080-frame component size)</h2>
+  <div class="row-review">
+  <figure class="fig export-target" data-export="components" style="margin:0">
+  <div class="stagebox" data-w="3480" data-h="4171">
+  <div class="board" id="components">
+    <h1>Rafie series components</h1>
+    <p class="lede">Reusable pieces for Decide / Learn story frames. Solid fills, tactile offset shadows, strong type. Sizes shown are real pixels on a 1080 x 1920 frame. All wording is placeholder. Two families: Decide (cobalt header, saffron A, teal B, coral C) and Learn (mint). No purple anywhere.</p>
+    <div class="cols"><div class="col"><section class="panel">
+          <div class="ph"><h2>Day and chapter chip</h2><span>opening frame</span></div>
+          <p class="note">Story-clock label. Number sits in its own tile so it grows to DAY 12 without breaking. Do not use for the real publication date.</p>
+          <div class="stage"><div class="row">
+            <div><span class="lab">Default</span><span class="chip-day"><span class="t">DAY</span><span class="num">1</span></span></div>
+            <div><span class="lab">Longer number</span><span class="chip-day"><span class="t">DAY</span><span class="num">12</span></span></div>
+            <div><span class="lab">Chapter variant</span><span class="chip-day chapter"><span class="t">CHAPTER</span><span class="num">1</span></span></div>
+            <div><span class="lab">Quiet (on bright scenes)</span><span class="chip-day quiet"><span class="t">DAY</span><span class="num">1</span></span></div>
+          </div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>Location chip</h2><span>opening frame</span></div>
+          <p class="note">Sits beside the Day chip. Paper fill echoes the brand's raised paper, pin tile uses scene cobalt. Place names are placeholders, no airline or venue marks.</p>
+          <div class="stage"><div class="row">
+            <div><span class="lab">Default</span><span class="chip-loc"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1B4FD8"/><path d="M22 10c-5.5 0-9 4-9 8.8 0 6.2 9 15.2 9 15.2s9-9 9-15.2C31 14 27.500 10 22 10zm0 12a3.600 3.600 0 110-7.200 3.600 3.600 0 010 7.200z" fill="#fff"/></svg><span class="t">Sydney, arrivals</span></span></div>
+            <div><span class="lab">Compact</span><span class="chip-loc compact"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#1B4FD8"/><path d="M22 10c-5.5 0-9 4-9 8.8 0 6.2 9 15.2 9 15.2s9-9 9-15.2C31 14 27.500 10 22 10zm0 12a3.600 3.600 0 110-7.200 3.600 3.600 0 010 7.200z" fill="#fff"/></svg><span class="t">Sydney</span></span></div>
+            <div><span class="lab">Dark (bright scenes)</span><span class="chip-loc dark"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#F0B449"/><path d="M22 10c-5.5 0-9 4-9 8.8 0 6.2 9 15.2 9 15.2s9-9 9-15.2C31 14 27.500 10 22 10zm0 12a3.600 3.600 0 110-7.200 3.600 3.600 0 010 7.200z" fill="#1A1300"/></svg><span class="t">Location placeholder</span></span></div>
+          </div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>YOU DECIDE header</h2><span>choice frame</span></div>
+          <p class="note">Story-vote header in true cobalt blue. The three small tiles preview the card colours and letters: A saffron, B teal, C coral. The frame uses the compact version. The helper line is optional and is a placeholder: voting rules are not approved, so the header makes no promise about how a choice is counted.</p>
+          <div class="stage"><div class="item"><span class="lab">Compact (used in the choice frame)</span><div class="decide-head"><div class="t"><span>YOU DECIDE</span><span class="abc"><i>A</i><i>B</i><i>C</i></span></div></div></div>
+          <div class="item"><span class="lab">With optional helper line</span><div class="decide-head"><div class="t"><span>YOU DECIDE</span><span class="abc"><i>A</i><i>B</i><i>C</i></span></div><div class="s">A, B or C? Placeholder wording.</div></div></div>
+          <div class="item"><span class="lab">Closed (placeholder state)</span><div class="decide-head closed"><div class="t"><span>YOU DECIDE</span><span class="abc"><i>A</i><i>B</i><i>C</i></span></div><div class="s">Choice closed. Placeholder wording.</div></div></div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>Continuation marker</h2><span>end of part</span></div>
+          <p class="note">Closes a part. Saffron outline on navy for an open question, mint outline when the part resolves the previous one. Wording is a placeholder and makes no promise about timing.</p>
+          <div class="stage"><div class="row">
+            <div><span class="lab">Story continues</span><span class="cont">Story continues<span class="go"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 5l10 10-10 10" stroke="#1A1300" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+            <div><span class="lab">Resolves previous part</span><span class="cont resolved">Part 2 placeholder<span class="go"><svg width="30" height="30" viewBox="0 0 30 30"><path d="M6 16l6 6 12-13" stroke="#1A1300" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
+          </div></div>
+        </section></div>
+      <div class="col"><section class="panel">
+          <div class="ph"><h2>Choice cards A / B / C</h2><span>choice frame</span></div>
+          <p class="note">Letter tile plus the choice sentence, nothing else: the tile already says which choice it is, so there is no "Option" heading and the space goes to the sentence. Letter, colour and tile all differ, so no choice relies on colour alone. C means "Other suggestion..." and is an equal, full-size card. It is drawn, not a platform button. All sentences here are placeholder, not script.</p>
+          <div class="stage"><div class="item"><span class="lab">Open triple</span>
+            <div class="opt a"><div class="tile">A</div><div class="tx"><div class="h">Placeholder: first choice sentence goes here.</div></div></div><div style="height:30px"></div>
+            <div class="opt b"><div class="tile">B</div><div class="tx"><div class="h">Placeholder: second choice sentence goes here.</div></div></div><div style="height:30px"></div>
+            <div class="opt c"><div class="tile">C</div><div class="tx"><div class="h">Other suggestion...</div><div class="p">Tell Fie in the comments.</div></div></div></div>
+          <div class="item"><span class="lab">Result state, example only (B shown as chosen, no counts or percentages)</span>
+            <div class="opt a dim"><div class="tile">A</div><div class="tx"><div class="h">Placeholder: first choice sentence goes here.</div></div></div><div style="height:30px"></div>
+            <div class="opt b picked"><span class="flag"><svg viewBox="0 0 30 30"><path d="M6 16l6 6 12-13" stroke="#12B5B0" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Chosen (example)</span><div class="tile">B</div><div class="tx"><div class="h">Placeholder: second choice sentence goes here.</div></div></div><div style="height:30px"></div>
+            <div class="opt c dim"><div class="tile">C</div><div class="tx"><div class="h">Other suggestion...</div><div class="p">Tell Fie in the comments.</div></div></div></div>
+          <div class="item"><span class="lab">C variants: sentence only, and C as the chosen example</span>
+            <div class="opt c"><div class="tile">C</div><div class="tx"><div class="h">Other suggestion...</div></div></div><div style="height:30px"></div>
+            <div class="opt c picked"><span class="flag"><svg viewBox="0 0 30 30"><path d="M6 16l6 6 12-13" stroke="#FF6F59" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Chosen (example)</span><div class="tile">C</div><div class="tx"><div class="h">Other suggestion...</div><div class="p">Tell Fie in the comments.</div></div></div></div>
+          <div class="item"><span class="lab">Space check: a three-line sentence at full type size (stress example)</span>
+            <div class="opt a"><div class="tile">A</div><div class="tx"><div class="h">Placeholder: a longer sentence for choice A that takes three lines.</div></div></div></div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>Where each piece appears</h2><span>restraint rule</span></div>
+          <p class="note">Only the relevant components sit on each scene. Nothing floats everywhere at once.</p>
+          <div class="stage flat" style="padding:30px 34px 34px">
+            <span class="lab">Opening frame</span><div class="usage"><i class="on">Day chip</i><i class="on">Location chip</i><i class="on">Spoken subtitle</i></div>
+            <span class="lab" style="margin-top:26px">Choice frame</span><div class="usage"><i class="on">YOU DECIDE header</i><i class="on">Choice A</i><i class="on">Choice B</i><i class="on">Choice C</i></div>
+            <span class="lab" style="margin-top:26px">Lab only, for later scenes</span><div class="usage"><i>Inner thought</i><i>Language answer</i><i>Story result tag</i><i>Comment card</i><i>Continuation</i></div>
+          </div>
+        </section></div>
+      <div class="col"><section class="panel">
+          <div class="ph"><h2>Inner thought vs spoken subtitle</h2><span>any scene</span></div>
+          <p class="note">Two different shapes so thought and speech never blur. Thought: pale cobalt-tint cloud, dotted cobalt edge, dot tail pointing at the head, Bricolage type, labelled "Thinks". Speech: solid navy strip, white Jakarta type, two lines maximum, sits in the lower safe zone.</p>
+          <div class="stage" style="padding-bottom:190px"><div class="item"><span class="lab">Inner thought bubble</span><div class="thought"><span class="mark">THINKS</span>Thought placeholder, one short idea<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i></div></div>
+          <div class="item" style="margin-top:230px"><span class="lab">Spoken subtitle, one line</span><div class="sub"><span class="ln">Subtitle placeholder</span></div></div>
+          <div class="item"><span class="lab">Spoken subtitle, two lines (maximum)</span><div class="sub"><span class="ln">Subtitle placeholder, first line</span><span class="ln">Second line, two lines at most</span></div></div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>Language answer card vs story result</h2><span>Learn / Decide</span></div>
+          <p class="note">Different jobs, different look. Learn: mint ticket with side notches, "SAY IT" tag, a phrase and its plain meaning, revealed in the same scene. Decide: cobalt result tag with the chosen letter tile, no counts. Never mint for a story result, never cobalt for a language answer. The labels say which is which even without colour.</p>
+          <div class="stage"><div class="item"><span class="lab">Language answer: before reveal</span><div class="reveal hidden"><span class="k">SAY IT</span><div class="ph">&nbsp;</div><div class="mn">Plain meaning placeholder</div></div></div>
+          <div class="item"><span class="lab">Language answer: revealed</span><div class="reveal"><span class="k">SAY IT</span><div class="ph">Phrase placeholder</div><div class="mn">Plain meaning placeholder, one line.</div></div></div>
+          <div class="item"><span class="lab">Story result, example only (no numbers)</span><span class="result"><i style="background:var(--teal)">B</i>Result placeholder</span></div></div>
+        </section><section class="panel">
+          <div class="ph"><h2>Viewer comment attribution card</h2><span>reply / result scenes</span></div>
+          <p class="note">Shows a viewer idea without a real identity, for example when a C suggestion is read out. Always carries the Example comment / placeholder flag in this pack. No likes, votes or percentages. A real username would only appear with the commenter's permission.</p>
+          <div class="stage"><div class="comment"><div class="flagrow"><span class="ph">Example comment / placeholder</span></div><div class="who"><div class="av"><svg viewBox="0 0 52 52"><circle cx="26" cy="19" r="9" fill="#9A8A6A"/><path d="M8 46c1-11 8-16 18-16s17 5 18 16z" fill="#9A8A6A"/></svg></div><div class="nm">Viewer name placeholder<small>No real username shown</small></div></div><div class="tx">Comment text placeholder, shown only with permission.</div><div class="ft">Permission needed before real use</div></div></div>
+        </section></div>
+    </div>
+  </div>
+  </div>
+  <figcaption>Components board. Same CSS classes as the frames: edit tokens or a class once and all three exports follow.</figcaption>
+  </figure>
+  </div>
+</div>
+
+<script>
+(function () {
+  const q = new URLSearchParams(location.search);
+  const body = document.body, root = document.documentElement;
+  const exportKey = q.get("export");
+  // ---------- export mode ----------
+  if (exportKey) {
+    body.classList.add("export");
+    document.querySelectorAll(".export-target").forEach(el => { if (el.dataset.export !== exportKey) el.remove(); });
+    document.querySelectorAll(".stagebox").forEach(el => { el.style.width = el.dataset.w + "px"; el.style.height = el.dataset.h + "px"; });
+    document.querySelectorAll(".row-review").forEach(el => { if (!el.querySelector(".export-target")) el.remove(); });
+  } else {
+    // ---------- review mode: scale artboards to fit ----------
+    const scaleBoxes = () => {
+      const phone = document.getElementById("c-phone").checked;
+      document.querySelectorAll(".fig").forEach(f => {
+        const box = f.querySelector(".stagebox"); const w = +box.dataset.w, h = +box.dataset.h;
+        const isBoard = w > 1500;
+        const s = isBoard ? Math.min(1, (window.innerWidth - 80) / w) : (phone ? 360 / 1080 : 0.42);
+        box.style.width = Math.round(w * s) + "px"; box.style.height = Math.round(h * s) + "px";
+        const art = box.firstElementChild; art.style.transform = "scale(" + s + ")";
+        f.style.width = Math.max(Math.round(w * s), 360) + "px";
+      });
+    };
+    document.getElementById("c-phone").addEventListener("change", scaleBoxes);
+    window.addEventListener("resize", scaleBoxes);
+    scaleBoxes();
+  }
+  // ---------- controls ----------
+  const g = document.getElementById("c-guides");
+  if (g) g.addEventListener("change", () => body.classList.toggle("show-guides", g.checked));
+  const ts = document.getElementById("c-ts");
+  if (ts) ts.addEventListener("input", () => { root.style.setProperty("--ts", ts.value); document.getElementById("o-ts").textContent = (+ts.value).toFixed(2); });
+  document.querySelectorAll("input[data-token]").forEach(inp => inp.addEventListener("input", () => root.style.setProperty(inp.dataset.token, inp.value)));
+  const reset = document.getElementById("c-reset");
+  if (reset) reset.addEventListener("click", () => { root.removeAttribute("style"); document.querySelectorAll("input[data-token]").forEach(i => i.value = i.defaultValue); if (ts) { ts.value = 1; document.getElementById("o-ts").textContent = "1.00"; } });
+  // optional URL overrides for export experiments: ?ts=1.1&guides=1
+  if (q.get("ts")) root.style.setProperty("--ts", q.get("ts"));
+  if (q.get("guides") === "1") body.classList.add("show-guides");
+  // long-sentence stress test: swaps the short placeholder sentences for three-line ones (data-long) to prove the cards keep their size and stay in the safe area
+  const stressOn = on => document.querySelectorAll(".opt .h[data-long]").forEach(h => { if (!h.dataset.short) h.dataset.short = h.textContent; h.textContent = on ? h.dataset.long : h.dataset.short; });
+  const st = document.getElementById("c-stress");
+  if (st) st.addEventListener("change", () => stressOn(st.checked));
+  if (q.get("stress") === "1") stressOn(true);
+  // scratch check only: ?nofie=1 hides Fie so the purple scan covers only scene and UI colours (Fie is scanned separately)
+  if (q.get("nofie") === "1") document.querySelectorAll(".fie, .fie-shade").forEach(e => e.style.visibility = "hidden");
+  if (q.get("hide")) q.get("hide").split(",").forEach(c => document.querySelectorAll("." + c).forEach(e => e.style.visibility = "hidden"));
+  // ---------- audit mode: ?audit=1 writes a JSON report into <pre id=audit> (read with --dump-dom) ----------
+  document.fonts.ready.then(() => {
+    root.dataset.fonts = "ready";
+    if (q.get("audit") !== "1") return;
+    const rep = { fonts: [], frames: {} };
+    document.fonts.forEach(f => rep.fonts.push({ family: f.family, status: f.status, weight: f.weight }));
+    rep.fontChecks = { bricolage800: document.fonts.check('800 40px "Bricolage Grotesque"'), jakarta700: document.fonts.check('700 40px "Plus Jakarta Sans"') };
+    document.querySelectorAll(".frame, .board").forEach(fr => {
+      const fb = fr.getBoundingClientRect(); const sc = fb.width / fr.offsetWidth;
+      const r = { w: fr.offsetWidth, h: fr.offsetHeight, minFontPx: 999, minFontEl: "", essentialOutsideSafe: [], overflow: [], lineViolations: [], scrollOverflow: fr.scrollHeight > fr.offsetHeight + 1 || fr.scrollWidth > fr.offsetWidth + 1 };
+      const isFrame = fr.classList.contains("frame");
+      fr.querySelectorAll("*").forEach(el => {
+        if (el.closest(".guides")) return;
+        const own = Array.from(el.childNodes).some(n => n.nodeType === 3 && n.textContent.trim());
+        if (!own) return;
+        const cs = getComputedStyle(el); const fs = parseFloat(cs.fontSize);
+        const inLab = !!el.closest(".panel") && (el.classList.contains("lab") || el.closest(".note") || el.closest(".ph") && !el.closest(".stage") || el.closest(".usage"));
+        const isBoardAnno = !isFrame && (inLab || el.closest(".lede") || el.closest("h1"));
+        if (!isBoardAnno && fs < r.minFontPx) { r.minFontPx = fs; r.minFontEl = el.className + ":" + el.textContent.trim().slice(0, 30); }
+        if (el.scrollWidth > el.clientWidth + 1 && cs.display !== "inline" && cs.overflow !== "visible") r.overflow.push(el.className + ":" + el.textContent.trim().slice(0, 30));
+      });
+      if (isFrame) {
+        fr.querySelectorAll("[data-essential]").forEach(el => {
+          const b = el.getBoundingClientRect();
+          const x0 = (b.left - fb.left) / sc, x1 = (b.right - fb.left) / sc, y0 = (b.top - fb.top) / sc, y1 = (b.bottom - fb.top) / sc;
+          if (x0 < 72 - .5 || x1 > 1080 - 160 + .5 || y0 < 200 - .5 || y1 > 1920 - 320 + .5) r.essentialOutsideSafe.push({ el: el.className, x0: Math.round(x0), x1: Math.round(x1), y0: Math.round(y0), y1: Math.round(y1) });
+        });
+        fr.querySelectorAll("[data-lines]").forEach(el => { const n = el.querySelectorAll(".ln").length; if (n > +el.dataset.lines) r.lineViolations.push(el.className + " has " + n + " lines"); el.querySelectorAll(".ln").forEach(l => { if (l.scrollWidth > l.clientWidth + 1) r.overflow.push("subtitle line clipped: " + l.textContent); }); });
+      }
+      r.redundantOptionText = (fr.innerText.match(/Option\s*[ABC]\b/gi) || []);
+      r.cards = Array.from(fr.querySelectorAll(".opt")).map(c => { const h = c.querySelector(".h"), cb = c.getBoundingClientRect(); const lh = parseFloat(getComputedStyle(h).lineHeight); return { letter: c.querySelector(".tile").textContent, sentence: h.textContent.trim(), sentenceLines: Math.round(h.getBoundingClientRect().height / lh), heightPx: Math.round(cb.height / sc), top: Math.round((cb.top - fb.top) / sc), bottom: Math.round((cb.bottom - fb.top) / sc), fontPx: parseFloat(getComputedStyle(h).fontSize) }; });
+      if (fr.classList.contains("board")) r.colHeights = Array.from(fr.querySelectorAll(".col")).map(c => c.offsetHeight);
+      const fbx = fr.querySelector(".fie"), hd = fr.querySelector(".decide-head");
+      if (fbx && hd) { const hb = hd.getBoundingClientRect(); r.headerBottom = Math.round((hb.bottom - fb.top) / sc); }
+      rep.frames[fr.id] = r;
+    });
+    const pre = document.createElement("pre"); pre.id = "audit"; pre.textContent = JSON.stringify(rep, null, 1); body.appendChild(pre);
+  });
+})();
+</script>
+</body>
+</html>

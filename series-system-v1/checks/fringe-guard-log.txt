@@ -1,0 +1,7 @@
+opening-layout.png: 15 fringe pixels re-hued (UI mask only)
+overlays/overlay-opening.png: 0 fringe pixels re-hued
+thought-layout.png: 249 fringe pixels re-hued (UI mask only)
+overlays/overlay-thought.png: 0 fringe pixels re-hued
+choice-layout.png: 162 fringe pixels re-hued (UI mask only)
+overlays/overlay-choice.png: 72 fringe pixels re-hued
+system-board.png: 104 fringe pixels re-hued

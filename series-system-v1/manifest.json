@@ -1,0 +1,115 @@
+{
+ "name": "Rafie Series Design System v1",
+ "status": "PROPOSAL for founder review. Not approved. Review layouts are composition studies, not scene-ready art.",
+ "date": "2026-11-13",
+ "made_by": "Claude Opus 5.5 (claude-opus-5-5), high effort",
+ "entrypoint": "design-system.md",
+ "deliverables": [
+  {
+   "path": "system-board.png",
+   "width": 1080,
+   "height": 6330,
+   "role": "phone-readable review board",
+   "sha256": "5987c870803a1bf9a602828f2ff1307636104e1dcccfe3586545dfb0af4e54bd"
+  },
+  {
+   "path": "opening-layout.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "review layout: DAY 1 + location + placeholder spoken caption",
+   "sha256": "956016deb9820e2a6a7fa8ee8d651840adb2f9ded148d1139ce4120748d993ca"
+  },
+  {
+   "path": "thought-layout.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "review layout: thought cloud vs separate spoken caption",
+   "sha256": "2aeb50fab800cf1f561f9ef93a11a98f075518765e8fc25106c7d1a1b8f56293"
+  },
+  {
+   "path": "choice-layout.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "review layout: YOU DECIDE + A/B/C, C = Other suggestion...",
+   "sha256": "303e6cdfbadc58ac48a615a2655b0841127e9b6278cc7ba0c0c4c8fcc7afb263"
+  },
+  {
+   "path": "overlays/overlay-opening.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "transparent UI only",
+   "sha256": "a2a1e4125a229ba80a12a7894d5a0bb2264f4d2dcf7a47e9a27a1e9e36d37b45"
+  },
+  {
+   "path": "overlays/overlay-thought.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "transparent UI only",
+   "sha256": "c1249f227efc4626f5e613ba09af44dbe443003fc0ad2b29138e90258c305ea3"
+  },
+  {
+   "path": "overlays/overlay-choice.png",
+   "width": 1080,
+   "height": 1920,
+   "role": "transparent UI only",
+   "sha256": "4b392d6e2df2256cc8849025a94ca25faebee14ffad8c94358323cb78f5b176f"
+  },
+  {
+   "path": "index.html",
+   "role": "editable source for every PNG (review mode with guides and stress toggles)",
+   "sha256": "0b495e53d4b0cd34a63139148ec20b1cded6ee776912b09a13e56567dc9d92ed"
+  },
+  {
+   "path": "src/tokens.css",
+   "role": "design tokens",
+   "sha256": "75dedf9eb36e8944c7d2b6841ded019798b03991439da29eff4681f5d156ca16"
+  },
+  {
+   "path": "src/components.css",
+   "role": "the 6 components",
+   "sha256": "e740b836b33f8c9c76d16e8536765a558f56c8a5498376b03a1e799ff2552453"
+  },
+  {
+   "path": "design-system.md",
+   "role": "rules, specs, provenance, asset map, voice workflow, limits, open decisions",
+   "sha256": "e34a3ada5a250fbbfddb507811cc9fbb01d0f22d46cf84fc05210fc210f23ef6"
+  },
+  {
+   "path": "verification.md",
+   "role": "measured checks and visual review",
+   "sha256": "7ff18219df591c19764a059e78c0240a9879d778a6ae4799f6f892f76eaca713"
+  }
+ ],
+ "tools": {
+  "export": "zsh src/export.sh",
+  "reference_crops": "zsh src/refs.sh",
+  "render_one": "node src/render.mjs <view> <out.png> [--overlay] [--stress] [--guides] [--audit out.json]",
+  "checks": "src/checks.py",
+  "fringe_guard": "src/fringe_guard.py"
+ },
+ "inputs": {
+  "assets/rafie-A-bust-4x-v4restline.png": "copy of design/rafie-talking-sample/v4/assets/tex-bust-4x-v4.png (option A, v4 rest line, 4x of a 263x406 source)",
+  "assets/bg-arrivals-mid.png": "copy of design/rafie-talking-sample/v4/assets/tex-bg-mid.png",
+  "assets/bg-arrivals-soft.png": "copy of design/rafie-talking-sample/v4/assets/tex-bg-soft.png",
+  "assets/ref/mouth-rest-f084.png": "frame 84 of design/rafie-talking-sample/v4/talking-sample-v4.mp4 (reference)",
+  "assets/ref/mouth-smile-f299.png": "frame 299 of talking-sample-v4.mp4 (reference)",
+  "assets/ref/mouth-open-f040.png": "frame 40 of talking-sample-v4.mp4 (reference)",
+  "assets/ref/rafie-A-fullbody-v3crop.png": "left figure of design/rafie-face-study/face-body-options-v3.png (reference)",
+  "fonts/": "copied from design/rafie-series/v1/fonts (OFL)"
+ },
+ "approved_inputs": [
+  "character target: option A of face-body-options-v3 (per brief)",
+  "mouth baseline: rafie-talking-sample/v4/approval.md (sample acceptance only)"
+ ],
+ "not_approved": [
+  "palette",
+  "type scale",
+  "components",
+  "safe area",
+  "layouts",
+  "voice vs thought rules"
+ ],
+ "safe_area_note": "x 72-920, y 200-1600 on 1080x1920; recommendation not verified against live Instagram UI",
+ "checks_passed": true,
+ "deterministic_rebuild": true
+}

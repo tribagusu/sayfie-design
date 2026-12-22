@@ -1,0 +1,121 @@
+{
+ "_note": "Boxes in source pixels of rafie-approved-base.png (1672x941): x,y,w,h. Turnaround/hero from background-key component bounds padded ~8px; expression boxes split at midpoints between heads; all stop above label text (labels start y=611 and y=881).",
+ "front": {
+  "box": [
+   85,
+   82,
+   185,
+   522
+  ],
+  "kind": "turnaround"
+ },
+ "three-quarter": {
+  "box": [
+   348,
+   83,
+   170,
+   521
+  ],
+  "kind": "turnaround"
+ },
+ "side": {
+  "box": [
+   616,
+   82,
+   150,
+   522
+  ],
+  "kind": "turnaround"
+ },
+ "back": {
+  "box": [
+   844,
+   82,
+   186,
+   522
+  ],
+  "kind": "turnaround"
+ },
+ "portrait-hero": {
+  "box": [
+   1165,
+   18,
+   475,
+   507
+  ],
+  "kind": "portrait",
+  "note": "bottom edge is cut by the palette panel in the source (y=525); the bust is cropped there, not amputated by us"
+ },
+ "expr-neutral": {
+  "box": [
+   20,
+   660,
+   217,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-happy": {
+  "box": [
+   237,
+   660,
+   207,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-thinking": {
+  "box": [
+   444,
+   660,
+   199,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-shy": {
+  "box": [
+   643,
+   660,
+   189,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-confused": {
+  "box": [
+   832,
+   660,
+   201,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-worried": {
+  "box": [
+   1033,
+   660,
+   199,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-amused": {
+  "box": [
+   1232,
+   660,
+   207,
+   219
+  ],
+  "kind": "expression"
+ },
+ "expr-focused": {
+  "box": [
+   1439,
+   660,
+   212,
+   219
+  ],
+  "kind": "expression"
+ }
+}

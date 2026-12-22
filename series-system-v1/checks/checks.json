@@ -1,0 +1,380 @@
+{
+ "dimensions": {
+  "opening-layout.png": "1080x1920 RGB",
+  "thought-layout.png": "1080x1920 RGB",
+  "choice-layout.png": "1080x1920 RGB",
+  "overlays/overlay-opening.png": "1080x1920 RGBA",
+  "overlays/overlay-thought.png": "1080x1920 RGBA",
+  "overlays/overlay-choice.png": "1080x1920 RGBA",
+  "system-board.png": "1080x6330 RGB"
+ },
+ "overlay_alpha": {
+  "opening": {
+   "transparent_pct": 84.5,
+   "opaque_pct": 3.4
+  },
+  "thought": {
+   "transparent_pct": 80.8,
+   "opaque_pct": 7.1
+  },
+  "choice": {
+   "transparent_pct": 34.3,
+   "opaque_pct": 58.1
+  }
+ },
+ "purple_pixels": {
+  "overlay-opening (all visible UI pixels)": 0,
+  "opening-layout (UI + shadows area)": 0,
+  "opening-layout (artwork outside UI, reused, not altered)": 22,
+  "overlay-thought (all visible UI pixels)": 0,
+  "thought-layout (UI + shadows area)": 0,
+  "thought-layout (artwork outside UI, reused, not altered)": 15,
+  "overlay-choice (all visible UI pixels)": 0,
+  "choice-layout (UI + shadows area)": 0,
+  "choice-layout (artwork outside UI, reused, not altered)": 6,
+  "system-board (whole)": 0,
+  "assets/ref/mouth-open-f040.png (reference crop, untouched)": 0,
+  "assets/ref/mouth-rest-f084.png (reference crop, untouched)": 0,
+  "assets/ref/mouth-smile-f299.png (reference crop, untouched)": 0,
+  "assets/ref/rafie-A-fullbody-v3crop.png (reference crop, untouched)": 2
+ },
+ "source_hex": {
+  "count": 26,
+  "purple": []
+ },
+ "contrast": {
+  "spoken white on navy strip (worst case: strip over white)": 14.23,
+  "spoken saffron word on navy strip (worst case)": 7.68,
+  "DAY ink on saffron": 9.96,
+  "DAY number saffron on ink tile": 9.96,
+  "location ink on cream": 18.02,
+  "thought navy-ink on sky": 12.16,
+  "THINKING cobalt on sky": 5.69,
+  "YOU DECIDE white on cobalt": 6.65,
+  "choice A ink on saffron": 9.96,
+  "choice B ink on teal": 7.27,
+  "choice C ink on coral": 6.75,
+  "letter tile A saffron on ink": 9.96,
+  "letter tile B teal on ink": 7.27,
+  "letter tile C coral on ink": 6.75
+ },
+ "audits": {
+  "audit-board.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true
+  },
+  "audit-choice.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-choice": {
+    "issues": [],
+    "min_font_px": 38,
+    "essentials": [
+     {
+      "name": "decide-head",
+      "box": {
+       "x0": 72,
+       "y0": 200,
+       "x1": 920,
+       "y1": 344
+      },
+      "lines": null
+     },
+     {
+      "name": "opt a",
+      "box": {
+       "x0": 72,
+       "y0": 968,
+       "x1": 920,
+       "y1": 1160
+      },
+      "lines": 2
+     },
+     {
+      "name": "opt b",
+      "box": {
+       "x0": 72,
+       "y0": 1180,
+       "x1": 920,
+       "y1": 1372
+      },
+      "lines": 2
+     },
+     {
+      "name": "opt c",
+      "box": {
+       "x0": 72,
+       "y0": 1392,
+       "x1": 920,
+       "y1": 1584
+      },
+      "lines": 1
+     }
+    ],
+    "cards": [
+     "848x192",
+     "848x192",
+     "848x192"
+    ]
+   }
+  },
+  "audit-opening.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-opening": {
+    "issues": [],
+    "min_font_px": 34,
+    "essentials": [
+     {
+      "name": "chip-day",
+      "box": {
+       "x0": 72,
+       "y0": 214,
+       "x1": 280,
+       "y1": 302
+      },
+      "lines": null
+     },
+     {
+      "name": "chip-loc",
+      "box": {
+       "x0": 300,
+       "y0": 220,
+       "x1": 666,
+       "y1": 296
+      },
+      "lines": null
+     },
+     {
+      "name": "speech",
+      "box": {
+       "x0": 105,
+       "y0": 1408,
+       "x1": 887,
+       "y1": 1580
+      },
+      "lines": 2
+     }
+    ],
+    "cards": null
+   }
+  },
+  "audit-stress-choice.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-choice": {
+    "issues": [],
+    "min_font_px": 38,
+    "essentials": [
+     {
+      "name": "decide-head",
+      "box": {
+       "x0": 72,
+       "y0": 200,
+       "x1": 920,
+       "y1": 344
+      },
+      "lines": null
+     },
+     {
+      "name": "opt a",
+      "box": {
+       "x0": 72,
+       "y0": 968,
+       "x1": 920,
+       "y1": 1160
+      },
+      "lines": 3
+     },
+     {
+      "name": "opt b",
+      "box": {
+       "x0": 72,
+       "y0": 1180,
+       "x1": 920,
+       "y1": 1372
+      },
+      "lines": 3
+     },
+     {
+      "name": "opt c",
+      "box": {
+       "x0": 72,
+       "y0": 1392,
+       "x1": 920,
+       "y1": 1584
+      },
+      "lines": 1
+     }
+    ],
+    "cards": [
+     "848x192",
+     "848x192",
+     "848x192"
+    ]
+   }
+  },
+  "audit-stress-opening.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-opening": {
+    "issues": [],
+    "min_font_px": 34,
+    "essentials": [
+     {
+      "name": "chip-day",
+      "box": {
+       "x0": 72,
+       "y0": 214,
+       "x1": 280,
+       "y1": 302
+      },
+      "lines": null
+     },
+     {
+      "name": "chip-loc",
+      "box": {
+       "x0": 300,
+       "y0": 220,
+       "x1": 666,
+       "y1": 296
+      },
+      "lines": null
+     },
+     {
+      "name": "speech",
+      "box": {
+       "x0": 94,
+       "y0": 1408,
+       "x1": 898,
+       "y1": 1580
+      },
+      "lines": 2
+     }
+    ],
+    "cards": null
+   }
+  },
+  "audit-stress-thought.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-thought": {
+    "issues": [],
+    "min_font_px": 34,
+    "essentials": [
+     {
+      "name": "thought tail-bl",
+      "box": {
+       "x0": 353,
+       "y0": 214,
+       "x1": 920,
+       "y1": 437
+      },
+      "lines": 2
+     },
+     {
+      "name": "speech",
+      "box": {
+       "x0": 94,
+       "y0": 1408,
+       "x1": 898,
+       "y1": 1580
+      },
+      "lines": 2
+     }
+    ],
+    "cards": null
+   }
+  },
+  "audit-thought.json": {
+   "fonts_loaded": {
+    "Bricolage Grotesque 800": true,
+    "Bricolage Grotesque 600": true,
+    "Plus Jakarta Sans 700": true,
+    "Plus Jakarta Sans 600": true
+   },
+   "images_ok": true,
+   "f-thought": {
+    "issues": [],
+    "min_font_px": 34,
+    "essentials": [
+     {
+      "name": "thought tail-bl",
+      "box": {
+       "x0": 375,
+       "y0": 214,
+       "x1": 920,
+       "y1": 437
+      },
+      "lines": 2
+     },
+     {
+      "name": "speech",
+      "box": {
+       "x0": 95,
+       "y0": 1408,
+       "x1": 897,
+       "y1": 1580
+      },
+      "lines": 2
+     }
+    ],
+    "cards": null
+   }
+  }
+ },
+ "em_dash": {
+  "design-system.md": 0,
+  "verification.md": 0,
+  "index.html": 0,
+  "src/tokens.css": 0,
+  "src/components.css": 0
+ },
+ "sha256": {
+  "assets/bg-arrivals-mid.png": "dd0b743100cf7c86db2f9e02175b528cb3041f09b0a02356df62ac42012632a3",
+  "assets/bg-arrivals-soft.png": "8d2a2dae72e8ca3c77eca2144a90bfe66a08e378206f1f27512689dfe9853763",
+  "assets/rafie-A-bust-4x-v4restline.png": "d74d0e5d953b4ba178efcaeba5c29e4c0c1bc482139fdebe1791c7c31071b145",
+  "assets/ref/mouth-open-f040.png": "560b90da53a5e373621a8f709d2c1e83132b28d6514d9ce3e03d496d5cb6af03",
+  "assets/ref/mouth-rest-f084.png": "57b3fbd6a5eaa19bd8d8ed37446114d37b87ff4b086ac1324653109883b03d91",
+  "assets/ref/mouth-smile-f299.png": "742ba64213a8548465e7030d369686fbea5f0775f3243be642880f294af53ecd",
+  "assets/ref/rafie-A-fullbody-v3crop.png": "0f6558eb8360f5f2a063066f245163809b25817fa85ce0fc067e6421e272f0e4",
+  "choice-layout.png": "303e6cdfbadc58ac48a615a2655b0841127e9b6278cc7ba0c0c4c8fcc7afb263",
+  "opening-layout.png": "956016deb9820e2a6a7fa8ee8d651840adb2f9ded148d1139ce4120748d993ca",
+  "overlays/overlay-choice.png": "4b392d6e2df2256cc8849025a94ca25faebee14ffad8c94358323cb78f5b176f",
+  "overlays/overlay-opening.png": "a2a1e4125a229ba80a12a7894d5a0bb2264f4d2dcf7a47e9a27a1e9e36d37b45",
+  "overlays/overlay-thought.png": "c1249f227efc4626f5e613ba09af44dbe443003fc0ad2b29138e90258c305ea3",
+  "system-board.png": "5987c870803a1bf9a602828f2ff1307636104e1dcccfe3586545dfb0af4e54bd",
+  "thought-layout.png": "2aeb50fab800cf1f561f9ef93a11a98f075518765e8fc25106c7d1a1b8f56293"
+ },
+ "fails": []
+}
