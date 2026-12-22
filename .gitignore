@@ -1,0 +1,37 @@
+# Dependencies and build output
+node_modules/
+.build/
+build/
+out/
+dist/
+.cache/
+.astro/
+DerivedData/
+*.swiftmodule
+__pycache__/
+.DS_Store
+
+# Pen's own backups
+backup/
+
+# Heavy media: audio, video and 3D scenes stay on the Mac mini
+*.pcm
+*.wav
+*.aiff
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.scn
+*.usdz
+*.blend
+
+# Credentials never go in this repo
+.env*
+*.p8
+*.p12
+*.pem
+*.key
