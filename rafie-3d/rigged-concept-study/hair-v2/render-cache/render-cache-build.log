@@ -1,0 +1,69 @@
+  mesh hoodie grid  126x 129x  80  verts   42097  tris   84014  0.11s
+  mesh hoodie_cord_R_viewer grid  135x 190x  55  verts    3006  tris    6008  0.04s
+  mesh hand_R_viewer grid   74x 129x  92  verts    7742  tris   15406  0.03s
+  mesh leg_R_viewer grid   60x 231x 101  verts   24648  tris   49202  0.05s
+  mesh sandal_sole_R_viewer grid   73x  19x 151  verts    7650  tris   15296  0.01s
+  mesh sandal_straps_R_viewer grid  113x 113x 179  verts   17540  tris   35076  0.06s
+  mesh backpack_strap_R_viewer grid  135x 188x 128  verts    8846  tris   17696  0.13s
+  mesh hoodie_cord_L_viewer grid  135x 190x  55  verts    2892  tris    5780  0.04s
+  mesh hand_L_viewer grid   74x 129x  92  verts    7806  tris   15536  0.03s
+  mesh leg_L_viewer grid   60x 231x 101  verts   24643  tris   49190  0.05s
+  mesh sandal_sole_L_viewer grid   73x  19x 151  verts    7674  tris   15344  0.01s
+  mesh sandal_straps_L_viewer grid  113x 113x 179  verts   17508  tris   35012  0.06s
+  mesh backpack_strap_L_viewer grid  135x 188x 128  verts    9031  tris   18060  0.13s
+  mesh shorts grid  101x  96x  76  verts   32676  tris   65348  0.03s
+  mesh backpack grid   96x 117x  56  verts   20482  tris   40960  0.02s
+  mesh backpack_pocket grid   82x  62x  31  verts    7138  tris   14272  0.00s
+  mesh backpack_handle grid   49x  42x  65  verts    1532  tris    3060  0.00s
+  mesh head_skin grid  160x 204x 169  verts  101719  tris  203264  0.23s
+    morph target blink_L on head_skin moves   2024 / 101719 vertices
+    morph target blink_R on head_skin moves   2021 / 101719 vertices
+    morph target smile on head_skin moves  27134 / 101719 vertices
+    morph target jaw_open on head_skin moves  39113 / 101719 vertices
+    morph target lip_seal on head_skin moves   3906 / 101719 vertices
+    morph target brow_raise on head_skin moves  11960 / 101719 vertices
+  mesh brow_R_viewer grid   81x  39x  76  verts    1377  tris    2752  0.02s
+    morph target blink_L on brow_R_viewer moves      0 /   1377 vertices
+    morph target blink_R on brow_R_viewer moves      0 /   1377 vertices
+    morph target smile on brow_R_viewer moves      0 /   1377 vertices
+    morph target jaw_open on brow_R_viewer moves      0 /   1377 vertices
+    morph target lip_seal on brow_R_viewer moves      0 /   1377 vertices
+    morph target brow_raise on brow_R_viewer moves   1377 /   1377 vertices
+  mesh lash_R_viewer grid   81x  51x  91  verts     984  tris    1964  0.01s
+    morph target blink_L on lash_R_viewer moves      0 /    984 vertices
+    morph target blink_R on lash_R_viewer moves    966 /    984 vertices
+    morph target smile on lash_R_viewer moves    984 /    984 vertices
+    morph target jaw_open on lash_R_viewer moves      0 /    984 vertices
+    morph target lip_seal on lash_R_viewer moves      0 /    984 vertices
+    morph target brow_raise on lash_R_viewer moves      0 /    984 vertices
+  mesh brow_L_viewer grid   81x  39x  76  verts    1381  tris    2760  0.01s
+    morph target blink_L on brow_L_viewer moves      0 /   1381 vertices
+    morph target blink_R on brow_L_viewer moves      0 /   1381 vertices
+    morph target smile on brow_L_viewer moves      0 /   1381 vertices
+    morph target jaw_open on brow_L_viewer moves      0 /   1381 vertices
+    morph target lip_seal on brow_L_viewer moves      0 /   1381 vertices
+    morph target brow_raise on brow_L_viewer moves   1381 /   1381 vertices
+  mesh lash_L_viewer grid   81x  51x  91  verts     984  tris    1964  0.01s
+    morph target blink_L on lash_L_viewer moves    966 /    984 vertices
+    morph target blink_R on lash_L_viewer moves      0 /    984 vertices
+    morph target smile on lash_L_viewer moves    984 /    984 vertices
+    morph target jaw_open on lash_L_viewer moves      0 /    984 vertices
+    morph target lip_seal on lash_L_viewer moves      0 /    984 vertices
+    morph target brow_raise on lash_L_viewer moves      0 /    984 vertices
+  mesh teeth_upper grid   78x  35x  35  verts    1272  tris    2540  0.00s
+  mesh teeth_lower grid   68x  25x  35  verts     896  tris    1788  0.00s
+  mesh tongue grid   59x  30x  40  verts    3028  tris    6052  0.00s
+  mesh hair grid  161x 141x 165  verts   60499  tris  120996  0.14s
+  mesh hair_v1_reference grid  108x  90x 108  verts   25673  tris   51348  0.21s
+  mesh glasses_frame grid  216x  87x 166  verts   10644  tris   21328  0.07s
+  mesh glasses_lenses grid  201x  97x  98  verts   14244  tris   28400  0.04s
+head built in 0.8s
+geometry built in 1.6s
+hair-comparison
+silhouette-check
+hair-turnaround
+hero
+portrait
+states
+scene written: true
+done in 2.9s

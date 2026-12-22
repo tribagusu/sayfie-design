@@ -1,0 +1,1 @@
+const s=ScriptPage("02 New script, empty, keyboard up",1000,2000,S0,{back:"Projects",title:"New script",save:"off",titleCaret:true,keyboard:true,kb:{qt:false,ret:"next"},editor:{paras:[],placeholder:"Paste your script here, or type it. Short sentences are easier to say on camera."}});Done(s);Probs(s);Exp([s]);

@@ -1,0 +1,142 @@
+[
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 123,
+    "name" : "xmark",
+    "w" : 131,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "pause.fill",
+    "w" : 115,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "arrow.counterclockwise",
+    "w" : 135,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 121,
+    "name" : "arrow.right.to.line",
+    "w" : 167,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 121,
+    "name" : "arrow.left.to.line",
+    "w" : 167,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "exclamationmark.triangle.fill",
+    "w" : 159,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 144,
+    "name" : "arrow.up.left.and.arrow.down.right",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "scissors",
+    "w" : 193,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "captions.bubble",
+    "w" : 170,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "photo",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "crop",
+    "w" : 169,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 192,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "arrow.down.to.line",
+    "w" : 131,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "arrow.uturn.backward",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "star",
+    "w" : 165,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

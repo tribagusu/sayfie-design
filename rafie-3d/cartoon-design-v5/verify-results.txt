@@ -1,0 +1,17 @@
+character-sheet.png: purple-hue pixels 31/230400 (0.013%)
+hero.png: purple-hue pixels 2/200000 (0.001%)
+optional-cap-off-study.png: purple-hue pixels 0/122500 (0.000%)
+sheet bg (20, 20) #071C48
+sheet bg (1280, 60) #072050
+sheet bg (20, 700) #0B64A9
+sheet bg (1280, 1000) #108BB5
+sheet bg (20, 1420) #15AEAC
+sheet bg (2540, 1420) #15AEAC
+sheet bg (2540, 20) #071C48
+hero opaque-pixel bbox 506 136 1151 1909 margins L/T/R/B: 506 136 448 90
+character-sheet.png: 2560,1440,rgb24
+hero.png: 1600,2000,rgb24
+hero-transparent.png: 1600,2000,rgba
+optional-cap-off-study.png: 1400,1400,rgb24
+{"pxPerUnit":238.23529411764707,"views":{"FRONT":{"top":34,"bottom":789,"left":55,"right":334},"3/4":{"top":34,"bottom":789,"left":51,"right":349},"SIDE":{"top":34,"bottom":788,"left":23,"right":369},"BACK":{"top":35,"bottom":787,"left":55,"right":334}}}
+

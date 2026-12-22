@@ -1,0 +1,91 @@
+{
+  "deliverables" : [
+    {
+      "file" : "character-sheet.png",
+      "height" : 1800,
+      "width" : 3200
+    },
+    {
+      "file" : "hero.png",
+      "height" : 1800,
+      "width" : 1350
+    },
+    {
+      "file" : "portrait.png",
+      "height" : 1400,
+      "width" : 1200
+    },
+    {
+      "bytes" : 16448845,
+      "file" : "rafie.scn",
+      "kind" : "SceneKit scene: geometry, materials, 4 lights, cameras"
+    },
+    {
+      "bytes" : 9714707,
+      "file" : "rafie.usdz",
+      "kind" : "optional interoperable export of the character geometry and materials"
+    }
+  ],
+  "generated_at" : "2026-11-12T11:46:42Z",
+  "not_included" : [
+    "rig",
+    "skeleton",
+    "blendshapes \/ expression set",
+    "animation",
+    "lip-sync"
+  ],
+  "quality" : "final",
+  "renderer" : "SceneKit SCNRenderer offscreen (Metal) on Apple M1, PBR materials, forward shadows, SSAO",
+  "scene_reload_check" : {
+    "cameras" : [
+      "cam_back",
+      "cam_front",
+      "cam_hero",
+      "cam_portrait",
+      "cam_side",
+      "cam_threeQuarter",
+      "render_camera"
+    ],
+    "geometry_nodes" : 37,
+    "lights" : [
+      "fill_light_teal",
+      "key_light_warm",
+      "rim_light_cool",
+      "rim_light_saffron"
+    ],
+    "materials" : [
+      "backdrop_cobalt_teal",
+      "backpack_dark_fabric",
+      "backpack_trim",
+      "brows",
+      "eye_catchlight",
+      "eye_iris",
+      "eye_iris_rim",
+      "eye_pupil",
+      "eye_white",
+      "glasses_frame",
+      "glasses_lens_clear",
+      "hair",
+      "hoodie_cord",
+      "hoodie_light_gray",
+      "lips",
+      "sandal_sole",
+      "sandal_strap",
+      "shorts_black",
+      "skin"
+    ],
+    "triangles" : 708558
+  },
+  "source" : [
+    "src\/Common.swift",
+    "src\/Head.swift",
+    "src\/Body.swift",
+    "src\/Studio.swift",
+    "src\/Sheet.swift",
+    "src\/main.swift",
+    "src\/SDF.swift (copied from v1)",
+    "src\/Mesher.swift (copied from v1)",
+    "build.sh"
+  ],
+  "title" : "RAFIE \/ FIE - CLAUDE CHARACTER STUDY"
+}

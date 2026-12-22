@@ -1,0 +1,1 @@
+const s=ScriptPage("03a Script, short script, keyboard down",1500,2000,S0,{back:"My First Video",titleText:"My First Video",footer:{count:"62 words · 30 sec to read aloud"},editor:{paras:SAMPLE,lines:true}});Done(s);Probs(s);Exp([s]);

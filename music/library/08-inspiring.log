@@ -1,0 +1,40 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SA3 → MLX  text-to-audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+      prompt  'Light inspiring cinematic instrumental: steady piano eighth notes, warm strings, soft building drums, deep bass, 100 BPM, hopeful and motivating but gentle, clean modern mix, steady, no lead melody, leaves room for a voice, instrumental background for a talking-head video'
+  neg prompt  'vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud'
+         dit  medium          decoder  same-l    
+        σmax  1.00
+     seconds  60.0s             steps  8                  seed  5108
+   DiT dtype  fp16                cfg  3.0 (apg=1.0)
+       T_lat  646 (60.00s → trimmed to 60.0s)
+
+  [1/5] T5Gemma encode ·································   394 ms
+        embeds (1, 256, 768) mlx.core.float16
+  [2/5] Conditioning ···································    57 ms
+        cross_attn (1, 257, 768)   global (1, 768)   neg_cross_attn ready (prompt)
+  [3/5] DiT — load + sample (8 steps, σmax=1.00)
+        load 1.2s
+        schedule  1.000 · 0.994 · 0.984 · 0.958 · 0.891 · 0.746 · 0.512 · 0.274 · 0.000
+        sample 30769 ms  (3846 ms/step)
+  [4/5] Decoder (same-l, FP32)
+        load 634 ms
+        decode chunked (chunk=128, ovl=8)  →  10189 ms   patches (1, 512, 10336)
+raw peak 1.434, scaled by 0.622
+  [5/5] Unpatch + write WAV ····························    37 ms
+        audio (2, 2646000)   peak 1.434   rms 0.321
+
+  Peak RAM by stage
+    T5Gemma encode  ████····················    709 MB
+    Conditioning    ████····················    710 MB
+    DiT load        █████████████████·······   2.71 GB
+    DiT sample      ████████████████████████   3.86 GB ←  max
+    Decoder load    ██████████··············   1.59 GB
+    Decode          ██████████████████████··   3.47 GB
+    Unpatch + WAV   ██████████··············   1.63 GB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  done   43.39s wall  →  60.0s audio  →  1.38× realtime   peak RAM  3.86 GB   seed 5108
+  ▸ saved  library/08-inspiring.wav   (/Users/agent/biz/sayfie/design/music/library/08-inspiring.wav)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

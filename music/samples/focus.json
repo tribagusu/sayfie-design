@@ -1,0 +1,15 @@
+{
+  "song": "focus",
+  "model": "Stable Audio 3 Medium (sa3-medium-ARC), stabilityai/stable-audio-3-optimized, MLX f16",
+  "weights_snapshot": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "runtime_commit": "4007b6f2987bcb760626c2b4ae3e3541753984e9",
+  "prompt": "Focused, modern instrumental background music for a spoken video: minimal electronic, soft pulsing synth, light lo-fi beat, 92 BPM, steady, calm energy, no lead melody, sits under a voice",
+  "negative_prompt": "vocals, singing, voice, lyrics, choir, speech, drums too loud, distortion, noise",
+  "seed": 3303,
+  "cfg": 3.0,
+  "steps": 8,
+  "seconds": 90,
+  "made": "2026-12-20T19:08:10+08:00",
+  "took_s": 62,
+  "licence": "Stability AI Community License, last updated 2024-07-05, read 2026-12-20"
+}

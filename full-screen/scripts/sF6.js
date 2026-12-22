@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F6 Loading",x:1896,y:0,G:Geo(414,896,XR_P,R916),label:"9:16 (Original), first frame not decoded: black",loading:true,controls:true,t:"0:24",frac:24/70,glyph:"play",scrub:"disabled",home:true});

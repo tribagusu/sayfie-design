@@ -1,0 +1,39 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SA3 → MLX  text-to-audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+      prompt  'Upbeat, positive instrumental background music for a spoken video: light pop, clean electric guitar, soft claps, bright synth plucks, 112 BPM, steady groove, simple, sits under a voice'
+  neg prompt  'vocals, singing, voice, lyrics, choir, speech, drums too loud, distortion, noise'
+         dit  medium          decoder  same-l    
+        σmax  1.00
+     seconds  90.0s             steps  8                  seed  2202
+   DiT dtype  fp16                cfg  3.0 (apg=1.0)
+       T_lat  969 (90.00s → trimmed to 90.0s)
+
+  [1/5] T5Gemma encode ·································   349 ms
+        embeds (1, 256, 768) mlx.core.float16
+  [2/5] Conditioning ···································    47 ms
+        cross_attn (1, 257, 768)   global (1, 768)   neg_cross_attn ready (prompt)
+  [3/5] DiT — load + sample (8 steps, σmax=1.00)
+        load 1.5s
+        schedule  1.000 · 0.994 · 0.984 · 0.958 · 0.891 · 0.746 · 0.512 · 0.274 · 0.000
+        sample 42939 ms  (5367 ms/step)
+  [4/5] Decoder (same-l, FP32)
+        load 624 ms
+        decode chunked (chunk=128, ovl=8)  →  15869 ms   patches (1, 512, 15504)
+  [5/5] Unpatch + write WAV ····························   113 ms
+        audio (2, 3969000)   peak 2.290   rms 0.304
+
+  Peak RAM by stage
+    T5Gemma encode  ████····················    709 MB
+    Conditioning    ████····················    710 MB
+    DiT load        ███████████████·········   2.71 GB
+    DiT sample      ██████████████████████··   3.82 GB
+    Decoder load    █████████···············   1.59 GB
+    Decode          ████████████████████████   4.22 GB ←  max
+    Unpatch + WAV   █████████···············   1.65 GB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  done   61.53s wall  →  90.0s audio  →  1.46× realtime   peak RAM  4.22 GB   seed 2202
+  ▸ saved  samples/upbeat.wav   (/Users/agent/biz/sayfie/design/music/samples/upbeat.wav)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

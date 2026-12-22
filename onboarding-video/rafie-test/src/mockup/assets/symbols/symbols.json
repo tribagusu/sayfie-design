@@ -1,0 +1,324 @@
+[
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "pause.fill",
+    "w" : 119,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "checkmark",
+    "w" : 148,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 137,
+    "name" : "play.fill",
+    "w" : 121,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "xmark",
+    "w" : 136,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 130,
+    "name" : "stop.fill",
+    "w" : 140,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.up",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.down",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "arrow.triangle.2.circlepath",
+    "w" : 156,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "speaker.wave.2",
+    "w" : 183,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 121,
+    "name" : "backward.end",
+    "w" : 134,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 121,
+    "name" : "forward.end",
+    "w" : 134,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "arrow.counterclockwise",
+    "w" : 135,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "person.wave.2",
+    "w" : 168,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "arrow.up.left.and.arrow.down.right",
+    "w" : 153,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "arrow.uturn.backward",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "arrow.uturn.forward",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 151,
+    "name" : "scissors",
+    "w" : 195,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 154,
+    "name" : "captions.bubble",
+    "w" : 172,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "photo",
+    "w" : 180,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 161,
+    "name" : "crop",
+    "w" : 171,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 194,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "arrow.down.to.line",
+    "w" : 131,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 177,
+    "name" : "square.and.arrow.up",
+    "w" : 147,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "doc.text",
+    "w" : 140,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 127,
+    "name" : "pencil",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "film",
+    "w" : 181,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "music.note",
+    "w" : 110,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "waveform",
+    "w" : 151,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "xmark.circle.fill",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "checkmark.circle.fill",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "mic.fill",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 160,
+    "name" : "mic",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 116,
+    "name" : "textformat.size",
+    "w" : 181,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "gauge.with.dots.needle.33percent",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "circle.lefthalf.filled",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "circle.grid.2x2.fill",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 51,
+    "name" : "ellipsis",
+    "w" : 145,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 137,
+    "name" : "heart",
+    "w" : 157,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "info.circle",
+    "w" : 150,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 162,
+    "name" : "trash",
+    "w" : 141,
+    "weight" : "regular"
+  }
+]

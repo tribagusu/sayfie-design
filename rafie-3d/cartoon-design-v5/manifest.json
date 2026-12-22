@@ -1,0 +1,51 @@
+{
+  "name": "rafie-cartoon-design-v5",
+  "kind": "visual character design proposal (rendered from procedural implicit 3D definition)",
+  "status": "proposal - NOT approved - NOT a rigged mesh",
+  "created": "2026-11-13",
+  "style_reference": "founder-supplied Milo sheet (style only; no identity, text or story copied)",
+  "canon": {
+    "character": "Rafie / FIE",
+    "glasses": false,
+    "top": "plain off-white T-shirt",
+    "bottom": "black shorts",
+    "footwear": "dark sandals (no socks)",
+    "headwear": "plain unbranded navy baseball cap, modest short dark hair visible under it",
+    "build": "modestly athletic",
+    "eyebrows": "thin, understated"
+  },
+  "palette_base_colors_srgb": {
+    "skin": "#A36243", "hair": "#251B16", "cap": "#0D2240", "tshirt": "#E6E0D0",
+    "shorts": "#1C1D23", "sandals": "#23262D", "eyes": "#140B09",
+    "sheet_background": "navy #071C48 -> cobalt #0B64A9 -> teal #15AEAC",
+    "accent": "saffron #F5A623"
+  },
+  "outputs": [
+    {"file": "character-sheet.png", "size": "2560x1440", "contains": ["title RAFIE / FIE", "subtitle CHARACTER DESIGN STUDY", "front/3-4/side/back orthographic views with guides", "large portrait", "7 material swatches", "8 labelled expressions"]},
+    {"file": "hero.png", "size": "1600x2000", "contains": ["isolated three-quarter full body", "complete cap", "complete feet"]},
+    {"file": "hero-transparent.png", "size": "1600x2000", "contains": ["same as hero.png with alpha background"]},
+    {"file": "optional-cap-off-study.png", "size": "1400x1400", "contains": ["OPTIONAL cap-off head study, modest short crop, happy expression"], "primary_design": false}
+  ],
+  "sources": {
+    "character_definition": "src/shader.js",
+    "engine_and_expressions": "src/engine.js",
+    "layout": ["src/sheet.html", "src/hero.html"],
+    "dev_tools": ["src/preview.html", "src/shot.sh", "src/montage.sh", "src/heads.sh"],
+    "verification_script": "src/verify/check-output-colors-and-margins.py",
+    "rebuild": "build.sh"
+  },
+  "evidence": ["measure.json", "verify-results.txt", "verification.md"],
+  "tooling": {
+    "renderer": "headless Google Chrome, WebGL2 (ANGLE Metal, Apple M1), SDF ray-marching, 2x supersample",
+    "composition": "HTML/CSS screenshot",
+    "image_generation_tool": "not available to this worker; none used",
+    "network_or_accounts_used": false,
+    "installs": false
+  },
+  "is_editable_3d_mesh": false,
+  "is_rigged": false,
+  "formats_not_provided": ["glTF", "USD", "FBX", "Blend", "OBJ"],
+  "expressions": ["neutral", "happy", "thinking", "shy", "confused", "worried", "amused", "focused"],
+  "not_done": ["backpack secondary view", "rigged mesh", "episode script / animation / publication"],
+  "older_versions_untouched": ["v1", "concepts", "claude-version", "rigged-concept-study", "casual-quiff-v3", "cap-build-v4"]
+}

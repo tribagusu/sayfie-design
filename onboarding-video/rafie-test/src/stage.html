@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Rafie test 01: show the phone (one still, one held camera)</title>
+<link rel="stylesheet" href="puppet/character/src/tokens.css">
+<link rel="stylesheet" href="mockup/style.css">
+<link rel="stylesheet" href="phone.css">
+<style>* { box-sizing: border-box; } html, body { margin: 0; background: #000; overflow: hidden; }
+#frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }</style></head>
+<body>
+<div id="frame"><canvas id="gl" width="1080" height="1920"></canvas><div id="over"></div></div>
+<script>window.CHAR_ASSETS = 'puppet/character/assets/'; window.POSE_ASSETS_BASE = 'puppet/assets/';</script>
+<script src="puppet/character/src/rig-landmarks.js"></script>
+<script src="puppet/character/src/halfbody.js"></script>
+<script src="puppet/components/catalog.js"></script>
+<script src="puppet/components/camera.js"></script>
+<script src="shot.js"></script>
+<script src="puppet/character/src/rig.js"></script>
+<script src="puppet/assets/manifest.js"></script>
+<script src="puppet/components/poser.js"></script>
+<script src="build/screen.js"></script>
+<script src="phone.js"></script>
+</body>
+</html>

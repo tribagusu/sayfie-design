@@ -1,0 +1,16 @@
+{
+  "song": "18-lofi-deepbass",
+  "model": "Stable Audio 3 Medium (sa3-medium-ARC), stabilityai/stable-audio-3-optimized, MLX f16",
+  "weights_snapshot": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "runtime_commit": "4007b6f2987bcb760626c2b4ae3e3541753984e9",
+  "prompt": "Bass-heavy chill lo-fi hip hop instrumental, warm round bass, clean modern mix, steady relaxed groove, no lead melody, leaves room for a voice, background for a talking-head video: deep warm sub bass groove up front, minimal soft drums, sparse muted chords, 76 BPM, smooth and confident",
+  "negative_prompt": "vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud",
+  "seed": 6118,
+  "cfg": 3.0,
+  "steps": 8,
+  "seconds": 60,
+  "saved": "scaled to a -1 dBFS peak by sa3_clean.py, never clipped",
+  "made": "2026-12-20T20:49:46+08:00",
+  "took_s": 48,
+  "licence": "Stability AI Community License, last updated 2024-07-05, read 2026-12-20"
+}

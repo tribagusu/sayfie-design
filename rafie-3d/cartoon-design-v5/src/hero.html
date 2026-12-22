@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Rafie v5 - hero</title>
+<style>
+  html,body{margin:0;padding:0;background:transparent}
+  #hero{position:relative;width:1600px;height:2000px;overflow:hidden}
+  #hero.bg{background:
+     radial-gradient(circle 560px at 50% 44%, rgba(90,215,235,.20) 0 97.5%, rgba(245,166,35,.85) 97.8% 99.3%, rgba(0,0,0,0) 99.6%),
+     radial-gradient(1100px 800px at 50% 88%, rgba(60,200,205,.55), rgba(60,200,205,0) 70%),
+     linear-gradient(180deg,#08265a 0%,#0a49a0 40%,#0d78b0 70%,#17aeab 100%);}
+  canvas{position:absolute;left:0;top:0}
+</style>
+<div id="hero"></div>
+<script src="shader.js"></script><script src="engine.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const transparent = q.has('transparent');
+const capOff = q.has('capoff');
+const hero = document.getElementById('hero'); if(!transparent) hero.className='bg';
+const R = new RafieRenderer();
+const o = capOff
+  ? {w:1400,h:1400,ss:2,yaw:18,pitch:4,ortho:false,fov:11,scale:1.95,target:[0.06,2.42,0],expr:'happy',cap:false,ground:false,head:[-16,2,-3]}
+  : {w:1600,h:2000,ss:2,yaw:28,pitch:4,ortho:false,fov:13,scale:3.62,target:[0,1.60,0],expr:'neutral',cap:true,ground:true,groundR:1.7,head:[-14,2,-3]};
+hero.style.width=o.w+'px'; hero.style.height=o.h+'px';
+const c = R.render(o); hero.appendChild(c);
+document.title='done';
+</script>

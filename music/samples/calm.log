@@ -1,0 +1,58 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  Fetching 3 missing weight file(s) before starting:
+
+  ⚠  not logged in to HuggingFace — anonymous downloads work but are
+     rate-limited (~50 GB/day cap on the LFS CDN). For faster, higher-limit
+     downloads, log in once with a free read-only token:
+
+       1. create an account at https://huggingface.co/join
+       2. generate a token at https://huggingface.co/settings/tokens
+          ('Read' scope is enough)
+       3. save it on this machine — pick one:
+            hf auth login              # modern (huggingface_hub ≥ 1.0)
+            huggingface-cli login      # classic; still works
+            export HF_TOKEN=hf_xxx     # one-off / scripts
+
+  ↓ downloading MLX/t5gemma_f16.npz  (from stabilityai/stable-audio-3-optimized)
+  ↓ downloading MLX/dit_medium_f16.npz  (from stabilityai/stable-audio-3-optimized)
+  ↓ downloading MLX/same_l_decoder_f32.npz  (from stabilityai/stable-audio-3-optimized)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SA3 → MLX  text-to-audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+      prompt  'Calm, warm instrumental background music for a spoken video: soft felt piano, gentle pads, light acoustic guitar, slow, 70 BPM, steady, no lead melody, spacious, quiet under a voice'
+  neg prompt  'vocals, singing, voice, lyrics, choir, speech, drums too loud, distortion, noise'
+         dit  medium          decoder  same-l    
+        σmax  1.00
+     seconds  90.0s             steps  8                  seed  1101
+   DiT dtype  fp16                cfg  3.0 (apg=1.0)
+       T_lat  969 (90.00s → trimmed to 90.0s)
+
+  [1/5] T5Gemma encode ·································  2231 ms
+        embeds (1, 256, 768) mlx.core.float16
+  [2/5] Conditioning ···································   105 ms
+        cross_attn (1, 257, 768)   global (1, 768)   neg_cross_attn ready (prompt)
+  [3/5] DiT — load + sample (8 steps, σmax=1.00)
+        load 1.5s
+        schedule  1.000 · 0.994 · 0.984 · 0.958 · 0.891 · 0.746 · 0.512 · 0.274 · 0.000
+        sample 43121 ms  (5390 ms/step)
+  [4/5] Decoder (same-l, FP32)
+        load 631 ms
+        decode chunked (chunk=128, ovl=8)  →  16028 ms   patches (1, 512, 15504)
+  [5/5] Unpatch + write WAV ····························   108 ms
+        audio (2, 3969000)   peak 1.183   rms 0.204
+
+  Peak RAM by stage
+    T5Gemma encode  ████····················    709 MB
+    Conditioning    ████····················    710 MB
+    DiT load        ███████████████·········   2.71 GB
+    DiT sample      ██████████████████████··   3.82 GB
+    Decoder load    █████████···············   1.59 GB
+    Decode          ████████████████████████   4.22 GB ←  max
+    Unpatch + WAV   █████████···············   1.65 GB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  done   63.91s wall  →  90.0s audio  →  1.41× realtime   peak RAM  4.22 GB   seed 1101
+  ▸ saved  samples/calm.wav   (/Users/agent/biz/sayfie/design/music/samples/calm.wav)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

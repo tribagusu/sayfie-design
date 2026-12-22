@@ -1,0 +1,2 @@
+SetVariables({black:{type:"color",value:"#000000"},camBg:{type:"color",value:"#1A1A1A"},camText:{type:"color",value:"#FFFFFF"},camText2:{type:"color",value:"#FFFFFFC9"},camText3:{type:"color",value:"#FFFFFF73"},camControl:{type:"color",value:"#FFFFFF2E"},camLine:{type:"color",value:"#FFFFFF29"},accent:{type:"color",value:"#F0B449"},accentInk:{type:"color",value:"#2E2008"},scrim:{type:"color",value:"#0000008C"},scrubRail:{type:"color",value:"#FFFFFF4D"}},true);
+Print("vars")

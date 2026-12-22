@@ -1,0 +1,38 @@
+/* Rafie Series Design System v1 - design tokens (PROPOSED, not approved). One place to edit colours, type and layout.
+   Values are px on a 1080 x 1920 portrait frame. No purple, violet or periwinkle anywhere (hue 248-335 is off limits). */
+@font-face { font-family: "Bricolage Grotesque"; src: url("../fonts/BricolageGrotesque.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-display: block; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("../fonts/PlusJakartaSans.ttf") format("truetype"); font-weight: 200 800; font-display: block; }
+
+:root {
+  /* Fixed Sayfie logo colours (brand.md). Do not change. */
+  --saffron: #F0B449;      /* Day chip, choice A, active spoken word */
+  --ink: #1A1300;          /* text on saffron / teal / coral; letter tiles */
+  --white: #FFFFFF;        /* spoken caption text */
+  /* Series colours */
+  --navy: #0A1A4A;         /* spoken caption strip, choice tray */
+  --cobalt: #1B4FD8;       /* YOU DECIDE header, location pin, thought outline + tag */
+  --teal: #12B5B0;         /* choice B */
+  --coral: #FF6F59;        /* choice C (optional accent, UI only, never on scene objects) */
+  --cream: #FFFCF5;        /* brand raised paper: location chip */
+  --sky: #E4EEFF;          /* thought cloud fill (pale cobalt tint, hue 218) */
+  --navy-ink: #0C2270;     /* thought text */
+  /* Solid offset shadows (the "tactile" edge under each block) */
+  --saffron-sh: #B67A1B; --teal-sh: #0B7473; --coral-sh: #B33F2E; --cobalt-sh: #102F8C; --cream-sh: #B9B1A0; --sky-sh: #8EA8DE; --navy-sh: #040E30;
+  --drop: 0 24px 32px rgba(4,12,52,.38);   /* soft drop under the solid edge */
+
+  /* Type (Bricolage = headings/labels with character, Jakarta = what people read fast) */
+  --font-display: "Bricolage Grotesque", "Arial Black", sans-serif;
+  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --fs-display: 96px;      /* YOU DECIDE */
+  --fs-speech: 50px;       /* spoken caption, Jakarta 700, line-height 1.26, max 2 lines */
+  --fs-choice: 50px;       /* choice sentence, Bricolage 800, line-height 1.08, max 3 lines */
+  --fs-thought: 46px;      /* thought text, Bricolage 600, line-height 1.18, max 2 lines */
+  --fs-chip: 46px;         /* DAY chip */
+  --fs-choice-sub: 38px;   /* C helper line */
+  --fs-label: 34px;        /* location chip, THINKING tag. Smallest text allowed in a frame */
+
+  /* Layout: recommended essential-text area (NOT verified against live Instagram UI) */
+  --safe-left: 72px; --safe-right: 160px; --safe-top: 200px; --safe-bottom: 320px;   /* text box x 72-920, y 200-1600 */
+  --col: 848px;            /* full text column width (920 - 72) */
+  --radius-card: 44px; --radius-strip: 32px; --radius-chip: 26px;
+}

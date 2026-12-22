@@ -1,0 +1,9 @@
+Scenes 1 to 3 are much better now: Tim's arm, hand and phone are one body. Keep that, and keep scene 4 exactly as it is. One change in scenes 1 to 3: the phone is too small. It is about 25% of the video's width, and in the app this video plays only about 380 points wide, so the script on the phone cannot be read. Half of the picture is his black t-shirt and arm.
+
+Make it tighter:
+1. Move the camera closer over his right shoulder (or frame tighter), so the phone is about 50% of the video's width, its top about 4% below the top edge, a little right of the centre.
+2. Keep the side of his head, his ear and the edge of his glasses at the left, and his hand holding the phone. Less of his t-shirt and arm at the bottom; the bottom edge can cut through his forearm.
+3. Re-key m1-full-take-recording.mp4 into the phone's screen after the new framing, at full resolution, so the script stays sharp. Do not enlarge an already composited frame.
+4. Same timing as now: 0:00-0:02.5 plays the recording from 0:00, 0:02.5-0:04 holds its frame at 0:02.5 while he glances to the side, 0:04-0:05.5 plays it from 0:02.5 to 0:04.
+
+Before you finish, look at a frame at 0:01 scaled down to 380 px wide: the white script lines on the phone must still be readable.

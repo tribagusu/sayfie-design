@@ -1,0 +1,55 @@
+{
+  "glasses_transform_unchanged_across_poses" : true,
+  "mean_abs_pixel_diff_vs_neutral_0_255" : {
+    "blink" : 1.451297971491228,
+    "brow_raise" : 1.7474088541666666,
+    "jaw_open" : 2.2656572094298246,
+    "look_x" : 1.0403083881578947,
+    "neutral_again" : 0,
+    "smile" : 1.9931030701754386
+  },
+  "pass_all_poses_differ" : true,
+  "pass_neutral_again_identical" : true,
+  "reloaded_morph_nodes" : {
+    "brow_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "brow_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "head_skin" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ]
+  }
+}

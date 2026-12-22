@@ -1,0 +1,212 @@
+[
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "checkmark.circle.fill",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "pause.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "xmark",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "arrow.down.to.line",
+    "w" : 129,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 100,
+    "name" : "infinity",
+    "w" : 190,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 154,
+    "name" : "captions.bubble",
+    "w" : 172,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "rectangle.inset.bottomtrailing.filled",
+    "w" : 180,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 194,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "arrow.right.and.line.vertical.and.arrow.left",
+    "w" : 227,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 116,
+    "name" : "textformat",
+    "w" : 181,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "calendar",
+    "w" : 159,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "info.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "exclamationmark.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "wifi.slash",
+    "w" : 170,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "hourglass",
+    "w" : 107,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "clock",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "checkmark",
+    "w" : 148,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 154,
+    "name" : "clock",
+    "w" : 154,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.backward",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "gearshape",
+    "w" : 156,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 48,
+    "name" : "ellipsis",
+    "w" : 141,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "doc.text",
+    "w" : 138,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "checkmark.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 117,
+    "name" : "arrow.up.right",
+    "w" : 127,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

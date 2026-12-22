@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F3 Portrait, Frame 16:9 at Fit, paused",x:948,y:0,G:Geo(414,896,XR_P,R169),label:"16:9, 414 x 232.9 at y 331.6",take:true,caption:C_SISTER_169,video:[1920,1080],controls:true,outline:true,t:"0:24",frac:24/70,glyph:"play",home:true});

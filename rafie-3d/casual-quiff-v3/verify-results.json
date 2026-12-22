@@ -1,0 +1,97 @@
+{
+  "banned_material_hits" : [
+
+  ],
+  "banned_name_hits" : [
+
+  ],
+  "face_only_render_mean_abs_diff_vs_hair_v2_0_255" : 9.7313596491228069e-05,
+  "hair_bbox_head_local_xyz_max" : [
+    0.28707140684127808,
+    0.82946377992630005,
+    0.33331766724586487
+  ],
+  "hair_bbox_head_local_xyz_min" : [
+    -0.30183464288711548,
+    -0.14692239463329315,
+    -0.30671206116676331
+  ],
+  "hair_is_child_of_head_rigid" : true,
+  "hair_material" : "hair_v3_matte",
+  "hair_node_present_after_reload" : true,
+  "hair_vertex_count" : 128636,
+  "has_tshirt_node" : true,
+  "material_names" : [
+    "backdrop_cobalt_teal",
+    "backpack_dark_fabric",
+    "backpack_trim",
+    "brows",
+    "eye_catchlight",
+    "eye_iris",
+    "eye_iris_rim",
+    "eye_pupil",
+    "eye_white",
+    "hair_v3_matte",
+    "mouth_inside_dark",
+    "sandal_sole",
+    "sandal_strap",
+    "shorts_black",
+    "skin",
+    "skin_body",
+    "teeth",
+    "tongue",
+    "tshirt_offwhite"
+  ],
+  "mean_abs_pixel_diff_vs_neutral_0_255" : {
+    "blink" : 0.58405427631578943,
+    "brow_raise" : 0.53405907346491233,
+    "jaw_open" : 0.92842379385964913,
+    "look_x" : 0.42529331140350879,
+    "neutral_again" : 0,
+    "smile" : 0.67937157346491228
+  },
+  "pass_all_poses_differ" : true,
+  "pass_neutral_again_identical" : true,
+  "reloaded_morph_nodes" : {
+    "brow_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "brow_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "head_skin" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ]
+  }
+}

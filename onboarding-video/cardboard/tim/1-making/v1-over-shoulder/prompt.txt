@@ -1,0 +1,30 @@
+Make a short silent looping clip, 3:4 portrait (1080x1440), 7 seconds, for page 1 of the onboarding in Sayfie, an iPhone app where people practise speaking English on camera. It shows Tim recording himself while his script scrolls right under the camera, so he can read it and still look at his viewers. No sound at all: no voice, no music, no effects. The app shows its own text above and below the video, so put no words on screen.
+
+Tim: use 00-tim-front.png and 00-tim-room-from-behind.jpg. Same man in every shot: black glasses, short black hair, plain black t-shirt, a calm friendly face. Same room: a warm, dim living room in the evening, a lamp glowing on the left, a bookshelf, plants, a framed print. Photoreal, like the reference photos. Generate Tim only where a scene says "generate". Never change the app recording: it is the real app.
+
+1. 0:00-0:02.5 | Over Tim's right shoulder (one shot, see "The phone and its screen"), he holds his iPhone upright at about arm's length in front of his face. On its screen: m1-full-take-recording.mp4 from 0:00 to 0:02.5 | no text | Locked camera, the back of his head and his ear soft at the left third, the phone sharp. The script scrolls up on the screen and the red timer counts. His head moves a little as he talks to the phone.
+2. 0:02.5-0:04 | The same shot. On the screen: the frame of m1-full-take-recording.mp4 at 0:02.5, held still | no text | He stops talking and glances to the side with a small smile, as if finding his next words. The script waits for him.
+3. 0:04-0:05.5 | The same shot. On the screen: m1-full-take-recording.mp4 from 0:02.5 to 0:04 | no text | He looks back at the phone and goes on talking; the script scrolls again.
+4. 0:05.5-0:07 | Generate: Tim from his left side, a little in front, arm straight, the phone up at eye height | no text | His thumb taps the phone once (the Stop button), then he grins at the phone with a small nod. The phone's screen is not visible. Hard cut back to scene 1 at the end, so the clip loops.
+
+Each scene above is: time | picture | text on screen | what happens.
+
+The phone and its screen:
+- A plain black iPhone with thin bezels, no case, no logo. The phone is about 52% of the video's width, centred a little right of the middle, its top about 4% below the top edge.
+- Fit the recording exactly inside the phone's screen, filling it edge to edge with rounded corners. Never crop, redraw, blur, speed up or relight it. Do not add any text, icon or UI that is not in it.
+- The recording moves with the phone as if it is the phone's own screen. Keep the phone almost flat to the camera so the script stays readable.
+- Scenes 1, 2 and 3 use the same camera position, so only the screen and Tim's head change between them.
+- Scenes with the phone are ONE generated shot of Tim, not layers. First generate the shot: the camera just behind his right shoulder, a little above. We see the back and side of his head on the left, his right shoulder, and his right arm reaching forward, elbow a little bent, his right hand holding the phone upright about 40 cm in front of his face. Frame it tight: the phone about 50% of the video's width, his head, ear and glasses at the left, the bottom edge cutting through his forearm. The arm runs unbroken from his shoulder to his hand: one body. Render the phone's screen as flat pure green #00FF00, then key the app into the green, so it moves with his hand.
+- Never paste a separate hand or phone over the room, and never bring a hand in from the edge of the frame.
+
+Style:
+- Calm and warm, like a quiet evening at home. Soft lamp light, slow small movements, no camera shake.
+- No glitch, flashes, zooms, confetti or stock effects.
+- Keep the bottom-right corner (the last 16% of the width and height) free of anything important: the app puts a Pause button there.
+
+Do not add:
+- Any words, captions, titles, logos, likes, hearts, comments or counts.
+- A tripod, a ring light, a microphone, another person or a second phone.
+- Any highlight on the script's words: the app does not light words while recording.
+
+Before you finish, scale a phone frame down to 380 px wide and check the app's text on the phone is still readable. Then look at one frame from each scene: his head, shoulder, arm, hand and phone are one connected body in one shot, the recording sits exactly inside the phone's screen and the script is readable, the script is still during scene 2 and moves in scenes 1 and 3, Tim looks the same in every scene, and the last frame cuts cleanly to the first.

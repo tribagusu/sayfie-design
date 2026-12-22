@@ -1,0 +1,1 @@
+const ids=["A","B","C","D"].map((v,i)=>{const s=ScriptPage("03b-"+v+" Script, long script, keyboard down",i*500,3100,S0,{titleText:"Our Coffee Story",footer:{count:"697 words · 5 min 20 sec to read aloud"},editor:{v,paras:STORY,start:6}});Done(s);Probs(s);return s});Exp(ids);

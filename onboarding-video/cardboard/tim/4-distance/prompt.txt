@@ -1,0 +1,27 @@
+Make a short silent looping clip, 4:3 landscape (1440x1080), 6 seconds, for a recording tip in Sayfie, an iPhone app where people practise speaking English on camera. The tip is "Hold your phone with your arm straight": with the phone too close, the camera sees only your face and your eyes drop to read; with your arm straight, you look at the lens and talk naturally. No sound at all: no voice, no music, no effects. The app shows the tip's title above the video, so put no words on screen.
+
+Tim: generate him from 00-tim-front.png and 00-tim-room-from-behind.jpg. Same man in every shot: black glasses, short black hair, plain black t-shirt, a calm friendly face. Same room: a warm, dim living room in the evening, a lamp glowing, a bookshelf, plants, a framed print. Photoreal, like the reference photos. He holds a plain black iPhone in his right hand, front camera toward him; its screen is never visible.
+
+1. 0:00-0:01.5 | Generate: Tim from his left side, standing or sitting, holding the phone close to his face, elbow bent, about 25 cm away | d-mark-cross.png | Almost still: only a small breathing sway.
+2. 0:01.5-0:02.5 | Generate: Tim from the front, what the phone's camera sees when it is this close: his face fills the frame, cut off at the chin and the top of his head | d-mark-cross.png | His eyes drop down to read and come back up, twice, each about 0.2 s. His mouth moves a little.
+3. 0:02.5-0:04 | Generate: the same side view as scene 1 | d-mark-cross.png, then d-mark-check.png | His arm moves out until it is straight, the phone at eye height, about 60 cm away (1 s, easing out). When the arm is straight, the cross changes to the check with a small pop (scale to 1.1 and back, 0.15 s).
+4. 0:04-0:06 | Generate: Tim from the front, framed like 00-tim-front.png: head and shoulders, room behind him | d-mark-check.png | His eyes stay on the lens and he talks naturally, with a small smile. The arm never comes back. In the last 0.2 s dip to black, then cut to scene 1 so the clip loops.
+
+Each scene above is: time | picture | text on screen | what happens.
+
+The marks:
+- Use d-mark-cross.png and d-mark-check.png as they are. Do not redraw or recolour them. The cross is white and never turns red: being close is not an error.
+- Place the mark at the top left, 130 px wide (12% of the video's height), 48 px from the left and top edges, in every scene. It stays still while the picture moves.
+
+Style:
+- Calm and warm. Soft lamp light, slow eased movements, no camera shake. The side views and the front views keep the same room and light.
+- No glitch, flashes, zooms or stock effects.
+- Keep the bottom-right corner (the last 16% of the width and height) free of anything important: the app puts a Pause button there.
+
+Do not add:
+- Any words, captions, arrows, distance numbers, rulers or logos.
+- A selfie stick, a tripod, a second person or a phone screen facing the viewer.
+
+Also export one still, 1440x1080: the left half is a frame of scene 1 with the cross, the right half a frame of scene 3 at the end with the check, side by side with a 3 px black line between them. Centre Tim in each half.
+
+Before you finish, look at one frame from each scene: Tim looks the same in all four, the close front shot really reads as "too close", the arm is fully straight before the check appears, and the mark sits in the same place in every scene.

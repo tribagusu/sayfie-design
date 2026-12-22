@@ -1,0 +1,40 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SA3 → MLX  text-to-audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+      prompt  'Study focus chill lo-fi hip hop instrumental, warm round bass, clean modern mix, steady relaxed groove, no lead melody, leaves room for a voice, background for a talking-head video: steady soft drums, warm simple bass, quiet electric piano, 74 BPM, calm and concentrated'
+  neg prompt  'vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud'
+         dit  medium          decoder  same-l    
+        σmax  1.00
+     seconds  60.0s             steps  8                  seed  6120
+   DiT dtype  fp16                cfg  3.0 (apg=1.0)
+       T_lat  646 (60.00s → trimmed to 60.0s)
+
+  [1/5] T5Gemma encode ·································   363 ms
+        embeds (1, 256, 768) mlx.core.float16
+  [2/5] Conditioning ···································    50 ms
+        cross_attn (1, 257, 768)   global (1, 768)   neg_cross_attn ready (prompt)
+  [3/5] DiT — load + sample (8 steps, σmax=1.00)
+        load 1.2s
+        schedule  1.000 · 0.994 · 0.984 · 0.958 · 0.891 · 0.746 · 0.512 · 0.274 · 0.000
+        sample 31622 ms  (3953 ms/step)
+  [4/5] Decoder (same-l, FP32)
+        load 686 ms
+        decode chunked (chunk=128, ovl=8)  →  9940 ms   patches (1, 512, 10336)
+raw peak 2.152, scaled by 0.414
+  [5/5] Unpatch + write WAV ····························    35 ms
+        audio (2, 2646000)   peak 2.152   rms 0.365
+
+  Peak RAM by stage
+    T5Gemma encode  ████····················    709 MB
+    Conditioning    ████····················    710 MB
+    DiT load        █████████████████·······   2.71 GB
+    DiT sample      ████████████████████████   3.86 GB ←  max
+    Decoder load    ██████████··············   1.59 GB
+    Decode          ██████████████████████··   3.47 GB
+    Unpatch + WAV   ██████████··············   1.63 GB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  done   43.99s wall  →  60.0s audio  →  1.36× realtime   peak RAM  3.86 GB   seed 6120
+  ▸ saved  library/20-lofi-focus.wav   (/Users/agent/biz/sayfie/design/music/library/20-lofi-focus.wav)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

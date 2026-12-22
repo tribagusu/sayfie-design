@@ -1,0 +1,5 @@
+const a=ProjectsPage("05a Projects at AX5",0,4300,S5,{fill:l=>CARDS.slice(0,2).forEach(c=>ProjectCard(l,S5,c))});Done(a);Probs(a);
+const b=ProjectsPage("05b Projects, empty, at AX5, scrolled to its buttons",500,4300,S5,{scroll:90,scrolled:true,fill:l=>{const w=Fr(l,{name:"empty wrap",width:"fill_container",layout:"vertical",padding:[6,0,0,0]});EmptyBlock(w,S5,{icon:"file-text",title:"No projects yet",message:"Bring your own words, or try the sample script and record your first video in a minute."});const bw=Fr(w,{name:"buttons (inline at AX sizes, not docked)",width:"fill_container",layout:"vertical",gap:8,padding:[20,0,0,0]});Btn(bw,S5,"Try the sample script","p");Btn(bw,S5,"New script","s")}});Done(b);Probs(b);
+const c=ScriptPage("05c Script at AX5",1000,4300,S5,{titleText:"Our Coffee Story",footer:{count:"697 words · 5 min 20 sec to read aloud",S:Object.assign({},S5,{foot:23})},editor:{paras:STORY,start:0}});Done(c);Probs(c);
+const d=Takes("05d Camera primer at AX5",1500,4300,S0);PrimerSheetAX(d,S5);Done(d);Probs(d);
+Exp([a,b,c,d]);

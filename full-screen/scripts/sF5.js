@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F5 At the kept end, Play again",x:1422,y:0,G:Geo(414,896,XR_P,R916),label:"9:16 (Original), the last frame held",take:true,caption:C_SOON,video:[1080,1920],controls:true,t:"1:10",frac:1,glyph:"again",home:true});

@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8>
+<style>html,body{margin:0;background:linear-gradient(180deg,#0b3a8a,#0f8fb0 70%,#18b3aa);height:100%} canvas{display:block} pre{position:absolute;top:0;left:0;color:#fff;font:12px monospace;margin:0;white-space:pre-wrap}</style>
+<body><script src="shader.js"></script><script src="engine.js"></script>
+<script>
+const q = JSON.parse(decodeURIComponent(location.hash.slice(1)||'%7B%7D'));
+try{
+  const R = new RafieRenderer();
+  const o = Object.assign({w:700,h:1000,scale:3.5,target:[0,1.58,0],ortho:true,pitch:3,yaw:0,ss:2},q);
+  const t0=performance.now();
+  const c = R.render(o);
+  document.body.appendChild(c);
+  document.title='done '+Math.round(performance.now()-t0)+'ms';
+}catch(e){ const p=document.createElement('pre'); p.textContent=String(e); document.body.appendChild(p); }
+</script>

@@ -1,0 +1,15 @@
+{
+  "song": "lofi-2",
+  "model": "Stable Audio 3 Medium (sa3-medium-ARC), stabilityai/stable-audio-3-optimized, MLX f16",
+  "weights_snapshot": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "runtime_commit": "4007b6f2987bcb760626c2b4ae3e3541753984e9",
+  "prompt": "Chill lo-fi instrumental with a prominent smooth bass groove: warm sub bass, laid-back boom bap beat, muted jazzy guitar chords, soft tape warmth, 85 BPM, calm and confident, simple and repetitive, background for speech",
+  "negative_prompt": "vocals, singing, voice, lyrics, choir, speech, drums too loud, distortion, noise",
+  "seed": 4202,
+  "cfg": 3.0,
+  "steps": 8,
+  "seconds": 120,
+  "made": "2026-12-20T19:23:08+08:00",
+  "took_s": 90,
+  "licence": "Stability AI Community License, last updated 2024-07-05, read 2026-12-20"
+}

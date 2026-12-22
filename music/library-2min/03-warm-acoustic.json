@@ -1,0 +1,16 @@
+{
+  "song": "03-warm-acoustic",
+  "model": "Stable Audio 3 Medium (sa3-medium-ARC), stabilityai/stable-audio-3-optimized, MLX f16",
+  "weights_snapshot": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "runtime_commit": "4007b6f2987bcb760626c2b4ae3e3541753984e9",
+  "prompt": "Warm acoustic instrumental: fingerpicked acoustic guitar, soft upright bass, light shaker, 90 BPM, friendly and personal, clean modern mix, steady, no lead melody, leaves room for a voice, instrumental background for a talking-head video",
+  "negative_prompt": "vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud",
+  "seed": 5103,
+  "cfg": 3.0,
+  "steps": 8,
+  "seconds": 120,
+  "saved": "scaled to a -1 dBFS peak by sa3_clean.py, never clipped",
+  "made": "2026-12-20T20:13:44+08:00",
+  "took_s": 94,
+  "licence": "Stability AI Community License, last updated 2024-07-05, read 2026-12-20"
+}

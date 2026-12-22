@@ -1,0 +1,71 @@
+{
+  "glasses_transform_unchanged_across_poses" : true,
+  "hair_bbox_head_local_xyz_max" : [
+    0.27040979266166687,
+    0.4268353283405304,
+    0.32595908641815186
+  ],
+  "hair_bbox_head_local_xyz_min" : [
+    -0.27959755063056946,
+    -0.14692322909832001,
+    -0.31491783261299133
+  ],
+  "hair_is_child_of_head_rigid" : true,
+  "hair_material" : "hair_v2_matte",
+  "hair_node_present_after_reload" : true,
+  "hair_vertex_count" : 60499,
+  "mean_abs_pixel_diff_vs_neutral_0_255" : {
+    "blink" : 1.4511348684210525,
+    "brow_raise" : 1.6845518092105263,
+    "jaw_open" : 2.2656832510964913,
+    "look_x" : 1.0402604166666667,
+    "neutral_again" : 6.853070175438596e-07,
+    "smile" : 1.9931229440789473
+  },
+  "no_hair_face_render_mean_abs_diff_vs_parent_0_255" : 0.001064967105263158,
+  "old_hair_removed_from_saved_scene" : true,
+  "pass_all_poses_differ" : true,
+  "pass_neutral_again_identical" : true,
+  "reloaded_morph_nodes" : {
+    "brow_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "brow_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "head_skin" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_L_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "lash_R_viewer" : [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ]
+  }
+}

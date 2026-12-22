@@ -1,0 +1,16 @@
+{
+  "song": "05-minimal-tech",
+  "model": "Stable Audio 3 Medium (sa3-medium-ARC), stabilityai/stable-audio-3-optimized, MLX f16",
+  "weights_snapshot": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+  "runtime_commit": "4007b6f2987bcb760626c2b4ae3e3541753984e9",
+  "prompt": "Minimal modern tech instrumental: soft pulsing synth arpeggio, clean electronic drums, deep warm sub bass, airy pads, 100 BPM, confident and focused, clean modern mix, steady, no lead melody, leaves room for a voice, instrumental background for a talking-head video",
+  "negative_prompt": "vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud",
+  "seed": 5105,
+  "cfg": 3.0,
+  "steps": 8,
+  "seconds": 120,
+  "saved": "scaled to a -1 dBFS peak by sa3_clean.py, never clipped",
+  "made": "2026-12-20T20:16:58+08:00",
+  "took_s": 93,
+  "licence": "Stability AI Community License, last updated 2024-07-05, read 2026-12-20"
+}

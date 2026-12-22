@@ -1,0 +1,40 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  SA3 → MLX  text-to-audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+      prompt  'Chill modern R&B instrumental: smooth Rhodes chords, deep warm 808 bass, soft trap-style hi-hats, lush pads, 75 BPM, smooth and intimate, clean modern mix, steady, no lead melody, leaves room for a voice, instrumental background for a talking-head video'
+  neg prompt  'vocals, singing, voice, lyrics, choir, speech, vinyl crackle, crackling, hiss, static, noise, tape noise, distortion, clipping, drums too loud'
+         dit  medium          decoder  same-l    
+        σmax  1.00
+     seconds  120.0s            steps  8                  seed  5110
+   DiT dtype  fp16                cfg  3.0 (apg=1.0)
+       T_lat  1292 (120.00s → trimmed to 120.0s)
+
+  [1/5] T5Gemma encode ·································   420 ms
+        embeds (1, 256, 768) mlx.core.float16
+  [2/5] Conditioning ···································    58 ms
+        cross_attn (1, 257, 768)   global (1, 768)   neg_cross_attn ready (prompt)
+  [3/5] DiT — load + sample (8 steps, σmax=1.00)
+        load 1.4s
+        schedule  1.000 · 0.994 · 0.984 · 0.958 · 0.891 · 0.746 · 0.512 · 0.274 · 0.000
+        sample 63657 ms  (7957 ms/step)
+  [4/5] Decoder (same-l, FP32)
+        load 658 ms
+        decode chunked (chunk=128, ovl=8)  →  20934 ms   patches (1, 512, 20672)
+raw peak 1.342, scaled by 0.664
+  [5/5] Unpatch + write WAV ····························   188 ms
+        audio (2, 5292000)   peak 1.342   rms 0.264
+
+  Peak RAM by stage
+    T5Gemma encode  ████····················    709 MB
+    Conditioning    ████····················    710 MB
+    DiT load        ██████████████··········   2.71 GB
+    DiT sample      ████████████████████····   3.81 GB
+    Decoder load    ████████················   1.59 GB
+    Decode          ████████████████████████   4.50 GB ←  max
+    Unpatch + WAV   █████████···············   1.67 GB
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  done   87.50s wall  →  120.0s audio  →  1.37× realtime   peak RAM  4.50 GB   seed 5110
+  ▸ saved  library/10-chill-rnb.wav   (/Users/agent/biz/sayfie/design/music/library/10-chill-rnb.wav)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

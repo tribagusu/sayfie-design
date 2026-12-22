@@ -1,0 +1,97 @@
+{
+  "summary": "Rafie casual-quiff v3: glasses removed, hoodie replaced by plain off-white short-sleeve crew-neck T-shirt (untucked, no logo), tall swept-up-and-back clump quiff; same face and facial controls as hair-v2. Prototype study, not approved, not published.",
+  "status": "prototype, not approved, not published",
+  "base": "../rigged-concept-study/hair-v2 (read only, unchanged)",
+  "outputs": {
+    "character-sheet.png": {
+      "size": "3498x1322",
+      "content": "FRONT, 3/4, SIDE, BACK full body + PORTRAIT, live renders"
+    },
+    "hero.png": {
+      "size": "1350x1800"
+    },
+    "facial-controls.png": {
+      "size": "3160x1268",
+      "content": "NEUTRAL, SMILE, BLINK, MOUTH OPEN, rig-driven live renders"
+    },
+    "version-comparison.png": {
+      "size": "2204x2222",
+      "content": "original rig study | hair v2 | v3; older images read only"
+    },
+    "rafie-casual-quiff-v3.scn": {
+      "bytes": 60536717,
+      "content": "editable SceneKit scene, reload verified"
+    },
+    "facial-controls.json": {},
+    "README.md": {},
+    "verification.md": {},
+    "verify-results.json": {},
+    "src/": {
+      "content": "Swift build and render source"
+    },
+    "build.sh": {},
+    "render-cache/": {
+      "content": "intermediate renders, reload poses, logs"
+    }
+  },
+  "founder_changes": [
+    "remove glasses entirely",
+    "taller exaggerated swept-up/back quiff inspired by tall swooping silhouette (not a copy of any character)",
+    "hoodie replaced by casual shirt; default assumption: plain off-white short-sleeve crew-neck T-shirt, untucked, no logo"
+  ],
+  "preserved": [
+    "black shorts",
+    "dark sandals",
+    "dark backpack",
+    "face geometry (diff vs hair-v2 face-only render 0.0001/255)",
+    "all facial controls: blink_L, blink_R, smile, jaw_open, brow_raise, look_x, look_y"
+  ],
+  "rig": {
+    "type": "SCNMorpher blendshapes (skin, brows, lashes) + rigid eyes/teeth/tongue/hair; no body skeleton, static A-pose",
+    "morph_targets": [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ]
+  },
+  "hair": {
+    "mesh": "hair",
+    "vertices": 128636,
+    "clumps_front": 9,
+    "clumps_back": 3,
+    "top_above_skull_head_units": 0.52,
+    "v2_top_above_skull_head_units": 0.12,
+    "material": "hair_v3_matte"
+  },
+  "wardrobe_nodes": [
+    "tshirt",
+    "arm_R_viewer",
+    "arm_L_viewer",
+    "shorts",
+    "sandal_*",
+    "backpack*"
+  ],
+  "removed_nodes": [
+    "glasses_frame",
+    "glasses_lenses",
+    "hoodie",
+    "hoodie_cord_*",
+    "hair_v1_reference"
+  ],
+  "framing": {
+    "hero_and_sheet_camera_distance": 12.8,
+    "portrait_distance": 5.0,
+    "face_distance": 3.9,
+    "note": "cameras widened for the tall hair; hair not shortened"
+  },
+  "build": "zsh build.sh (swiftc, SceneKit, Metal; no network, no installs)",
+  "not_done": [
+    "no episode script",
+    "no production animation",
+    "no public release",
+    "no testing in other tools or USDZ/glTF"
+  ]
+}

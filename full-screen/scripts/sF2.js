@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F2 Portrait, paused, controls shown",x:474,y:0,G:Geo(414,896,XR_P,R916),label:"9:16 (Original), 414 x 736 at y 80",take:true,caption:C_SISTER_916,video:[1080,1920],controls:true,t:"0:24",frac:24/70,glyph:"play",home:true});

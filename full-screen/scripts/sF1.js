@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F1 Portrait, playing, controls hidden",x:0,y:0,G:Geo(414,896,XR_P,R916),label:"9:16 (Original), 414 x 736 at y 80",take:true,broll:IMG.beans,caption:C_SHOP,video:[1080,1920]});

@@ -1,0 +1,14 @@
+Scenes 1 to 3 (0:00-0:05.5) are wrong. Tim's head and the hand holding the phone are two separate pieces pasted together: the head is blurred on the left, and the hand comes in from the bottom right edge, not connected to his body, so it looks like someone else's hand. Remake only scenes 1 to 3 as one single shot. Keep scene 4 (0:05.5-0:07) exactly as it is.
+
+How to make the shot:
+1. Generate one photoreal shot of Tim (00-tim-front.png), same room, camera just behind his right shoulder and a little above. We see the back and side of his head on the left, his right shoulder, and his right arm reaching forward, elbow a little bent, his right hand holding the phone upright about 40 cm in front of his face. The arm runs unbroken from his shoulder to his hand: one body, one picture.
+2. In that shot the phone's screen is flat pure green #00FF00, almost flat to the camera.
+3. Key m1-full-take-recording.mp4 into the green screen, so the recording moves with his hand. Keep the timing: 0:00-0:02.5 plays the recording from 0:00 to 0:02.5, 0:02.5-0:04 holds its frame at 0:02.5, 0:04-0:05.5 plays it from 0:02.5 to 0:04.
+4. Tim moves as one: his head turns a little as he talks, his hand and the phone sway slightly with his arm. In scene 2 he glances to the side with a small smile, then back to the phone in scene 3.
+
+Do not:
+- Paste a separate hand or phone over the room.
+- Bring a hand in from the edge of the frame.
+- Change the recording on the screen (no crop, blur, redraw or speed change).
+
+Before you finish, look at frames at 0:01, 0:03 and 0:05: his head, shoulder, arm, hand and phone are one connected body, the script on the screen is sharp and readable, and the cut at 0:05.5 to scene 4 and the loop back to 0:00 are clean.

@@ -1,0 +1,85 @@
+{
+  "controls" : [
+    {
+      "effect" : "viewer-left eyelids close (0 open, 1 closed)",
+      "max" : 1,
+      "mechanism" : "morph",
+      "min" : 0,
+      "name" : "blink_L",
+      "neutral" : 0
+    },
+    {
+      "effect" : "viewer-right eyelids close (0 open, 1 closed)",
+      "max" : 1,
+      "mechanism" : "morph",
+      "min" : 0,
+      "name" : "blink_R",
+      "neutral" : 0
+    },
+    {
+      "effect" : "mouth corners out and up, cheeks lift, lower lids rise a little",
+      "max" : 1,
+      "mechanism" : "morph",
+      "min" : 0,
+      "name" : "smile",
+      "neutral" : 0
+    },
+    {
+      "effect" : "jaw rotates about a hinge up to 12.3 degrees; lips part; lower teeth and tongue follow; lip_seal fades out automatically",
+      "max" : 1,
+      "mechanism" : "morph+transform",
+      "min" : 0,
+      "name" : "jaw_open",
+      "neutral" : 0
+    },
+    {
+      "effect" : "brows and forehead skin lift",
+      "max" : 1,
+      "mechanism" : "morph",
+      "min" : 0,
+      "name" : "brow_raise",
+      "neutral" : 0
+    },
+    {
+      "effect" : "eyes turn toward viewer-left (-1) or viewer-right (+1), up to 0.35 rad",
+      "max" : 1,
+      "mechanism" : "transform",
+      "min" : -1,
+      "name" : "look_x",
+      "neutral" : 0
+    },
+    {
+      "effect" : "eyes turn down (-1) or up (+1), up to 0.22 rad",
+      "max" : 1,
+      "mechanism" : "transform",
+      "min" : -1,
+      "name" : "look_y",
+      "neutral" : 0
+    }
+  ],
+  "morph_nodes" : [
+    "head_skin",
+    "brow_R_viewer",
+    "brow_L_viewer",
+    "lash_R_viewer",
+    "lash_L_viewer"
+  ],
+  "morph_targets" : [
+    "blink_L",
+    "blink_R",
+    "smile",
+    "jaw_open",
+    "lip_seal",
+    "brow_raise"
+  ],
+  "note" : "L\/R are viewer-left \/ viewer-right. lip_seal is an internal corrective driven by jaw_open (1 - 5*jaw_open, clamped); it is not a user control.",
+  "rigid_parts" : [
+    "eye_R_viewer",
+    "eye_L_viewer",
+    "rig_jaw_pivot (teeth_lower, tongue)",
+    "teeth_upper",
+    "glasses_frame",
+    "glasses_lenses",
+    "hair"
+  ]
+}

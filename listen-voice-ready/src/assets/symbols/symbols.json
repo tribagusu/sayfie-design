@@ -1,0 +1,310 @@
+[
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "backward.end",
+    "w" : 139,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "forward.end",
+    "w" : 139,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "arrow.counterclockwise",
+    "w" : 134,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "backward.end.fill",
+    "w" : 157,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "forward.end.fill",
+    "w" : 157,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "pause.fill",
+    "w" : 115,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "play.fill",
+    "w" : 115,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "pause.fill",
+    "w" : 112,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "arrow.counterclockwise",
+    "w" : 135,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 166,
+    "name" : "gobackward",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 166,
+    "name" : "arrow.trianglehead.counterclockwise",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 144,
+    "name" : "repeat.1",
+    "w" : 173,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "arrow.uturn.backward",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "chevron.up.chevron.down",
+    "w" : 123,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.down",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "checkmark",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "record.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.backward",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "person.wave.2",
+    "w" : 163,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "waveform",
+    "w" : 151,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 127,
+    "name" : "pencil",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "xmark",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "clock",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "wifi.slash",
+    "w" : 170,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "exclamationmark.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "checkmark.circle.fill",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "creditcard",
+    "w" : 180,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 161,
+    "name" : "person.crop.circle.badge.questionmark",
+    "w" : 173,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "pencil",
+    "w" : 136,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "minus.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "speaker.wave.2",
+    "w" : 183,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "checkmark",
+    "w" : 143,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 49,
+    "name" : "ellipsis",
+    "w" : 143,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "star",
+    "w" : 165,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "star.fill",
+    "w" : 165,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "stop.fill",
+    "w" : 136,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "arrow.down.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "pause.circle",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

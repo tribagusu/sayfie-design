@@ -1,0 +1,36 @@
+Make a short silent looping clip, 3:4 portrait (1080x1440), 9 seconds, for page 3 of the onboarding in Sayfie, an iPhone app where people practise speaking English on camera. It shows Tim adding captions to his video, tapping Export, and then his one video reaching people around the world. No sound at all: no voice, no music, no effects. The app shows its own text above and below the video, so put no words on screen.
+
+Tim: use 00-tim-front.png and 00-tim-room-from-behind.jpg. Same man in every shot: black glasses, short black hair, plain black t-shirt. Same room: a warm, dim living room in the evening, a lamp glowing on the left, a bookshelf, plants, a framed print. Photoreal, like the reference photos. Never change the app screenshots or the cards: they are the real app and his real video.
+
+1. 0:00-0:02.4 | Over Tim's right shoulder (one shot, see "The phone and its screen"), he holds his iPhone upright in front of him. On its screen: s2-edit-playing-a.png, then s3-edit-playing-b.png at 0:01.2 | no text | Locked camera, the back of his head and his ear soft at the left third, the phone sharp. His video plays on the phone with its captions; the screenshots change with a hard cut, so the caption moves on.
+2. 0:02.4-0:03.4 | The same shot, s3-edit-playing-b.png on the screen | no text | The index finger of his left hand reaches up to the phone and taps Export at x 85%, y 9.6%. While the finger is down, the white Export button turns light grey #C9C9C9 for 0.15 s, then white again. No sheet or menu opens.
+3. 0:03.4-0:04.9 | The whole shot shrinks into a dark world map | no text | The camera pulls back: the shot of Tim and his phone scales down (ease in and out, 1.2 s) inside a thin saffron #F0B449 frame until it is a small saffron pin on Southeast Asia. Around it a dark world map fades in: black, with a soft warm glow in the middle, and the land drawn only as a grid of small dots in white at about 25%. No country names, borders, labels or logos.
+4. 0:04.9-0:07.4 | The map | no text | Every 0.5 s a thin dashed saffron arc draws out from his pin (0.3 s, bowing upward) and a small card pops up at its end (scale 0 to 1.1 to 1, 0.25 s). Five places, in this order: North America, Europe, South America, Africa, Australia. The cards are s-card-1.png, s-card-2.png, s-card-3.png, s-card-1.png, s-card-2.png.
+5. 0:07.4-0:09 | The map with all five cards | no text | Hold. His pin pulses once (scale 1 to 1.4 and back, 0.6 s). Hard cut back to scene 1 at the end, so the clip loops.
+
+Each scene above is: time | picture | text on screen | what happens.
+
+The phone and its screen (scenes 1 to 3):
+- A plain black iPhone with thin bezels, no case, no logo. The phone is about 52% of the video's width, centred a little right of the middle, its top about 4% below the top edge.
+- Fit each screenshot exactly inside the phone's screen, filling it edge to edge with rounded corners. Never crop, redraw, blur or relight it. Do not add any text, icon or UI that is not in the screenshot.
+- The screenshot moves with the phone as if it is the phone's own screen. Keep the phone almost flat to the camera so the screen stays readable.
+- x is % from the left and y is % from the top of the screenshot.
+- Scenes with the phone are ONE generated shot of Tim, not layers. First generate the shot: the camera just behind his right shoulder, a little above. We see the back and side of his head on the left, his right shoulder, and his right arm reaching forward, elbow a little bent, his right hand holding the phone upright about 40 cm in front of his face. Frame it tight: the phone about 50% of the video's width, his head, ear and glasses at the left, the bottom edge cutting through his forearm. The arm runs unbroken from his shoulder to his hand: one body. Render the phone's screen as flat pure green #00FF00, then key the app into the green, so it moves with his hand.
+- Never paste a separate hand or phone over the room, and never bring a hand in from the edge of the frame.
+
+The cards (scenes 4 and 5):
+- Each card is the whole image file, 9:16, about 11% of the video's width, with a 2 px saffron #F0B449 border, small rounded corners and a small saffron pointer under it to the arc's end.
+- Use the card files as they are. Do not redraw his face or the caption.
+- Spread the five cards so none overlaps another or the pin.
+
+Style:
+- Calm and warm. Slow, eased movements, no camera shake.
+- No glitch, flashes, confetti or stock effects.
+- Keep the bottom-right corner (the last 16% of the width and height) free of anything important: the app puts a Pause button there.
+
+Do not add:
+- Any words, captions, titles or logos beyond what is inside the screenshots and cards.
+- Likes, hearts, comments, view counts, usernames, other people's faces, platform logos, a cloud or a server. Everything starts from Tim's pin: he sends his own video.
+- A Share sheet, a music track or a music button.
+
+Before you finish, scale a phone frame down to 380 px wide and check the app's text on the phone is still readable. Then look at one frame from each scene: his head, shoulder, arm, hand and phone are one connected body in one shot, the screenshot sits exactly inside the phone's screen and is readable, the finger is his own left hand and lands on Export, the five cards sit on five different continents without overlapping, and the last frame cuts cleanly to the first.

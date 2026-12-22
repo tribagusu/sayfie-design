@@ -1,0 +1,1 @@
+const s=ScriptPage("03d Script, restored and stale draft, not saved, long script",2000,2000,S0,{save:"on",titleText:"Our Coffee Story",notes:["Restored your unsaved changes.","The script changed since this draft."],footer:{count:"4212 words · 32 min 25 sec to read aloud",failed:true,long:true},editor:{paras:STORY}});Done(s);Probs(s);Exp([s]);

@@ -1,0 +1,93 @@
+{
+  "title": "Rafie rigged concept study (prototype)",
+  "status": "not approved, not published, not production ready",
+  "renderer": "SceneKit SCNRenderer offscreen (Metal), PBR, written in Swift, built with /usr/bin/swiftc",
+  "rig": {
+    "type": "SCNMorpher additive blendshapes on skin, brows, lashes + rigid transforms for eyes, lower teeth, tongue",
+    "targets": [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "controls": [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "brow_raise",
+      "look_x",
+      "look_y"
+    ],
+    "not_included": [
+      "skeleton",
+      "skin weights",
+      "visemes",
+      "lip-sync",
+      "body rig"
+    ]
+  },
+  "deliverables": [
+    {
+      "file": "comparison.png",
+      "width": 2400,
+      "height": 1596
+    },
+    {
+      "file": "facial-controls.png",
+      "width": 2680,
+      "height": 1068
+    },
+    {
+      "file": "hero.png",
+      "width": 1350,
+      "height": 1800
+    },
+    {
+      "file": "portrait.png",
+      "width": 1100,
+      "height": 1180
+    },
+    {
+      "file": "facial-demo.mp4",
+      "width": 720,
+      "height": 856,
+      "fps": 24,
+      "duration_s": 4.0,
+      "frames": 96,
+      "codec": "h264",
+      "audio": false
+    },
+    {
+      "file": "rafie-rig.scn",
+      "bytes": 56015259
+    },
+    {
+      "file": "facial-controls.json",
+      "bytes": 2044
+    },
+    {
+      "file": "verify-results.json",
+      "bytes": 1086
+    }
+  ],
+  "source": [
+    "src/Face.swift",
+    "src/Head.swift",
+    "src/Body.swift",
+    "src/Common.swift",
+    "src/Studio.swift",
+    "src/Compose.swift",
+    "src/Verify.swift",
+    "src/main.swift",
+    "src/SDF.swift (copied)",
+    "src/Mesher.swift (copied)",
+    "build.sh"
+  ],
+  "reads": [
+    "../concepts/rafie-character-sheet-v4.png",
+    "../claude-version/src (copied and modified here)"
+  ]
+}

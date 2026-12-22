@@ -1,0 +1,240 @@
+[
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "xmark",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left.2",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "pause.fill",
+    "w" : 115,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 144,
+    "name" : "arrow.up.left.and.arrow.down.right",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "arrow.uturn.backward",
+    "w" : 151,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "arrow.uturn.forward",
+    "w" : 151,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "scissors",
+    "w" : 193,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "captions.bubble",
+    "w" : 170,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "photo",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "crop",
+    "w" : 169,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 192,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 149,
+    "name" : "music.note",
+    "w" : 109,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 149,
+    "name" : "music.note.list",
+    "w" : 160,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 133,
+    "name" : "speaker.wave.2",
+    "w" : 178,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "righttriangle",
+    "w" : 147,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "plus.square.on.square",
+    "w" : 165,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "arrow.triangle.2.circlepath",
+    "w" : 155,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 162,
+    "name" : "trash",
+    "w" : 141,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 151,
+    "name" : "music.note",
+    "w" : 112,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "exclamationmark.triangle",
+    "w" : 159,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 133,
+    "name" : "speaker.fill",
+    "w" : 128,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 145,
+    "name" : "speaker.wave.3.fill",
+    "w" : 206,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 147,
+    "name" : "folder.badge.plus",
+    "w" : 193,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 141,
+    "name" : "exclamationmark.triangle",
+    "w" : 157,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 165,
+    "name" : "trash",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "iphone",
+    "w" : 129,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "icloud.slash",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

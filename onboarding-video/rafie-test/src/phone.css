@@ -1,0 +1,16 @@
+/* Rafie test 01: the phone. A black iPhone XR shape: glass front with an even bezel, a black aluminium side seen on his
+   face's side (the phone turns a little toward him), a lit edge on the right and top (the puppet's key light is upper
+   right), and a faint diagonal reflection on the glass. No logo, no brand marks. */
+#over, #over canvas { position: absolute; left: 0; top: 0; }
+#over { width: 1080px; height: 1920px; pointer-events: none; }
+#phone { position: absolute; transform-origin: 50% 50%; filter: blur(0.45px); }   /* the painted art is soft (a 4x enlargement): a razor-sharp phone looked pasted on */
+#phone .side { position: absolute; top: 0; height: 100%; left: calc(-1 * var(--side)); width: calc(var(--side) + var(--r));
+  border-radius: var(--r) 0 0 var(--r);
+  background: linear-gradient(90deg, #121214 0%, #2c2c30 45%, #18181a 100%); }
+#phone .body { position: absolute; inset: 0; border-radius: var(--r);
+  background: linear-gradient(205deg, #26262a 0%, #0c0c0e 34%, #060607 100%);
+  box-shadow: inset 0 0 0 1.5px #303034, inset -2px 2px 0 0 rgba(255, 255, 255, 0.16), inset 2px -2px 0 0 rgba(0, 0, 0, 0.6); }
+#phone .screen { position: absolute; border-radius: var(--sr); overflow: hidden; background: #000; }
+#phone .ui { position: absolute; left: 0; top: 0; width: 414px; height: 896px; transform-origin: 0 0; }
+#phone .glass { position: absolute; inset: 0; border-radius: var(--sr);
+  background: linear-gradient(208deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.045) 40%, rgba(255, 255, 255, 0) 40.5%, rgba(255, 255, 255, 0) 100%); }

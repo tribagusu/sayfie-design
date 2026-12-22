@@ -1,0 +1,106 @@
+{
+  "title": "Rafie rigged concept study - hair v2 (hair-only revision)",
+  "status": "not approved, not published, prototype",
+  "scope": "hair only (plus two small back-of-head material bugs, see README)",
+  "reference_used": "/Users/agent/.hermes/profiles/sayfie-cmo/cache/images/img_6e930bb18f62.png (read only, hairstyle study; copies of crops in ref-study/)",
+  "parent_study": "../ (not modified)",
+  "hair": {
+    "mechanism": "single SDF mesh, rigid child of head node",
+    "vertices": 60499,
+    "material": "hair_v2_matte #0F0A08 rough 0.74",
+    "source": "src/Hair.swift",
+    "previous_hair_source": "src/Head.swift hairV1"
+  },
+  "deliverables": [
+    {
+      "file": "hair-comparison.png",
+      "width": 2360,
+      "height": 1904
+    },
+    {
+      "file": "hair-turnaround.png",
+      "width": 2196,
+      "height": 1938
+    },
+    {
+      "file": "silhouette-check.png",
+      "width": 2360,
+      "height": 1756
+    },
+    {
+      "file": "hero.png",
+      "width": 1350,
+      "height": 1800
+    },
+    {
+      "file": "portrait.png",
+      "width": 1100,
+      "height": 1180
+    },
+    {
+      "file": "facial-controls.png",
+      "width": 2680,
+      "height": 1068
+    },
+    {
+      "file": "rafie-rig-hair-v2.scn",
+      "bytes": 57687155
+    },
+    {
+      "file": "facial-controls.json"
+    },
+    {
+      "file": "verify-results.json"
+    },
+    {
+      "file": "verification.md"
+    },
+    {
+      "file": "README.md"
+    },
+    {
+      "file": "build.sh"
+    },
+    {
+      "file": "src/ (Hair.swift new; Head.swift, Common.swift, main.swift, Compose.swift, Verify.swift modified; others copied)"
+    }
+  ],
+  "rig": {
+    "controls": [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "brow_raise",
+      "look_x",
+      "look_y"
+    ],
+    "morph_targets": [
+      "blink_L",
+      "blink_R",
+      "smile",
+      "jaw_open",
+      "lip_seal",
+      "brow_raise"
+    ],
+    "unchanged_from_parent": true
+  },
+  "checks": {
+    "reload_morphs_pass": true,
+    "all_poses_differ_pass": true,
+    "neutral_again_identical_pass": true,
+    "glasses_fixed_pass": true,
+    "face_unchanged_vs_parent_mean_abs_diff": 0.001
+  },
+  "known_gaps": [
+    "top slightly rounder than the reference, can read as a beanie at hero distance",
+    "hairline is a soft rim, not a crisp edge",
+    "valleys subtle at hero size",
+    "no strands/cards/physics",
+    "parent face/body gaps unchanged"
+  ],
+  "commands": [
+    "zsh build.sh",
+    "zsh build.sh --stage verify"
+  ]
+}

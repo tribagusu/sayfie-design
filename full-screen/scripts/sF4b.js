@@ -1,0 +1,1 @@
+FullScreen(document,{name:"F4b Landscape, 16:9, paused, controls shown",x:956,y:960,G:Geo(896,414,XR_L,R169),label:"16:9, 736 x 414 at x 80",take:true,caption:C_SISTER_169,video:[1920,1080],controls:true,outline:true,t:"0:24",frac:24/70,glyph:"play",home:true});

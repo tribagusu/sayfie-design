@@ -1,0 +1,103 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Rafie character design study v5 - sheet</title>
+<style>
+  :root{ --saffron:#F5A623; --navy:#071B45; --cobalt:#0B4FA8; --teal:#14A5AD; }
+  html,body{margin:0;padding:0;background:#071B45}
+  #sheet{position:relative;width:2560px;height:1440px;overflow:hidden;
+    background:
+      radial-gradient(1200px 700px at 38% 52%, rgba(40,170,215,.38), rgba(40,170,215,0) 70%),
+      linear-gradient(180deg,#071B45 0%,#0A3E8C 26%,#0C6AAE 52%,#0E93B2 76%,#16B0AC 100%);
+    font-family:"Avenir Next","Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff}
+  .abs{position:absolute}
+  canvas{position:absolute;display:block}
+  .title{left:72px;top:40px;font-weight:800;font-size:92px;letter-spacing:2px;line-height:1}
+  .title span{color:var(--saffron)}
+  .sub{left:76px;top:140px;font-weight:700;font-size:26px;letter-spacing:9px;color:rgba(255,255,255,.92)}
+  .bar{left:76px;top:184px;width:140px;height:5px;background:var(--saffron);border-radius:3px}
+  .blurb{right:70px;top:44px;width:820px;text-align:right;font-size:25px;line-height:1.4;color:rgba(255,255,255,.92)}
+  .blurb b{color:var(--saffron);font-weight:700}
+  .tag{right:70px;top:140px;text-align:right;font-size:19px;letter-spacing:1px;color:rgba(255,255,255,.72)}
+  .lbl{font-weight:800;font-size:27px;letter-spacing:7px;text-align:center;color:#fff;text-shadow:0 2px 6px rgba(4,20,60,.45)}
+  .lbl i{display:block;width:34px;height:4px;background:var(--saffron);margin:10px auto 0;border-radius:2px}
+  .guide{position:absolute;left:60px;width:1590px;height:0;border-top:2px dashed rgba(255,255,255,.22)}
+  .gtxt{position:absolute;left:62px;font-size:15px;letter-spacing:3px;color:rgba(255,255,255,.55);font-weight:700}
+  .card{background:rgba(5,22,62,.62);border-radius:26px;box-shadow:0 8px 30px rgba(3,14,45,.35)}
+  .sw{position:absolute;text-align:center;width:128px}
+  .sw b{display:block;font-size:19px;margin-top:4px}
+  .sw small{display:block;font-size:16px;color:rgba(255,255,255,.75);letter-spacing:1px}
+  .ptitle{font-weight:800;font-size:25px;letter-spacing:8px;text-align:center;width:900px;color:#fff}
+  .ptitle i{display:block;width:34px;height:4px;background:var(--saffron);margin:8px auto 0;border-radius:2px}
+  .ex{position:absolute;width:300px;text-align:center;font-weight:800;font-size:22px;letter-spacing:5px;color:#fff;text-transform:uppercase}
+  .foot{left:72px;bottom:8px;font-size:15px;letter-spacing:1px;color:rgba(255,255,255,.7)}
+  .eye{position:absolute;width:76px;height:76px;border-radius:50%;background:#1a0f0c;box-shadow:inset 0 -6px 10px rgba(0,0,0,.4)}
+  .eye:after{content:"";position:absolute;left:46px;top:14px;width:15px;height:15px;border-radius:50%;background:#fff}
+</style>
+<div id="sheet">
+  <div class="abs title">RAFIE <span>/ FIE</span></div>
+  <div class="abs sub">CHARACTER DESIGN STUDY</div>
+  <div class="abs bar"></div>
+  <div class="abs blurb"><b>Young adult IT student from Bali,</b> studying in Sydney.<br>Introverted, warm, curious. Plain tee, black shorts, sandals, navy cap.</div>
+  <div class="abs tag">DESIGN PROPOSAL v5 - VISUAL STUDY - NOT A RIGGED MESH - NOT YET APPROVED</div>
+  <div id="stage"></div>
+  <div class="abs foot">Rendered from one procedural 3D model definition (ray-marched implicit surfaces). Side/back/3-4 are re-renders of that same model, not redrawn.</div>
+</div>
+<script src="shader.js"></script><script src="engine.js"></script>
+<script>
+const R = new RafieRenderer();
+const stage = document.getElementById('stage');
+const sheet = document.getElementById('sheet');
+const M = {};
+function put(c,x,y){ c.style.left=x+'px'; c.style.top=y+'px'; sheet.appendChild(c); return c; }
+function div(cls,html,x,y,w){ const d=document.createElement('div'); d.className='abs '+cls; d.innerHTML=html; d.style.left=x+'px'; d.style.top=y+'px'; if(w) d.style.width=w+'px'; sheet.appendChild(d); return d; }
+function fade(c,from){ const g=c.getContext('2d'); g.globalCompositeOperation='destination-in'; const gr=g.createLinearGradient(0,0,0,c.height); gr.addColorStop(0,'rgba(0,0,0,1)'); gr.addColorStop(from,'rgba(0,0,0,1)'); gr.addColorStop(1,'rgba(0,0,0,0)'); g.fillStyle=gr; g.fillRect(0,0,c.width,c.height); g.globalCompositeOperation='source-over'; }
+function bbox(c){ const g=c.getContext('2d'); const W=c.width,H=c.height; const d=g.getImageData(0,0,W,H).data;
+  let t=H,b=-1,l=W,r=-1; for(let y=0;y<H;y++)for(let x=0;x<W;x++){ if(d[(y*W+x)*4+3]>250){ if(y<t)t=y; if(y>b)b=y; if(x<l)l=x; if(x>r)r=x; } }
+  return {top:t,bottom:b,left:l,right:r}; }
+
+// ---- turnaround: orthographic, identical camera, only model yaw changes
+const VW=390, VH=810, VSCALE=3.4, VT=[0,1.60,0], VY0=196, VX0=62;
+const pxu = VH/VSCALE;
+const worldToY = wy => VY0 + VH/2 - (wy-VT[1])*pxu;
+[[0,'3.15 (cap top)',3.12],[0,'CHIN',2.06],[0,'HEM',1.065],[0,'GROUND',0.0]].forEach(([_,t,wy])=>{
+  const g=document.createElement('div'); g.className='guide'; g.style.top=worldToY(wy)+'px'; sheet.appendChild(g);
+  const tx=document.createElement('div'); tx.className='gtxt'; tx.style.top=(worldToY(wy)-20)+'px'; tx.textContent=(t.indexOf('cap')>0?'CAP TOP':t); sheet.appendChild(tx); });
+const views=[['FRONT',0,0],['3/4',35,0.06],['SIDE',90,0.16],['BACK',180,0]];
+views.forEach(([name,yaw,dx],i)=>{
+  const c=R.render({w:VW,h:VH,ss:2,yaw,pitch:3,ortho:true,scale:VSCALE,target:[dx,VT[1],0],expr:'neutral',cap:true,ground:true,groundR:0.95});
+  const x=VX0+i*395;
+  put(c,x,VY0);
+  M[name]=bbox(c);
+  div('lbl',name+'<i></i>',x,VY0+VH+6,VW);
+});
+
+// ---- large portrait
+const PW=900,PH=650,PX=1640,PY=176;
+{ const c=R.render({w:PW,h:PH,ss:2,yaw:18,pitch:4,ortho:false,fov:11,scale:1.62,target:[0,2.46,0],expr:'neutral',cap:true,ground:false,head:[-16,2,-3]});
+  fade(c,0.78); put(c,PX,PY);
+  div('ptitle','PORTRAIT<i></i>',PX,PY+PH-2,PW); }
+
+// ---- material swatches (real material balls from the same shader)
+const card=div('card','',PX,PY+PH+64,PW); card.style.height='162px';
+const mats=[[1,'SKIN','#A36243'],[5,'HAIR','#251B16'],[6,'CAP','#0D2240'],[2,'T-SHIRT','#E6E0D0'],[3,'SHORTS','#1C1D23'],[4,'SANDALS','#23262D']];
+mats.forEach(([id,n,hx],i)=>{
+  const c=R.render({w:84,h:84,ss:3,mode:1,mat:id,ortho:true,scale:1.12,target:[0,0,0],pitch:0,ground:false});
+  const x=PX+14+i*(PW-28)/7;
+  put(c,x+22,PY+PH+76);
+  div('sw','<b>'+n+'</b><small>'+hx+'</small>',x,PY+PH+76+86,128);
+});
+{ const x=PX+14+6*(PW-28)/7; const e=document.createElement('div'); e.className='eye'; e.style.left=(x+26)+'px'; e.style.top=(PY+PH+80)+'px'; sheet.appendChild(e);
+  div('sw','<b>EYES</b><small>#140B09</small>',x,PY+PH+76+86,128); }
+
+// ---- expressions
+const ex=['neutral','happy','thinking','shy','confused','worried','amused','focused'];
+const EW=300,EH=300,EY=1072;
+ex.forEach((e,i)=>{
+  const x=44+i*(EW+8);
+  const c=R.render({w:EW,h:EH,ss:2,yaw:0,pitch:5,ortho:false,fov:11,scale:1.60,target:[0,2.50,0],expr:e,cap:true,ground:false,head:[-12,2,0]});
+  fade(c,0.80); put(c,x,EY);
+  div('ex',e,x,EY+EH-4,EW);
+});
+document.title='done';
+const pre=document.createElement('pre'); pre.id='measure'; pre.style.display='none'; pre.textContent=JSON.stringify({pxPerUnit:pxu,views:M}); document.body.appendChild(pre);
+</script>
