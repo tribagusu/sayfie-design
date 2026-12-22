@@ -1,0 +1,11 @@
+// 00 Board, part 1: the frame and a copy of every screen, in the order of ux.md section 16
+const B=(function(){Get((n,c)=>{c.skipChildren();if(n.name.startsWith("00 Board"))Delete(n.id)});return Insert(document,{type:"frame",name:"00 Board: Day 1 vs today, every screen and the parts",x:0,y:-4400,width:3966,height:4040,fill:V.blk,layout:"none",clip:true,placeholder:true})})();
+T(B,BX,32,"Day 1 vs today (REV-9): every screen, the prompt card's states and the Day 1 card next to a take card",br(700,28),V.t1,{name:"board title"});
+TW(B,BX,76,3880,"Drawn on the XR (414 x 896, iOS 18 chrome) with the app's dark tokens and radii as built (Theme.swift: 8 on controls and cards, 4 on marks, 6 on a picture inside a card, 0 on the stage), the Edit page's component scale and 44 pt to the touch. No new token. The words are ux.md section 13's. 1 pt = 2 px in this export. Story: Day 1 kept from Take 1 on 28 Sep; today 27 Oct is Day 30; Take 6 (1 min 10 sec) recorded today. The composition rules, the line in its five styles, the strip and the small parts are on 00b-parts.png.",jk(500,13,1.4),V.t2,{name:"board note"});
+const ROWS=[
+ [["T1","Offer, after the first take"],["T2","Making (40%)"],["T3","Failed: left the app"],["T4","Day 1 card above Select"],["T5","Today is Day 30"],["T6","A take's More menu"],["T7","The Day 1 card's More"],["T8","Replace: confirmation"],["T9","Delete Day 1: confirmation"]],
+ [["T10","Select mode: Day 1 dimmed"],["T11","Day 1, no takes"],["T12","Projects: delete names Day 1"],["T13","AX5: Day 30 card, Record docked"],["T13b","AX5 scrolled (extra)"],["C1","Large label, the note"],["C2","Day 30 part, the line"],["C3","Split screen"],["C4a","Landscape take, fitted"]],
+ [["C4b","Landscape, Split screen"],["C5","The take picker"],["C6","A handle held"],["C7","The line on the keyboard"],["C8","Loading"],["C9","AX5"],["C9b","AX5 scrolled (extra)"],["E1a","Export, Free"],["E1b","Export, Pro"]],
+ [["E2","Preparing"],["E2b","Q2 alternative: caption while preparing"],["E3","Saved, the caption"],["E4","Failed"]]];
+ROWS.forEach((row,i)=>{const y=ROW0+i*ROWH;row.forEach((q,j)=>{const x=BX+j*PITCH;Lbl(B,x,y,q[0]+"  "+q[1]);const id=ScreenId(q[0]);if(id)Copy(id,B,{x,y:y+30,name:q[0]+" (copy on the board)"});else Print("PROB missing screen",q[0])})});
+Print("board part 1");

@@ -1,0 +1,12 @@
+/* slice 12c mockups: the app's fonts (copied from sayfie-app/Sayfie/Resources/Fonts), layout helpers, the annotation look */
+@font-face { font-family: 'Plus Jakarta Sans'; src: url('assets/fonts/PlusJakartaSans.ttf') format('truetype'); font-weight: 200 800; }
+@font-face { font-family: 'Bricolage Grotesque'; src: url('assets/fonts/BricolageGrotesque.ttf') format('truetype'); font-weight: 200 800; }
+html, body { margin: 0; padding: 0; background: #0E0E0E; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+::-webkit-scrollbar { display: none; }
+.abs { position: absolute; }
+.row { display: flex; flex-direction: row; }
+.col { display: flex; flex-direction: column; }
+.center { display: flex; align-items: center; justify-content: center; }
+.sym { display: inline-block; flex: none; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; -webkit-mask-size: contain; }
+.ann { background: rgba(11,58,74,0.9); border: 1px solid #5AC8FA; border-radius: 4px; padding: 4px 8px; font: 700 11px/1.35 'Plus Jakarta Sans'; color: #5AC8FA; z-index: 50; }

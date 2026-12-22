@@ -1,0 +1,128 @@
+[
+  {
+    "exists" : true,
+    "h" : 165,
+    "name" : "trash",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "video.fill",
+    "w" : 185,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "rectangle.split.3x1.fill",
+    "w" : 181,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 49,
+    "name" : "ellipsis",
+    "w" : 143,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "headphones",
+    "w" : 162,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "star.fill",
+    "w" : 168,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "checkmark",
+    "w" : 148,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "record.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "calendar",
+    "w" : 161,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "text.document",
+    "w" : 140,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "gearshape",
+    "w" : 156,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "checkmark.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- The camera pictures behind the chrome: drawn from shapes and blur, no photograph. Variant by hash: #portrait, #landscape, #back, #face, #se -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;background:#000}
+#s{position:relative;overflow:hidden}
+.a{position:absolute}
+.room{inset:0;background:
+ radial-gradient(60% 45% at 22% 18%, #f1e3cd 0%, rgba(241,227,205,0) 70%),
+ radial-gradient(70% 60% at 80% 85%, rgba(60,50,42,.55) 0%, rgba(60,50,42,0) 70%),
+ linear-gradient(180deg,#d6ccbf 0%,#c9bdae 45%,#a99c8c 100%)}
+.vig{inset:0;background:radial-gradient(85% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%)}
+.grain{inset:0;opacity:.10;mix-blend-mode:overlay}
+.blur1{filter:blur(6px)} .blur2{filter:blur(12px)} .blur3{filter:blur(20px)}
+</style></head><body><div id="s"></div>
+<script>
+const v=(location.hash||'#portrait').slice(1);
+const W={portrait:414,se:375,landscape:896,back:414,face:200}[v], H={portrait:896,se:667,landscape:414,back:896,face:260}[v];
+const s=document.getElementById('s'); s.style.width=W+'px'; s.style.height=H+'px';
+const add=(css,cls,parent)=>{const d=document.createElement('div');d.className='a '+(cls||'');Object.assign(d.style,css);(parent||s).appendChild(d);return d};
+function grain(){const g=add({},'grain');g.innerHTML=`<svg width="${W}" height="${H}"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>`}
+// a person, out of focus, centred at (cx, top) with scale k
+function person(cx,top,k,parent){
+ const p=add({left:0,top:0,width:W+'px',height:H+'px',filter:'blur(9px)'},'',parent);
+ const P=(l,t,w,h,css)=>add(Object.assign({left:(cx+l*k)+'px',top:(top+t*k)+'px',width:(w*k)+'px',height:(h*k)+'px'},css),'',p);
+ // shoulders and top (olive)
+ P(-200,262,400,320,{background:'radial-gradient(80% 60% at 50% 20%, #5d6448 0%, #474d37 70%, #3a3f2d 100%)',borderRadius:(160*k)+'px '+(160*k)+'px 20px 20px'});
+ // neck
+ P(-34,150,68,130,{background:'linear-gradient(180deg,#9c735c,#b8896d 60%,#a07660)',borderRadius:(30*k)+'px'});
+ // hair behind, falling to the shoulders at the sides only
+ P(-100,-34,200,215,{background:'radial-gradient(60% 50% at 50% 35%, #33281f 0%, #221a14 100%)',borderRadius:'50% 50% 42% 42%'});
+ P(-104,40,46,235,{background:'#251c16',borderRadius:'45%'});
+ P(58,40,46,235,{background:'#251c16',borderRadius:'45%'});
+ // face
+ P(-70,4,140,186,{background:'radial-gradient(55% 50% at 42% 40%, #e0b597 0%, #c99677 60%, #a87b61 100%)',borderRadius:'50% 50% 48% 48% / 52% 52% 48% 48%'});
+ // hair over the forehead
+ P(-78,-26,156,62,{background:'#271e18',borderRadius:'50% 50% 38% 38%'});
+ // soft features, only impressions
+ const f=add({left:0,top:0,width:W+'px',height:H+'px'},'blur1',p);
+ const F=(l,t,w,h,c)=>add({left:(cx+l*k)+'px',top:(top+t*k)+'px',width:(w*k)+'px',height:(h*k)+'px',background:c,borderRadius:'50%'},'',f);
+ F(-46,74,30,12,'rgba(60,35,28,.55)'); F(16,74,30,12,'rgba(60,35,28,.55)');
+ F(-8,100,16,36,'rgba(150,100,80,.35)');
+ F(-24,142,48,14,'rgba(120,60,55,.45)');
+}
+if(v==='portrait'||v==='se'){
+ add({},'room');
+ // shelf and books at the left, a plant at the right, a lamp glow
+ const b=add({left:0,top:0,width:W+'px',height:H+'px'},'blur2');
+ const sx=W/414;
+ add({left:'0px',top:(330*sx)+'px',width:(120*sx)+'px',height:'8px',background:'#7d6c5b'},'',b);
+ [['#8a5a44',8],['#6f7b86',24],['#c2a76a',36],['#5b6b55',50],['#9a8f84',64]].forEach(([c,x],i)=>add({left:(x*sx)+'px',top:(270*sx+(i%2)*6)+'px',width:(12*sx)+'px',height:(58-(i%2)*6)*sx+'px',background:c},'',b));
+ add({left:'0px',top:(560*sx)+'px',width:(110*sx)+'px',height:'8px',background:'#7d6c5b'},'',b);
+ [['#7c4f3d',6],['#b49a6c',20],['#576678',34],['#8b8a77',48]].forEach(([c,x],i)=>add({left:(x*sx)+'px',top:(505*sx)+'px',width:(12*sx)+'px',height:(55*sx)+'px',background:c},'',b));
+ const pl=add({left:0,top:0,width:W+'px',height:H+'px'},'blur3');
+ [[330,480,90],[365,440,80],[300,520,70],[380,520,70]].forEach(([x,y,r])=>add({left:(x*sx-r/2)+'px',top:(y*sx-r/2)+'px',width:r+'px',height:r+'px',background:'#4e6a3c',borderRadius:'50%',opacity:.9},'',pl));
+ add({left:(330*sx)+'px',top:(570*sx)+'px',width:(60*sx)+'px',height:(70*sx)+'px',background:'#c9bba9',borderRadius:'6px'},'',pl);
+ person(W/2,(v==='se'?300:400),v==='se'?0.82:1);
+ add({},'vig'); grain();
+}
+if(v==='landscape'){
+ add({},'room');
+ const b=add({left:0,top:0,width:W+'px',height:H+'px'},'blur2');
+ add({left:'640px',top:'120px',width:'200px',height:'8px',background:'#7d6c5b'},'',b);
+ [['#8a5a44',650],['#6f7b86',668],['#c2a76a',684],['#5b6b55',700],['#9a8f84',716],['#7c4f3d',740]].forEach(([c,x],i)=>add({left:x+'px',top:(62+(i%2)*6)+'px',width:'13px',height:(58-(i%2)*6)+'px',background:c},'',b));
+ const pl=add({left:0,top:0,width:W+'px',height:H+'px'},'blur3');
+ [[120,250,100],[160,210,90],[90,300,80]].forEach(([x,y,r])=>add({left:(x-r/2)+'px',top:(y-r/2)+'px',width:r+'px',height:r+'px',background:'#4e6a3c',borderRadius:'50%',opacity:.9},'',pl));
+ person(470,92,0.95);
+ add({},'vig'); grain();
+}
+if(v==='back'){
+ // the back camera: a desk with a laptop, a mug and a notebook
+ add({inset:0,background:'linear-gradient(180deg,#cfc6b9 0%,#b9ad9c 38%,#8a6d50 39%,#6e5440 100%)'});
+ const b=add({left:0,top:0,width:W+'px',height:H+'px'},'blur1');
+ add({left:'40px',top:'250px',width:'250px',height:'150px',background:'linear-gradient(160deg,#3c4652,#252b33)',borderRadius:'8px 8px 0 0'},'',b);
+ add({left:'52px',top:'262px',width:'226px',height:'128px',background:'linear-gradient(160deg,#8fb3cf,#5d7f99)',borderRadius:'3px'},'',b);
+ add({left:'20px',top:'398px',width:'290px',height:'16px',background:'#9aa0a6',borderRadius:'2px 2px 8px 8px'},'',b);
+ add({left:'300px',top:'470px',width:'80px',height:'96px',background:'linear-gradient(90deg,#e9e4dc,#fbf8f2 40%,#d4cec5)',borderRadius:'6px 6px 12px 12px'},'',b);
+ add({left:'372px',top:'492px',width:'26px',height:'44px',border:'7px solid #e3ddd4',borderLeft:'none',borderRadius:'0 20px 20px 0'},'',b);
+ add({left:'70px',top:'560px',width:'190px',height:'130px',background:'#e9dcc2',transform:'rotate(-8deg)',borderRadius:'3px'},'',b);
+ add({left:'160px',top:'600px',width:'110px',height:'8px',background:'#2f4e7a',transform:'rotate(-30deg)',borderRadius:'4px'},'',b);
+ add({},'vig'); grain();
+}
+if(v==='face'){
+ add({inset:0,background:'linear-gradient(180deg,#d6ccbf,#a99c8c)'});
+ person(100,40,0.85); add({},'vig'); grain();
+}
+</script></body></html>

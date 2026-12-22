@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><base href="../"><title>m</title><link rel="stylesheet" href="style.css"></head>
+<body><div style="width:402px;flex:none;background:#1A1A1A;border-radius:6px;overflow:hidden"><div id="tabs" style="position:relative;height:36px;flex:none">
+    <div class="tabclip abs"  style="left:0;top:0;bottom:0;right:47px;overflow:hidden">
+      <div class="row tabrow" style="position:absolute;left:0;top:0;padding:0 4px 0 16px;gap:8px;height:40px;align-items:flex-end;padding-bottom:4px">
+        <div class="col" style="flex:none"><div class="center" style="min-width:44px;height:34px;padding:0 10px"><span style="font-family:'Plus Jakarta Sans';font-weight:700;font-size:14px;line-height:1.26;font-variation-settings:'opsz' 14;color:#FFFFFF;white-space:nowrap">Lines</span></div>
+        <div style="height:2px;border-radius:1px;background:#FFFFFF"></div></div>
+        <div class="col" style="flex:none"><div class="center" style="min-width:44px;height:34px;padding:0 10px"><span style="font-family:'Plus Jakarta Sans';font-weight:700;font-size:14px;line-height:1.26;font-variation-settings:'opsz' 14;color:rgba(255,255,255,0.79);white-space:nowrap">Style</span></div>
+        <div style="height:2px;border-radius:1px;background:transparent"></div></div>
+        <div class="col" style="flex:none"><div class="center" style="min-width:44px;height:34px;padding:0 10px"><span style="font-family:'Plus Jakarta Sans';font-weight:700;font-size:14px;line-height:1.26;font-variation-settings:'opsz' 14;color:rgba(255,255,255,0.79);white-space:nowrap">Text</span></div>
+        <div style="height:2px;border-radius:1px;background:transparent"></div></div>
+        <div class="col" style="flex:none"><div class="center" style="min-width:44px;height:34px;padding:0 10px"><span style="font-family:'Plus Jakarta Sans';font-weight:700;font-size:14px;line-height:1.26;font-variation-settings:'opsz' 14;color:rgba(255,255,255,0.79);white-space:nowrap">Layout</span></div>
+        <div style="height:2px;border-radius:1px;background:transparent"></div></div>
+        <div class="col" style="flex:none"><div class="center" style="min-width:44px;height:34px;padding:0 10px"><span style="font-family:'Plus Jakarta Sans';font-weight:700;font-size:14px;line-height:1.26;font-variation-settings:'opsz' 14;color:rgba(255,255,255,0.79);white-space:nowrap">Color</span></div>
+        <div style="height:2px;border-radius:1px;background:transparent"></div></div></div>
+      <div class="abs fadeL" style="left:0;top:0;bottom:1px;width:24px;z-index:3;display:none;background:linear-gradient(to right,#1A1A1A,rgba(26,26,26,0))"></div><div class="abs fadeR" style="right:0;top:0;bottom:1px;width:24px;z-index:3;display:none;background:linear-gradient(to left,#1A1A1A,rgba(26,26,26,0))"></div></div>
+    <div class="abs center" id="corner" style="right:3px;top:-5px;width:44px;height:44px;z-index:4"><span class="sym" title="trash" style="width:20.4px;height:23.2px;background:rgba(255,255,255,0.79);-webkit-mask-image:url(assets/symbols/trash-semibold.png);"></span>
+      </div>
+    <div class="abs" style="left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,0.16)"></div></div></div><script>
+document.fonts.ready.then(()=>{const rep=[],tw=[];
+ document.querySelectorAll('.tabclip').forEach(clip=>{const row=clip.querySelector('.tabrow');const vis=clip.clientWidth,full=row.offsetWidth;let off=0;
+  if(clip.dataset.scrollto!==undefined){const it=row.children[+clip.dataset.scrollto];off=Math.max(0,it.offsetLeft+it.offsetWidth+16-vis);
+   if(it===row.lastElementChild)off=full-vis;if(it.offsetLeft-off<16)off=it.offsetLeft-16;off=Math.max(0,Math.min(off,full-vis));}
+  row.style.left=(-off)+'px';const L=clip.querySelector('.fadeL'),R=clip.querySelector('.fadeR');
+  if(L)L.style.display=off>0.5?'block':'none';if(R)R.style.display=full-off-vis>0.5?'block':'none';tw.push(full.toFixed(1)+'/'+vis)});
+ document.querySelectorAll('#tabbody').forEach(tb=>{const sc=tb.querySelector('#scroll');const vis=tb.clientHeight,full=sc.scrollHeight;
+ const now=sc.dataset.center&&sc.querySelector('#now');const want=now?now.offsetTop-(vis-now.offsetHeight)/2:0;const off=Math.max(0,Math.min(want,full-vis));sc.style.transform='translateY('+(-off)+'px)';
+ if(full-vis>1){const ind=document.createElement('div');const h=Math.max(36,vis*vis/full);ind.style.cssText='position:absolute;right:3px;width:3px;border-radius:2px;background:rgba(255,255,255,0.45);top:'+(4+(vis-h-8)*off/Math.max(1,full-vis))+'px;height:'+h+'px';tb.appendChild(ind)}
+ rep.push(vis+'/'+(full-vis))});
+ document.title='H:'+Math.ceil(document.body.scrollHeight)+' C:'+rep.join(',')+(tw.length?' T:'+tw.join(','):'')});</script></body></html>

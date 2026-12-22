@@ -1,0 +1,177 @@
+[
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "xmark",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "checkmark",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 144,
+    "name" : "arrow.up.left.and.arrow.down.right",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 165,
+    "name" : "trash",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 161,
+    "name" : "photo.badge.plus",
+    "w" : 200,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 169,
+    "name" : "hand.draw",
+    "w" : 167,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "hand.pinch",
+    "w" : 173,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "crop",
+    "w" : 169,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 167,
+    "name" : "hand.tap",
+    "w" : 142,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 168,
+    "name" : "pip.fill",
+    "w" : 209,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "rectangle.fill",
+    "w" : 181,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 140,
+    "name" : "rectangle.dashed",
+    "w" : 181,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 149,
+    "name" : "photo.on.rectangle",
+    "w" : 188,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 141,
+    "name" : "exclamationmark.triangle",
+    "w" : 157,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 160,
+    "name" : "arrow.down.to.line",
+    "w" : 133,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "scissors",
+    "w" : 193,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "captions.bubble",
+    "w" : 170,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "photo",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 192,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 149,
+    "name" : "music.note",
+    "w" : 109,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

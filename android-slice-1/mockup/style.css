@@ -1,0 +1,100 @@
+/* Android slice 1 mockups. Tokens are Android 0011's; `black` is the one token this note adds. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("file:///Users/agent/biz/sayfie/repo/sayfie-dev-progress/sayfie-app/Sayfie/Resources/Fonts/BricolageGrotesque.ttf"); font-weight: 200 800; font-stretch: 75% 100%; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("file:///Users/agent/biz/sayfie/repo/sayfie-dev-progress/sayfie-app/Sayfie/Resources/Fonts/PlusJakartaSans.ttf"); font-weight: 200 800; }
+@font-face { font-family: "Nunito"; src: url("file:///Users/agent/biz/sayfie/repo/sayfie-dev-progress/sayfie-app/Sayfie/Resources/Fonts/Nunito.ttf"); font-weight: 200 1000; }
+
+:root {
+  --black: #000000;
+  --accent: #F0B449;
+  --accentDark: #D0913A;
+  --accentInk: #2E2008;
+  --mint: #43A213;
+  --rec: #E1573A;
+  --camBg: #1A1A1A;
+  --camText: #FFFFFF;
+  --camText2: rgba(255, 255, 255, 0.79);
+  --camText3: rgba(255, 255, 255, 0.45);
+  --camControl: rgba(255, 255, 255, 0.18);
+  --camLine: rgba(255, 255, 255, 0.16);
+  --scrim: rgba(0, 0, 0, 0.55);
+  /* System stand-ins, never tokens: the status bar's and Gboard's own colours. */
+  --sys: "Roboto", "Google Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #000; }
+body { font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
+
+.screen { position: relative; overflow: hidden; background: var(--black); color: var(--camText); display: flex; flex-direction: column; }
+.status { height: 32px; flex: none; display: flex; align-items: center; justify-content: space-between; padding: 0 22px 0 24px; font: 500 14px var(--sys); color: #fff; position: relative; z-index: 5; }
+.status .cam { position: absolute; left: 50%; top: 9px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: #111; box-shadow: 0 0 0 1px #222; }
+.status .r { display: flex; gap: 6px; align-items: center; }
+.navbar { height: 24px; flex: none; position: relative; }
+.navbar::after { content: ""; position: absolute; left: 50%; bottom: 8px; width: 108px; height: 4px; margin-left: -54px; border-radius: 2px; background: rgba(255,255,255,0.85); }
+.content { flex: 1; position: relative; overflow: hidden; }
+.col { margin: 0 auto; width: 100%; position: relative; }
+
+.icon { display: inline-block; flex: none; }
+.icon svg { display: block; width: 100%; height: 100%; }
+
+/* Top bars */
+.bar { flex: none; position: relative; background: var(--black); }
+.bar .row { height: 64px; display: flex; align-items: center; position: relative; }
+.bar .nav { width: 48px; height: 48px; margin-left: 4px; display: flex; align-items: center; justify-content: center; border-radius: 24px; }
+.bar .ttl { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar .act { height: 48px; padding: 0 12px; display: flex; align-items: center; margin-right: 8px; border-radius: 8px; color: var(--accent); }
+.bar .act.off { color: var(--camText3); }
+.bar .big { padding: 0 20px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar.hair::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--camLine); }
+
+/* Cards */
+.card { position: relative; background: var(--camBg); border-radius: 8px; display: flex; align-items: center; gap: 12px; padding: 8px 52px 8px 8px; min-height: 80px; }
+.card.ax { display: block; padding: 8px 0 14px; }
+.card.picked::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--accent); border-radius: 8px; pointer-events: none; }
+.card.pressed { background: #2E2E2E; }
+.tile { width: 64px; height: 64px; border-radius: 6px; background: #434343; display: flex; align-items: center; justify-content: center; flex: none; }
+.words { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.marks { display: flex; gap: 6px; align-items: flex-start; }
+.dot { flex: none; display: flex; align-items: center; justify-content: center; }
+.dot i { display: block; border-radius: 50%; background: var(--accent); }
+.more { position: absolute; right: 0; top: 50%; margin-top: -24px; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 24px; }
+.card.ax .more { top: 8px; margin-top: 0; }
+.ripple { background: rgba(255,255,255,0.10); }
+.mark-empty { border-radius: 50%; border: 2px solid var(--camText2); }
+.mark-picked { border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; }
+
+.selrow { height: 48px; display: flex; align-items: center; justify-content: space-between; background: var(--black); }
+.textbtn { color: var(--accent); height: 48px; display: flex; align-items: center; padding: 0 12px; margin-right: -12px; }
+
+/* Buttons */
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 8px; padding: 0 16px; text-align: center; }
+.btn.primary { background: var(--accent); color: var(--accentInk); }
+.btn.secondary { background: var(--camControl); color: var(--camText); }
+.btn.destructive { box-shadow: inset 0 0 0 1px var(--rec); color: var(--rec); }
+.fab { position: absolute; display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 20px; border-radius: 8px; background: var(--accent); color: var(--accentInk); box-shadow: 0 4px 16px rgba(0,0,0,0.5); }
+
+/* Sheet and menu */
+.scrim { position: absolute; inset: 0; background: var(--scrim); z-index: 10; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 11; background: var(--camBg); border-radius: 8px 8px 0 0; box-shadow: inset 0 1px 0 var(--camLine), inset 1px 0 0 var(--camLine), inset -1px 0 0 var(--camLine); }
+.menu { position: absolute; z-index: 12; background: var(--camBg); border-radius: 8px; box-shadow: 0 0 0 1px var(--camLine), 0 8px 24px rgba(0,0,0,0.6); padding: 8px 0; min-width: 112px; }
+.menu .item { height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 16px 0 14px; }
+.dialog { position: absolute; z-index: 12; background: var(--camBg); border-radius: 8px; box-shadow: 0 0 0 1px var(--camLine); padding: 24px; }
+
+/* Form */
+.band { background: var(--camControl); border-radius: 8px; padding: 10px 12px; display: flex; gap: 8px; align-items: flex-start; }
+.rule { height: 1px; background: var(--camLine); }
+.caret { display: inline-block; width: 2px; background: var(--accent); vertical-align: text-bottom; margin-left: 1px; }
+
+/* Keyboard stand-in (Gboard, dark), never built */
+.kbd { flex: none; background: #1B1B1F; padding: 0 4px; font-family: var(--sys); color: #E6E6E6; }
+.kbd .sugg { height: 48px; display: flex; align-items: center; justify-content: space-around; font-size: 16px; color: #E3E3E3; border-bottom: 0; }
+.kbd .sugg span + span { border-left: 1px solid #3A3A3E; padding-left: 0; }
+.kbd .r { display: flex; gap: 6px; justify-content: center; height: 56px; align-items: center; }
+.kbd .k { height: 46px; flex: 1; max-width: 34px; border-radius: 6px; background: #3B3B40; display: flex; align-items: center; justify-content: center; font-size: 21px; }
+.kbd .k.w { max-width: none; flex: 1.5; background: #2C2C31; font-size: 15px; }
+.kbd .k.sp { max-width: none; flex: 5; }
+.kbd .k.ent { max-width: none; flex: 1.5; background: #A8C7FA; color: #062E6F; }
+.kbd .bot { height: 40px; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; color: #C4C7C5; font-size: 18px; }
+
+/* Annotations on the board-like exports */
+.note { position: absolute; font: 600 11px "Plus Jakarta Sans"; color: #F0B449; background: rgba(0,0,0,0.8); border: 1px dashed #F0B449; padding: 2px 6px; border-radius: 4px; z-index: 30; white-space: nowrap; }

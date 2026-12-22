@@ -1,0 +1,338 @@
+[
+  {
+    "exists" : true,
+    "h" : 124,
+    "name" : "xmark",
+    "w" : 133,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 132,
+    "name" : "checkmark",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 144,
+    "name" : "arrow.up.left.and.arrow.down.right",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 172,
+    "name" : "square.and.arrow.down",
+    "w" : 149,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "scissors",
+    "w" : 193,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "captions.bubble",
+    "w" : 170,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "photo",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "crop",
+    "w" : 169,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "photo.on.rectangle.angled",
+    "w" : 192,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 149,
+    "name" : "music.note",
+    "w" : 109,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "rectangle.inset.bottomtrailing.filled",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 158,
+    "name" : "photo.badge.plus",
+    "w" : 199,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 161,
+    "name" : "photo.badge.plus",
+    "w" : 200,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 162,
+    "name" : "trash",
+    "w" : 141,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 128,
+    "name" : "plus",
+    "w" : 138,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 130,
+    "name" : "plus",
+    "w" : 140,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 41,
+    "name" : "minus",
+    "w" : 139,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 165,
+    "name" : "trash",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "arrow.uturn.backward",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "pencil",
+    "w" : 136,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 167,
+    "name" : "rotate.right",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 169,
+    "name" : "hand.draw",
+    "w" : 167,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "hand.pinch",
+    "w" : 173,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 155,
+    "name" : "iphone",
+    "w" : 129,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 160,
+    "name" : "arrow.down.to.line",
+    "w" : 133,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 180,
+    "name" : "square.and.arrow.up",
+    "w" : 149,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 159,
+    "name" : "doc.text",
+    "w" : 141,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left.2",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "arrow.uturn.backward",
+    "w" : 151,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "arrow.uturn.forward",
+    "w" : 151,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "text.alignleft",
+    "w" : 158,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 115,
+    "name" : "textformat",
+    "w" : 176,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 115,
+    "name" : "textformat.size",
+    "w" : 175,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "rectangle.bottomhalf.inset.filled",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 148,
+    "name" : "paintpalette",
+    "w" : 173,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "aspectratio",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 160,
+    "name" : "rotate.right",
+    "w" : 142,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "arrow.counterclockwise",
+    "w" : 133,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 168,
+    "name" : "square.and.arrow.down",
+    "w" : 143,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "character.textbox",
+    "w" : 186,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "captions.bubble",
+    "w" : 170,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]
