@@ -65,7 +65,7 @@ const tv=ins(ct,{type:"frame",name:"Text view (one view, both modes)",width:${W}
 ${textView(Object.assign({}, o, { listen }))}
 ins(sc,{type:"ref",ref:"${o.se ? ID.sbse : ID.sb}",name:"Status bar",x:0,y:0});
 ins(sc,{type:"ref",ref:"${ID.bar}",variant:{kind:"back"},name:"Back",x:16,y:${barY}});
-const mb=ins(sc,{type:"ref",ref:"${ID.mode}",variant:{mode:"${listen ? 'listen' : 'script'}"},name:"Mode button",x:${W - 60},y:${barY}});
+const lt=ins(sc,{type:"ref",ref:"${ID.mode}",variant:{state:"${listen ? 'active' : 'inactive'}"},name:"Listen toggle",x:${W - 60},y:${barY}});
 ${listen ? (o.credits === false ? '' : `const cc=ins(sc,{type:"ref",ref:"${ID.credits}",name:"Credits chip",x:0,y:${barY + 6}});const ccb=bnd(sc,cc);Update(cc,{x:${W - 60 - 8}-ccb.width});`)
       : `const sv=ins(sc,{type:"ref",ref:"${ID.bar}",variant:{kind:"${o.save ? 'text' : 'text, off'}"},name:"Save",x:0,y:${barY},descendants:{"Label":{content:"Save"}}});const svb=bnd(sc,sv);Update(sv,{x:${W - 60 - 8}-svb.width});`}
 const tvb=bnd(ct,tv); const textTop=tvb.y;
