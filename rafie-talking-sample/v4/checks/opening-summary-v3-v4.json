@@ -1,0 +1,37 @@
+{
+ "open_frames(either>6px)": 210,
+ "tallest_opening_px_v3_v4": [
+  149,
+  148
+ ],
+ "p90_opening_px_v3_v4": [
+  112.5,
+  114.0
+ ],
+ "mean_opening_px_over_open_frames_v3_v4": [
+  58.0,
+  58.3
+ ],
+ "ratio_v4_over_v3_mean_height": 1.01,
+ "ratio_v4_over_v3_p90_height": 1.01,
+ "mean_width_px_over_open_frames_v3_v4": [
+  267.8,
+  251.4
+ ],
+ "mean_height_to_width_v3_v4": [
+  0.214,
+  0.23
+ ],
+ "frames_with_opening_over_40px_v3_v4": [
+  128,
+  127
+ ],
+ "frames_with_opening_over_60px_v3_v4": [
+  92,
+  92
+ ],
+ "tallest_opening_phone_pt_v3_v4": [
+  53.9,
+  53.4
+ ]
+}

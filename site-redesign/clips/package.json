@@ -1,0 +1,19 @@
+{
+  "name": "sayfie-site-clips",
+  "private": true,
+  "type": "module",
+  "description": "Renders the site's step and tool clips from scene files (a pure function of time), frame by frame in headless Chromium.",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

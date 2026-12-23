@@ -1,0 +1,111 @@
+{
+ "view": "thought",
+ "stress": true,
+ "fonts": {
+  "Bricolage Grotesque 800": true,
+  "Bricolage Grotesque 600": true,
+  "Plus Jakarta Sans 700": true,
+  "Plus Jakarta Sans 600": true
+ },
+ "images": [
+  {
+   "src": "assets/bg-arrivals-mid.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/bg-arrivals-soft.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/bg-arrivals-soft.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/rafie-A-fullbody-v3crop.png",
+   "w": 290,
+   "h": 890,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-rest-f084.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-smile-f299.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-open-f040.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  }
+ ],
+ "frames": {
+  "f-thought": {
+   "essentials": [
+    {
+     "name": "thought tail-bl",
+     "box": {
+      "x0": 353,
+      "y0": 214,
+      "x1": 920,
+      "y1": 437
+     },
+     "lines": 2
+    },
+    {
+     "name": "speech",
+     "box": {
+      "x0": 94,
+      "y0": 1408,
+      "x1": 898,
+      "y1": 1580
+     },
+     "lines": 2
+    }
+   ],
+   "issues": [],
+   "minFontPx": 34,
+   "face": {
+    "x0": 246.38880000000003,
+    "x1": 882.8932000000001,
+    "y0": 750.1156000000001,
+    "y1": 1386.6200000000001
+   },
+   "text": "THINKING Placeholder: a longer thought fills two lines. Placeholder: thirty characters on each of the two lines, max. REVIEW LAYOUT - placeholder copy, not final scene art"
+  }
+ },
+ "fontFaces": [
+  "Bricolage Grotesque 200 800 loaded",
+  "Plus Jakarta Sans 200 800 loaded"
+ ]
+}

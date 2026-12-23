@@ -1,0 +1,21 @@
+<html><body style="margin:0;background:#141210;font-family:Helvetica;color:#eee;width:2600px">
+<!-- v3: matched v2 vs v3 mouth comparison. Crops are cut from the two encoded MP4s at the same frame numbers
+     (work/cmp, made by the ffmpeg lines in README). Opening heights come from checks/opening-v2-v3.csv (src/opening.py). -->
+<div style="padding:22px 28px 6px;font:700 36px Helvetica">Rafie talking test - mouth opening, v2 (top) vs v3 (bottom), same frames from the two MP4s</div>
+<div style="padding:0 28px 16px;font:400 23px Helvetica;color:#bbb">v3: the jaw drops further and the upper lip lifts, so the opening is TALLER, not wider (mean height 1.54x v2, mouth 3% narrower). Dark cavity and tongue show; the teeth stay a strip under the upper lip. Lips still close on M/B/P and in pauses.</div>
+<div id=g style="display:grid;grid-template-columns:90px repeat(8,300px);gap:8px;padding:0 28px 18px"></div>
+<div style="padding:4px 28px 10px;font:700 26px Helvetica">At phone size: the full 1080x1920 frame shown 390 px wide (about an iPhone screen width)</div>
+<div id=p style="display:flex;gap:18px;padding:0 28px 28px;align-items:flex-start"></div>
+<script>
+const F=[[32,'"I" (made it)',[59,107]],[98,'"Hi"',[85,129]],[121,'"Ra-" (Rafie)',[89,137]],[146,'"Ba-" (Bali)',[76,127]],[227,'"have"',[81,133]],[233,'"no" (round)',[64,108]],[260,'"bus"',[73,117]],[117,'M of "I\'m" (lips shut)',[4,4]]];
+let h='<div></div>'+F.map(([f,l])=>`<div style="font:700 22px Helvetica;padding:4px 0">${l}<br><span style="font-weight:400;color:#999;font-size:18px">frame ${f}, ${(f/30).toFixed(2)} s</span></div>`).join('');
+for (const v of ['v2','v3']) {
+  h+=`<div style="font:800 40px Helvetica;color:${v=='v3'?'#F0B449':'#aaa'};align-self:center">${v}</div>`+
+     F.map(([f,,o])=>`<div><img src="../work/cmp/${v}-${f}.png" style="width:300px;display:block"><div style="font:400 17px Helvetica;color:${v=='v3'?'#F0B449':'#999'};padding-top:3px">opening ${v=='v2'?o[0]:o[1]} px tall${v=='v3'&&o[0]>10?` (${(o[1]/o[0]).toFixed(2)}x)`:''}</div></div>`).join('');
+}
+document.getElementById('g').innerHTML=h;
+let p='';
+for (const f of [98,227]) for (const v of ['v2','v3'])
+  p+=`<div><div style="font:700 22px Helvetica;color:${v=='v3'?'#F0B449':'#aaa'};padding-bottom:6px">${v} - frame ${f} ${f==98?'"Hi"':'"have"'}</div><img src="../work/cmp/${v}-phone-${f}.png" style="width:390px;display:block"></div>`;
+document.getElementById('p').innerHTML=p;
+</script></body></html>

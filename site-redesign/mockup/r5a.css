@@ -1,0 +1,25 @@
+/* Round 5, Home 5-A: round 1's home-a kept as it was, with the round 5 corrections only (centred nav, tilted ribbon, V1 track in a calm cream stage, dark globe, no mark on an ink tile, footer on paper). */
+:root {
+  --bg-raised: #fffcf5; --sunny-soft: #fdf0d9; --ink: #1a1300; --sunny-dark: #d0913a;
+  --pop: 0 4px 0 var(--sunny-ink); --pop-lg: 0 6px 0 var(--sunny-ink); --pop-sm: 0 3px 0 var(--sunny-ink);
+  --radius-stage: var(--radius-xl);
+}
+@media (min-width: 1024px) {
+  .nav__bar { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; }
+  .nav__links { margin: 0; justify-self: center; }
+  .nav__bar > .soon { justify-self: end; }
+}
+/* The ribbon: tilted 1.5deg clockwise with a darker bottom edge, as on today's sayfie.app. */
+.hero__h1 mark.ribbon { transform: rotate(1.5deg); box-shadow: inset 0 -5px 0 var(--sunny-dark); border-radius: .16em; padding: 0 .14em .06em; }
+.closing__h2 mark.ribbon--light { background: var(--bg-raised); color: var(--sunny-ink); box-shadow: inset 0 -5px 0 rgba(46, 32, 8, .16); transform: rotate(1.5deg); border-radius: .16em; padding: 0 .14em .06em; }
+.how { padding-top: var(--how-t); padding-bottom: var(--how-b); }
+.how__h2 { font-size: var(--h2); }
+.closing { height: auto; }
+.closing__wrap { height: auto; }
+.sitefoot { background: var(--bg); color: var(--text); padding: 36px 0 40px; }
+.sitefoot .foot { border-top: 0; padding-top: 0; }
+.sitefoot .foot__brand img { height: 30px; }
+.sitefoot .foot__h { color: var(--sunny-text); }
+.sitefoot .foot__cols small { background: var(--tint); color: var(--sunny-text); }
+@media (min-width: 1024px) { .sitefoot { padding: 48px 0 52px; } }
+html[data-only="closing"] .nav, html[data-only="closing"] main { display: none; }

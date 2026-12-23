@@ -1,0 +1,135 @@
+{
+  "pack": "rafie-series v1",
+  "status": "design proposal for founder review; nothing approved, posted, sent or scheduled",
+  "generated": "2026-11-12",
+  "finalDeliverables": [
+    {
+      "path": "opening-frame.png",
+      "type": "image/png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "91f1eb12f983d97fe5617f961b659b402a831e30a8896eb7f48cc8c17b3c9785",
+      "description": "Opening frame proposal, Sydney airport arrival (composition study)"
+    },
+    {
+      "path": "components-board.png",
+      "type": "image/png",
+      "width": 3480,
+      "height": 3620,
+      "sha256": "1ae369108bcc80e3e9aacb5b4366d81cdc35abf620564914f7309a35bcbcf9e1",
+      "description": "Reusable component board with states"
+    },
+    {
+      "path": "you-decide-frame.png",
+      "type": "image/png",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "c055e81e3a3fbf15eeacefd714978adbf690660fd4fbb87fae0b4373d59b93de",
+      "description": "A/B choice overlay demo in scene"
+    },
+    {
+      "path": "index.html",
+      "type": "text/html",
+      "description": "Self-contained editable review board and single source for all PNG exports; relative refs to assets/ and fonts/ only, no network"
+    },
+    {
+      "path": "design-notes.md",
+      "type": "text/markdown"
+    },
+    {
+      "path": "manifest.json",
+      "type": "application/json"
+    },
+    {
+      "path": "verification.md",
+      "type": "text/markdown"
+    }
+  ],
+  "editableSources": [
+    {
+      "path": "index.html",
+      "role": "UI, tokens, frame layout (HTML/CSS)"
+    },
+    {
+      "path": "src/scene/airport.swift",
+      "role": "Procedural 3D airport scene (SceneKit, real geometry)"
+    },
+    {
+      "path": "assets/airport-scene.scn",
+      "role": "Exported SceneKit scene file (the hall and carousel; Fie is not in it)"
+    },
+    {
+      "path": "src/tools/cutout.swift",
+      "role": "Matte and upscale of Fie from the concept sheet"
+    }
+  ],
+  "exportScripts": [
+    {
+      "path": "src/tools/export.sh",
+      "command": "zsh src/tools/export.sh [--scene]"
+    },
+    {
+      "path": "src/scene/render.sh",
+      "command": "zsh src/scene/render.sh [--draft]"
+    },
+    {
+      "path": "src/tools/cutout.sh",
+      "command": "zsh src/tools/cutout.sh"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/plate-a-bg.png",
+      "width": 1080,
+      "height": 1920,
+      "note": "3D render, hall"
+    },
+    {
+      "path": "assets/plate-a-fg.png",
+      "width": 1080,
+      "height": 1920,
+      "note": "3D render, carousel with transparency"
+    },
+    {
+      "path": "assets/fie-cutout.png",
+      "width": 1040,
+      "height": 940,
+      "note": "Cutout of generated 2D concept art, NOT a 3D model"
+    },
+    {
+      "path": "fonts/BricolageGrotesque.ttf"
+    },
+    {
+      "path": "fonts/PlusJakartaSans.ttf"
+    },
+    {
+      "path": "fonts/OFL-BricolageGrotesque.txt"
+    },
+    {
+      "path": "fonts/OFL-PlusJakartaSans.txt"
+    }
+  ],
+  "checks": [
+    "checks/audit-opening.json",
+    "checks/audit-decide.json",
+    "checks/audit-components.json",
+    "checks/contrast.txt",
+    "checks/phone/opening-frame-360x640.png",
+    "checks/phone/you-decide-frame-360x640.png"
+  ],
+  "previousVersions": "exports/previous/ (timestamped earlier exports, kept, not deliverables)",
+  "inputsReadOnly": [
+    "design/rafie-3d/concepts/rafie-character-sheet-v4.png",
+    "design/rafie-3d/v1/character-direction-update.md",
+    "marketing/say-it-next-story-bible.md",
+    "marketing/brand/brand.md"
+  ],
+  "safeArea": {
+    "top": 200,
+    "bottom": 320,
+    "left": 72,
+    "right": 160,
+    "frame": "1080x1920",
+    "guides": "review mode only"
+  }
+}

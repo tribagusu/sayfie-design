@@ -1,0 +1,10 @@
+<html><body style="margin:0;background:#141210;font-family:Helvetica;color:#eee;width:2520px">
+<div style="padding:22px 28px 10px;font:700 34px Helvetica">Rafie talking test - mouth and smile, v1 (top) vs v2 (bottom), same frames from the two MP4s</div>
+<div style="padding:0 28px 16px;font:400 22px Helvetica;color:#bbb">v2: jaw opens 30% further (open mouth area about 1.5x on average), upper teeth show when he smiles or opens, bigger smile with cheek lift and softly narrowed eyes. Same voice, line, shots and timing. 2.5D image puppet, not 3D or generated video.</div>
+<div id=g style="display:grid;grid-template-columns:120px repeat(6,380px);gap:8px;padding:0 28px 28px"></div>
+<script>
+const F=[[75,'"Sydney!" (closed smile)'],[98,'"Hi"'],[121,'"Rafie"'],[227,'"have"'],[248,'"where"'],[296,'end smile (silent)']];
+let h='<div></div>'+F.map(([f,l])=>`<div style="font:700 22px Helvetica;padding:4px 0">${l}<br><span style="font-weight:400;color:#999;font-size:18px">frame ${f}, ${(f/30).toFixed(2)} s</span></div>`).join('');
+for (const v of ['v1','v2']) { h+=`<div style="font:800 40px Helvetica;color:${v=='v2'?'#F0B449':'#aaa'};align-self:center">${v}</div>`+F.map(([f])=>`<img src="${v}-${f}.png" style="width:380px;display:block">`).join(''); }
+document.getElementById('g').innerHTML=h;
+</script></body></html>

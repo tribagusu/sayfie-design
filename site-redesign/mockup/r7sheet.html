@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Round 7 sheet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #121212; color: #f4f0e8; width: 1600px; padding: 28px 28px 32px; }
+h1 { font: 800 38px/1.05 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+h2 { font: 800 24px/1.1 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; margin-bottom: 10px; }
+.sub { font-size: 17px; font-weight: 600; color: #bdb8ae; margin: 6px 0 22px; max-width: 1400px; }
+h3 { font: 800 16px/1.2 "Jakarta", sans-serif; margin-bottom: 8px; color: #bdb8ae; }
+img { display: block; height: auto; border-radius: 8px; box-shadow: 0 0 0 1px #3a3a3a; }
+.g2 { display: grid; grid-template-columns: repeat(2, 760px); gap: 26px 24px; }
+.row { display: flex; gap: 24px; margin-top: 26px; align-items: flex-start; }
+.m img { border-radius: 16px; box-shadow: 0 0 0 3px #5a5a5a; }
+.stack { display: grid; gap: 22px; }
+section[hidden] { display: none; }
+.rec { color: #f0b449; }
+</style></head>
+<body>
+<section data-k="first" hidden><h1>Round 7, first screen: header N-2 and the Tim scene</h1><p class="sub">Header N-2 (logo left, Tools and Pricing centred, Download right), no Download in the desktop hero. The panel is one looping video: Tim from behind, his head and a hand, recording himself with Sayfie on a phone on a stand; the real Full take clip is on the phone's screen. Here the scene is a stand-in (blurred room, a drawn silhouette); the real scene is generated later, the phone screen never is.</p>
+<div class="g2"><div><h2 class="rec">1440</h2><img decoding="sync" width="760" height="475" src="../exports/parts/small/r7-first-1440.png"></div><div><h2>1920: the panel grows, the words stay in the 1200 column</h2><img decoding="sync" width="760" height="427" src="../exports/parts/small/r7-first-screen-1920.png"></div></div>
+<div class="row"><div class="m"><h3>390: words, Download, the fact line, then the scene</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r7-first-390.png"></div><div class="m"><h3>390, menu open: Download at the end</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r7-menu-390-240.png"></div><div><h3>No visible Pause anywhere</h3><p class="sub" style="max-width:600px">Click or tap on a video pauses and plays it; it takes keyboard focus (a saffron ring) and Space does the same. Reduced motion: the poster, nothing plays. On the banner, hover, focus or a tap on the word pauses the words.</p></div></div></section>
+<section data-k="band" hidden><h1>The banner, round 7</h1><p class="sub">A full-width ground darker than the page (#121212 on #1c1c1c), everything centred. The small line "Say what you wanna say. To the world." is plain, with no ribbon, and a little larger. "For" and the saffron word box below it change every 2.2 s, looping; hover, focus or a tap on the word pauses them (no button). Reduced motion: the six words as chips.</p>
+<div class="g2"><div><h3>Frame 1: language learners</h3><img decoding="sync" width="760" height="439" src="../exports/parts/small/r7-band-1.png"></div><div><h3>Frame 2: sliding to teachers (0.4 s)</h3><img decoding="sync" width="760" height="439" src="../exports/parts/small/r7-band-2.png"></div><div><h3>Frame 3: a later word, the box resizes to it</h3><img decoding="sync" width="760" height="439" src="../exports/parts/small/r7-band-3.png"></div><div><h3>Still (reduced motion): six chips, centred</h3><img decoding="sync" width="760" height="524" src="../exports/parts/small/r7-band-still.png"></div></div>
+<div class="row"><div class="m"><h3>390, frame 1</h3><img decoding="sync" width="300" height="536" src="../exports/parts/small/r7-band-390-1.png"></div><div class="m"><h3>390, still</h3><img decoding="sync" width="300" height="634" src="../exports/parts/small/r7-band-390-still.png"></div></div></section>
+<script>const k = new URLSearchParams(location.search).get('k') || 'first'; document.querySelector(`[data-k="${k}"]`).hidden = false; document.body.setAttribute('data-h', document.documentElement.scrollHeight);</script>
+</body></html>

@@ -1,0 +1,22 @@
+{
+ "front": {
+  "edit_box_xywh_in_crop": [
+   66,
+   46,
+   49,
+   16
+  ],
+  "pixels_changed": 288,
+  "local_skin_luma": 140.6
+ },
+ "three-quarter": {
+  "edit_box_xywh_in_crop": [
+   43,
+   46,
+   44,
+   15
+  ],
+  "pixels_changed": 216,
+  "local_skin_luma": 143.1
+ }
+}

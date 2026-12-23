@@ -1,0 +1,129 @@
+{
+  "fill": {
+    "automatic-gradient": "srgb:0.94118,0.70588,0.28627,1.00000"
+  },
+  "fill-specializations": [
+    {
+      "value": {
+        "automatic-gradient": "srgb:0.94118,0.70588,0.28627,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "automatic-gradient": "srgb:0.11373,0.09804,0.06275,1.00000"
+      }
+    },
+    {
+      "appearance": "tinted",
+      "value": {
+        "automatic-gradient": "srgb:0.00000,0.00000,0.00000,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Eyes and tongue (top)",
+      "layers": [
+        {
+          "image-name": "sayfie-icon-layer-eyes.svg",
+          "name": "Eyes",
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.10196,0.07451,0.00000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.94118,0.70588,0.28627,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "image-name": "sayfie-icon-layer-tongue.svg",
+          "name": "Tongue",
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.94118,0.70588,0.28627,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.11373,0.09804,0.06275,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:0.00000,0.00000,0.00000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": true
+    },
+    {
+      "name": "Mouth (raised)",
+      "layers": [
+        {
+          "image-name": "sayfie-icon-layer-mouth.svg",
+          "name": "Mouth",
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.10196,0.07451,0.00000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.94118,0.70588,0.28627,1.00000"
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "srgb:1.00000,1.00000,1.00000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}

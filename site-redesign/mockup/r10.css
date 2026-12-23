@@ -1,0 +1,38 @@
+/* Round 10, on top of r9.css. Only the dark ending changes.
+   1. The block's top edge is straight and full width on every page (the founder's call; round 9's round corners are gone).
+   2. The banner is one h2 in three centred lines: "Let's go," / the saffron word box / "Say what you wanna say. To the world!".
+      Each line is its own row, so when the word changes only the box's width moves; the lines above and below never shift.
+      The h2 carries the whole sentence as visually hidden text; the three visible rows are aria-hidden, so the changing word is never announced. */
+
+.band6 { border-radius: 0; }
+
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.band10 { display: flex; flex-direction: column; align-items: center; margin: 0; color: var(--text); text-align: center; }
+.band10:focus-visible { outline: 3px solid var(--sunny); outline-offset: 10px; border-radius: 14px; }
+
+/* Line 1 (round 10b): about three quarters of the box (30 of 38 at 390, 78 of 104 at 1440), ivory; never as big as the box. */
+.band10__go { display: block; font-size: clamp(30px, 12.17px + 4.571vw, 78px); line-height: 1.1; letter-spacing: -.04em; color: var(--text); }
+
+/* Line 2: the box. The row has a fixed height, so the box's width can change without moving anything else. */
+.band10__slot { display: flex; justify-content: center; height: 1.3em; align-items: center; margin-top: clamp(10px, 7.03px + .762vw, 18px); font-size: clamp(38px, 13.49px + 6.286vw, 104px); line-height: 1.1; letter-spacing: -.045em; }
+
+/* Line 3: the tagline as the closing sentence, small next to the box; "To the world!" in saffron text, tilted like the hero ribbon, no box. */
+.band10__tag { display: block; max-width: 100%; margin-top: clamp(22px, 17.54px + 1.143vw, 34px); font-size: clamp(22px, 17.17px + 1.238vw, 35px); line-height: 1.25; letter-spacing: -.02em; color: var(--text-2); }
+.band10__world { display: inline-block; color: var(--sunny); transform: rotate(-1.5deg); }
+/* Round 10b (tagline clamp(22px, 17.17px + 1.238vw, 35px)): under 1024 the tagline breaks on purpose between its two sentences, never inside a phrase; from 1024 it is one line. */
+.band10__say, .band10__world { white-space: nowrap; }
+.band10__say { display: block; }
+.band10__world { margin-top: .12em; }
+@media (min-width: 1024px) {
+  .band10__say { display: inline; }
+  .band10__world { margin-top: 0; }
+}
+
+/* Frames for the renders. 1 language learners, 2 sliding to teachers, 3 job seekers, 4 teachers, still = reduced motion (one word, no motion). */
+html[data-band="4"] [data-bf="4"], html[data-band="still"] [data-bf="still"] { display: inline-block; }
+
+/* Round 10c (the founder): every saffron ribbon and word box tilts 1.5deg counter-clockwise, the right side higher, so the words rise to the right.
+   The live site's rotate(1.5deg) (clockwise) is not kept. Covers the hero ribbon on Home, the h1 ribbon on Pricing, Tools and the tool page,
+   the banner's word box (every frame, the slide included) and "To the world!" above. The Tools wall, the card hover and the phones keep their own tilts. */
+.ribbon, .w6 { transform: rotate(-1.5deg); }

@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>How it works states</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #e9e5dc; color: #33302a; padding: 28px 32px 32px; width: 1600px; }
+h1 { font: 800 30px/1.1 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+.sub { font-size: 15px; color: #6f6a5f; margin-top: 6px; }
+.d { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.m { display: grid; grid-template-columns: repeat(4, 300px); gap: 20px; justify-content: start; margin-top: 28px; }
+figure { margin: 0; }
+figcaption { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 8px 24px -10px rgba(0,0,0,.35); }
+</style></head>
+<body>
+<script>
+const d = new URLSearchParams(location.search).get('d');
+const names = ['Listen', 'Record', 'Add captions', 'Post it'];
+const title = { a: 'A, Paper stage: the story player (ux pattern C)', b: 'B, Night studio: the track (ux pattern B, reworked)' }[d];
+let html = `<h1>${title}</h1><p class="sub">How it works at 1440 x 900 and 390 x 844, one frame per step. The playhead and the active step move with the clip.</p><div class="d">`;
+names.forEach((n, i) => { html += `<figure><figcaption>${i + 1}. ${n}, 1440</figcaption><img decoding="sync" src="../exports/parts/small/${d}-how-1440-${i + 1}.png" width="1440" height="900"></figure>`; });
+html += '</div><div class="m">';
+names.forEach((n, i) => { html += `<figure><figcaption>${i + 1}. ${n}, 390</figcaption><img decoding="sync" src="../exports/parts/small/${d}-how-390-${i + 1}.png" width="780" height="1688"></figure>`; });
+html += '</div>';
+document.body.insertAdjacentHTML('beforeend', html);
+document.body.setAttribute('data-h', document.documentElement.scrollHeight);
+</script>
+</body></html>

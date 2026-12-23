@@ -1,0 +1,32 @@
+{
+ "fonts": [
+  {
+   "family": "Bricolage Grotesque",
+   "status": "loaded",
+   "weight": "200 800"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "status": "loaded",
+   "weight": "200 800"
+  }
+ ],
+ "frames": {
+  "opening": {
+   "w": 1080,
+   "h": 1920,
+   "minFontPx": 34,
+   "minFontEl": "t:Sydney, arrivals",
+   "essentialOutsideSafe": [],
+   "overflow": [],
+   "lineViolations": [],
+   "scrollOverflow": false,
+   "redundantOptionText": [],
+   "cards": []
+  }
+ },
+ "fontChecks": {
+  "bricolage800": true,
+  "jakarta700": true
+ }
+}

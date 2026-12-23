@@ -1,0 +1,101 @@
+/* Round 7: the dark direction made final, on every page. Loaded after base.css, site.css, how.css, r6.css (and pages.css on inner pages).
+   Founder: header N-2, hero = one looping video of Tim from behind recording on Sayfie, no Download in the desktop hero,
+   the banner on a darker ground and centred, no visible Pause button anywhere (click or tap on a video pauses it). */
+:root { --bg-deep: #121212; /* new: the banner's ground, a step darker than --bg */ }
+
+/* No visible Play/Pause anywhere (round 7). */
+.pp { display: none !important; }
+
+/* Header: N-2 on every page. The current page reads saffron. */
+.nav6 .nav__link[aria-current="page"] { color: var(--sunny); background: rgba(240, 180, 73, .1); box-shadow: none; }
+
+/* ---------- Home hero: the scene ---------- */
+html[data-hero="h7"] .media-h1 { display: none; }
+.scene7 { overflow: hidden; background: #120d08; cursor: pointer; }
+.scene7:focus-visible { outline: 3px solid var(--sunny); outline-offset: -3px; border-radius: 0; }
+.s7-room { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); max-width: none; object-fit: cover; filter: blur(18px) brightness(.5) saturate(.95); }
+.s7-phone { --w: 132px; position: absolute; z-index: 1; left: 30%; top: 46%; translate: -50% -50%; box-shadow: inset 0 0 0 1px #3a3a3a, 0 30px 70px -14px rgba(0, 0, 0, .75), 0 0 90px 6px rgba(255, 226, 190, .08); }
+/* The stand: a small cradle under the phone and its stem to the floor. */
+.s7-stand { position: absolute; z-index: 1; left: 30%; top: calc(46% + var(--w-ph, 132px) * 2.1145 / 2 - 8px); bottom: 0; width: calc(var(--w-ph, 132px) * .11); translate: -50% 0; border-radius: 3px; background: linear-gradient(to right, #0c0c0c, #2a2a2a 45%, #111); }
+.s7-stand::before { content: ""; position: absolute; left: 50%; top: 0; width: calc(var(--w-ph, 132px) * .62); height: calc(var(--w-ph, 132px) * .07); translate: -50% 0; border-radius: 4px; background: linear-gradient(#2c2c2c, #111); }
+.scene7 { --w-ph: 132px; }
+.s7-phone { --w: var(--w-ph); }
+/* Tim, nearer the lens than the phone, so out of focus. */
+.s7-tim { position: absolute; z-index: 2; right: -27%; bottom: -15%; height: 92%; width: auto; max-width: none; filter: blur(2px); }
+html[data-hero="h7"] .hero6__media { height: 420px; }
+html[data-hero="h7"] .hero6__media::after { background: linear-gradient(to bottom, var(--bg), rgba(28, 28, 28, 0) 12%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 10%); }
+@media (min-width: 1024px) {
+  .scene7 { --w-ph: calc(var(--screen) * .27); }
+  .s7-phone, .s7-stand { left: 31%; }
+  .s7-tim { right: -14%; bottom: -30%; height: 98%; filter: blur(3px); }
+  html[data-hero="h7"] .hero6__media { height: auto; left: calc(var(--wl) + 380px); }
+  html[data-hero="h7"] .hero6__media::after { background: linear-gradient(to right, var(--bg), rgba(28, 28, 28, .6) 5%, rgba(28, 28, 28, 0) 14%), linear-gradient(to bottom, rgba(28, 28, 28, .75), rgba(28, 28, 28, 0) 13%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 12%); }
+  /* No Download in the desktop hero (founder): the words and the fact line only. */
+  .hero6__actions { margin-top: 26px; }
+}
+
+/* ---------- Banner (every page) ---------- */
+.band6 { background: var(--bg-deep); text-align: center; }
+.band6__kicker { font-size: clamp(19px, 16.4px + .667vw, 26px); color: var(--text-2); }
+.band6__for { justify-content: center; font-size: clamp(38px, 13.49px + 6.286vw, 104px); }
+.band6__for > span:first-child { color: var(--text); }
+.chips6 { justify-content: center; }
+.band6__promise { justify-content: center; text-align: left; }
+html[data-band="still"] .band6__for { display: block; }
+@media (min-width: 1024px) { .band6 { padding: 150px 0 140px; } .band6__for { margin-top: 30px; } .band6__promise { margin-top: 48px; } }
+
+/* ---------- Footer: after the darker banner, no rule needed above it ---------- */
+.foot6 { border-top: 0; }
+
+/* ---------- Inner pages in the dark ---------- */
+.page-dark .nav6 .nav6__bar { height: 72px; }
+@media (min-width: 1024px) { .page-dark .nav6 .nav6__bar { height: 92px; } }
+.page-dark .phero__h1, .page-dark .h2, .page-dark .h3 { color: var(--text); }
+.page-dark .phero__lead { color: var(--text-2); }
+.page-dark .fact { color: var(--text-2); }
+.page-dark .phero .dl { margin-top: 26px; }
+.page-dark .section { overflow: visible; }
+
+/* Pricing: Free is the page's one saffron field; Pro is a dark card with a saffron edge. */
+.page-dark .plan { border: 0; box-shadow: none; }
+.page-dark .plan--free .plan__list .icon { background: var(--sunny-ink); color: var(--sunny); border: 0; padding: 5px; }
+.page-dark .plan--pro { background: var(--surface); color: var(--text); box-shadow: inset 0 0 0 1.5px var(--sunny); }
+.page-dark .plan__plus { color: var(--text-2); }
+.page-dark .plans__note { color: var(--text-3); }
+.page-dark .faq__list { border-top: 1px solid var(--line); }
+.page-dark .qa { border-bottom: 1px solid var(--line); }
+.page-dark .qa summary { color: var(--text); }
+.page-dark .qa summary i { border: 0; background: var(--surface-2); }
+.page-dark .qa summary i::before, .page-dark .qa summary i::after { background: var(--text); }
+.page-dark .qa summary:hover i { background: #3a3a3a; }
+.page-dark .qa p { color: var(--text-2); }
+.page-dark .qa p a { color: var(--sunny); }
+.page-dark .qa[open] { border: 0; background: var(--surface); box-shadow: none; }
+.page-dark .qa[open] summary i { background: var(--sunny); }
+.page-dark .qa[open] summary i::before, .page-dark .qa[open] summary i::after { background: var(--sunny-ink); }
+
+/* Tools: the wall is the page's one saffron field; its pills are dark. Cards are dark surfaces. */
+.page-dark .wall a { border: 0; background: var(--bg); color: var(--text); box-shadow: none; }
+.page-dark .wall a .icon { background: var(--sunny); color: var(--sunny-ink); }
+.page-dark .wall a:hover { background: #000; }
+.page-dark .card { border: 1px solid var(--line); background: var(--surface); }
+.page-dark .card__name { color: var(--text); }
+.page-dark .card__line { color: var(--text-2); }
+.page-dark .card:active { box-shadow: none; }
+@media (hover: hover) and (min-width: 1024px) {
+  .page-dark .card:hover, html[data-hover] .page-dark .card--demo { box-shadow: 0 0 0 1.5px var(--sunny), 0 24px 40px -18px rgba(0, 0, 0, .8); border-color: transparent; }
+}
+.page-dark .pro-note { border: 0; background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--sunny); }
+.page-dark .pro-note p { color: var(--text); }
+.page-dark .btn { border: 0; background: var(--sunny); color: var(--sunny-ink); box-shadow: none; }
+.page-dark .btn:hover { background: #f4c46b; }
+
+/* Tool page: the clip stage is the page's one saffron field. */
+.page-dark .tag { border: 0; background: var(--surface); color: var(--text); }
+.page-dark .tag__icon { color: var(--sunny-ink); }
+.page-dark .facts li { border: 0; background: var(--surface); color: var(--text); }
+.page-dark .pager a { border: 0; background: var(--surface); color: var(--text); box-shadow: none; }
+.page-dark .pager a:hover { background: var(--surface-2); }
+.page-dark .pager small { color: var(--sunny); }
+.page-dark .pager b .tag__icon { color: var(--sunny-ink); background: var(--sunny); }
+.page-dark .pager a > span { color: var(--text-2); }

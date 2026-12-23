@@ -1,0 +1,12 @@
+DAY chip ink on saffron: 10.0:1
+Option A ink on saffron: 10.0:1
+Option B ink on periwinkle: 8.0:1
+YOU DECIDE white on purple: 7.4:1
+Header sub #E3DBFF on purple: 5.6:1
+Subtitle white on night: 17.6:1
+Thought plum on lavender: 12.1:1
+Reveal ink on mint: 11.8:1
+Location chip ink on paper: 18.0:1
+Comment placeholder flag #5C3D08 on #FFE3A8: 7.9:1
+Result white on purple: 7.4:1
+Closed header #D7D6F0 on #3B3A66: 7.4:1

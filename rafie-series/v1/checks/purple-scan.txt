@@ -1,0 +1,19 @@
+No-purple pixel scan (hue 248 to 335, saturation >= 0.20, value >= 0.20). Date: 2026-11-12
+AUTHORITATIVE: final PNGs in the delivery folder (after the hue guard pass):
+  opening-frame.png: purple-range pixels 0 of 2073600 opaque (0.0000%); saturated pixels 1682536
+  you-decide-frame.png: purple-range pixels 0 of 2073600 opaque (0.0000%); saturated pixels 1803114
+  components-board.png: purple-range pixels 0 of 14515080 opaque (0.0000%); saturated pixels 13080409
+AUTHORITATIVE: assets:
+  fie-cutout.png: purple-range pixels 0 of 458764 opaque (0.0000%); saturated pixels 167588
+  plate-a-bg.png: purple-range pixels 0 of 2073600 opaque (0.0000%); saturated pixels 1921544
+  plate-a-fg.png: purple-range pixels 0 of 597063 opaque (0.0000%); saturated pixels 558650
+INFORMATION ONLY: fresh renders before the hue guard pass (Fie hidden = scene and UI only; stress = three-line sentences). A few hundred pixels are 1 px anti-alias fringes between coral and navy:
+  opening-nofie.png: purple-range pixels 74 of 2073600 opaque (0.0036%); saturated pixels 1789378
+  decide-nofie.png: purple-range pixels 205 of 2073600 opaque (0.0099%); saturated pixels 1846259
+  decide-stress.png: purple-range pixels 225 of 2073600 opaque (0.0109%); saturated pixels 1790893
+  components.png: purple-range pixels 3372 of 14515080 opaque (0.0232%); saturated pixels 13080612
+
+Source colour scan (every #RRGGBB or 0xRRGGBB in index.html and src/scene/airport.swift, flagged when hue 248 to 335 and saturation >= 0.15):
+  73 distinct hex colours checked, 0 flagged
+
+Result: PASS

@@ -1,0 +1,37 @@
+/* Site compositions around real app screenshots. Units are output pixels (the site shows each file at half size). */
+@font-face { font-family: "Jakarta"; src: url(assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2-variations"); font-weight: 200 800; }
+@font-face { font-family: "Bricolage"; src: url(assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2-variations"); font-weight: 200 800; }
+
+:root {
+  --cream: #fcf0d9;
+  --cream-2: #fbefd8;
+  --night-panel: #2c2823;
+  --phone: #141414;
+  --rim: #3a3a3a;
+  --chip-bg: #fffcf5;
+  --chip-ink: #33302a;
+  --sunny: #f0b449;
+  --sunny-ink: #2e2008;
+  --dark-chip: #2e2b26;
+  --shadow: 46, 32, 8;
+}
+html, body { margin: 0; padding: 0; background: transparent; }
+* { box-sizing: border-box; }
+.canvas { position: relative; overflow: hidden; }
+.panel { position: absolute; inset: 0; }
+.abs { position: absolute; }
+
+/* Phone: dark frame, real screenshot inside, Dynamic Island drawn on top (part of the frame, not of the app). */
+.phone { position: absolute; background: var(--phone); transform-origin: 50% 50%; }
+.phone .screen { position: absolute; overflow: hidden; background: #000; }
+.phone .screen img { display: block; width: 100%; height: 100%; }
+.phone .island { position: absolute; background: #000; border-radius: 999px; }
+
+/* Zoom: a crop of a real screenshot, scaled no larger than its native pixels. */
+.zoom { position: absolute; background-repeat: no-repeat; transform-origin: 50% 50%; }
+
+.chip { position: absolute; display: inline-flex; align-items: center; white-space: nowrap; font-family: "Jakarta"; font-weight: 700; letter-spacing: -0.01em; border-radius: 999px; transform-origin: 50% 50%; }
+.chip svg { flex: none; }
+.chip.light { background: var(--chip-bg); color: var(--chip-ink); }
+.chip.sunny { background: var(--sunny); color: var(--sunny-ink); }
+.chip.dark { background: var(--dark-chip); color: #fff; }

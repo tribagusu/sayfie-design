@@ -1,0 +1,40 @@
+<html><head><meta charset="utf-8"><script src="../work/cmp/data.js"></script></head>
+<body style="margin:0;background:#141210;font-family:Helvetica;color:#eee;width:1700px">
+<!-- v4: matched v3 vs v4 comparison of the DEFAULT (resting) mouth, the chosen smiles and speech. Crops are cut from the
+     two encoded MP4s at the same frame numbers by src/cmp.sh. Numbers: checks/restline-v3-v4.json (src/restline.py) and
+     checks/opening-v3-v4.csv (src/opening.py). -->
+<div style="padding:22px 28px 4px;font:700 34px Helvetica">Rafie talking test - resting mouth, v3 vs v4 (same frames from the two MP4s)</div>
+<div style="padding:0 28px 14px;font:400 21px Helvetica;color:#bbb;line-height:1.35">v4: the painted smile crescent is removed from the face and replaced by an almost straight lip line with a slight soft curve. The corners no longer hook up. Eyes and cheeks keep v3's warm smile. The mouth smiles only at chosen moments. The speech opening is as tall as v3.<br>"curve" = how far the middle sits below a straight line between the corners, as % of mouth width. "hook" = how much the corner ends turn up (left / right, degrees).</div>
+<div id=root style="padding:0 28px 10px"></div>
+<div style="padding:4px 28px 10px;font:700 24px Helvetica">At phone size: the full 1080x1920 frame shown 390 px wide</div>
+<div id=p style="display:flex;gap:18px;padding:0 28px 28px;align-items:flex-start"></div>
+<script>
+const S=[
+ ['1. Resting / closed mouth (the change)', [[6,'quiet start'],[84,'"Sydney!" pause (founder\'s frame)'],[160,'pause after "Bali"'],[280,'close-up, quiet before last smile']], 'rest'],
+ ['2. Deliberate smiles at chosen moments (soft, no hook)', [[210,'proud smile after "I.T."'],[299,'final sheepish smile'],[117,'lips shut: M of "I\'m"']], 'smile'],
+ ['3. Speaking: the bigger v3 opening is kept', [[121,'"Ra-" (Rafie)'],[178,'"I" (I.T.)'],[227,'"have"']], 'open']];
+let h='';
+for (const [title, F, kind] of S) {
+  h+=`<div style="font:700 26px Helvetica;margin:16px 0 8px;color:#fff">${title}</div>`;
+  h+=`<div style="display:grid;grid-template-columns:70px repeat(${F.length},360px);gap:8px 10px">`;
+  h+='<div></div>'+F.map(([f,l])=>`<div style="font:700 19px Helvetica">${l}<br><span style="font-weight:400;color:#999;font-size:16px">frame ${f}, ${(f/30).toFixed(2)} s</span></div>`).join('');
+  for (const v of ['v3','v4']) {
+    const col = v=='v4' ? '#F0B449' : '#aaa';
+    h+=`<div style="font:800 34px Helvetica;color:${col};align-self:center">${v}</div>`;
+    h+=F.map(([f])=>{
+      let t='';
+      const R=D.rest[f]; const O=D.open[f];
+      if (R && kind!='open') t=`curve ${R[v].sag_pct.toFixed(1)}% · hook ${R[v].hook_L.toFixed(0)}° / ${R[v].hook_R.toFixed(0)}°`;
+      if (kind=='open' || f==117) t=`opening ${O[v=='v3'?0:1]} px tall` + (v=='v4'&&O[0]>10?` (${(O[1]/O[0]).toFixed(2)}x v3)`:'');
+      if (f==299) t='planned smile, upper teeth';
+      return `<div><img src="../work/cmp/${v}-${f}.png" style="width:360px;display:block"><div style="font:400 17px Helvetica;color:${col};padding-top:3px">${t}</div></div>`;
+    }).join('');
+  }
+  h+='</div>';
+}
+document.getElementById('root').innerHTML=h;
+let p='';
+for (const f of [84,121]) for (const v of ['v3','v4'])
+  p+=`<div><div style="font:700 21px Helvetica;color:${v=='v4'?'#F0B449':'#aaa'};padding-bottom:6px">${v} - frame ${f} ${f==84?'"Sydney!" pause':'"Ra-" speaking'}</div><img src="../work/cmp/${v}-phone-${f}.png" style="width:390px;display:block"></div>`;
+document.getElementById('p').innerHTML=p;
+</script></body></html>

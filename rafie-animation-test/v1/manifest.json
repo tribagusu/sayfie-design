@@ -1,0 +1,1028 @@
+{
+ "pack": "rafie-animation-test v1: clean references + 3 airport composition-study stills",
+ "date": "2026-11-13",
+ "status": "for internal review by the parent agent and founder; nothing published, sent or scheduled; no animation made",
+ "assumptions": [
+  "charcoal glasses (founder-approved)",
+  "backpack worn in airport scenes (founder-approved)"
+ ],
+ "references": [
+  {
+   "name": "front",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    85,
+    82,
+    185,
+    522
+   ],
+   "native_wh": [
+    185,
+    522
+   ],
+   "note": "",
+   "file": "references/native/front-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "front",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    85,
+    82,
+    185,
+    522
+   ],
+   "native_wh": [
+    185,
+    522
+   ],
+   "note": "",
+   "file": "references/native/front-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/front-mask.png"
+  },
+  {
+   "name": "front",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    85,
+    82,
+    185,
+    522
+   ],
+   "native_wh": [
+    370,
+    1044
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/front-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "front",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    85,
+    82,
+    185,
+    522
+   ],
+   "native_wh": [
+    185,
+    522
+   ],
+   "note": "",
+   "file": "references/native/front-cutout-CHARCOAL-GLASSES-EDIT.png",
+   "upscaled": false,
+   "edited": true,
+   "method": "local recolour of glasses-frame pixels only (brown to charcoal, own shading kept)",
+   "edit_box_xywh_in_crop": [
+    66,
+    46,
+    49,
+    16
+   ],
+   "pixels_changed": 288,
+   "local_skin_luma": 140.6
+  },
+  {
+   "name": "front",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    85,
+    82,
+    185,
+    522
+   ],
+   "native_wh": [
+    185,
+    522
+   ],
+   "note": "",
+   "file": "references/native/front-sheet-CHARCOAL-GLASSES-EDIT.png",
+   "upscaled": false,
+   "edited": true,
+   "method": "local recolour of glasses-frame pixels only (brown to charcoal, own shading kept)",
+   "edit_box_xywh_in_crop": [
+    66,
+    46,
+    49,
+    16
+   ],
+   "pixels_changed": 288,
+   "local_skin_luma": 140.6
+  },
+  {
+   "name": "three-quarter",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    348,
+    83,
+    170,
+    521
+   ],
+   "native_wh": [
+    170,
+    521
+   ],
+   "note": "",
+   "file": "references/native/three-quarter-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "three-quarter",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    348,
+    83,
+    170,
+    521
+   ],
+   "native_wh": [
+    170,
+    521
+   ],
+   "note": "",
+   "file": "references/native/three-quarter-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/three-quarter-mask.png"
+  },
+  {
+   "name": "three-quarter",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    348,
+    83,
+    170,
+    521
+   ],
+   "native_wh": [
+    340,
+    1042
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/three-quarter-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "three-quarter",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    348,
+    83,
+    170,
+    521
+   ],
+   "native_wh": [
+    170,
+    521
+   ],
+   "note": "",
+   "file": "references/native/three-quarter-cutout-CHARCOAL-GLASSES-EDIT.png",
+   "upscaled": false,
+   "edited": true,
+   "method": "local recolour of glasses-frame pixels only (brown to charcoal, own shading kept)",
+   "edit_box_xywh_in_crop": [
+    43,
+    46,
+    44,
+    15
+   ],
+   "pixels_changed": 216,
+   "local_skin_luma": 143.1
+  },
+  {
+   "name": "three-quarter",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    348,
+    83,
+    170,
+    521
+   ],
+   "native_wh": [
+    170,
+    521
+   ],
+   "note": "",
+   "file": "references/native/three-quarter-sheet-CHARCOAL-GLASSES-EDIT.png",
+   "upscaled": false,
+   "edited": true,
+   "method": "local recolour of glasses-frame pixels only (brown to charcoal, own shading kept)",
+   "edit_box_xywh_in_crop": [
+    43,
+    46,
+    44,
+    15
+   ],
+   "pixels_changed": 216,
+   "local_skin_luma": 143.1
+  },
+  {
+   "name": "side",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    616,
+    82,
+    150,
+    522
+   ],
+   "native_wh": [
+    150,
+    522
+   ],
+   "note": "",
+   "file": "references/native/side-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "side",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    616,
+    82,
+    150,
+    522
+   ],
+   "native_wh": [
+    150,
+    522
+   ],
+   "note": "",
+   "file": "references/native/side-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/side-mask.png"
+  },
+  {
+   "name": "side",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    616,
+    82,
+    150,
+    522
+   ],
+   "native_wh": [
+    300,
+    1044
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/side-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "back",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    844,
+    82,
+    186,
+    522
+   ],
+   "native_wh": [
+    186,
+    522
+   ],
+   "note": "",
+   "file": "references/native/back-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "back",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    844,
+    82,
+    186,
+    522
+   ],
+   "native_wh": [
+    186,
+    522
+   ],
+   "note": "",
+   "file": "references/native/back-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/back-mask.png"
+  },
+  {
+   "name": "back",
+   "kind": "turnaround",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    844,
+    82,
+    186,
+    522
+   ],
+   "native_wh": [
+    372,
+    1044
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/back-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "portrait-hero",
+   "kind": "portrait",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1165,
+    18,
+    475,
+    507
+   ],
+   "native_wh": [
+    475,
+    507
+   ],
+   "note": "bottom edge is cut by the palette panel in the source (y=525); the bust is cropped there, not amputated by us",
+   "file": "references/native/portrait-hero-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "portrait-hero",
+   "kind": "portrait",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1165,
+    18,
+    475,
+    507
+   ],
+   "native_wh": [
+    475,
+    507
+   ],
+   "note": "bottom edge is cut by the palette panel in the source (y=525); the bust is cropped there, not amputated by us",
+   "file": "references/native/portrait-hero-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/portrait-hero-mask.png"
+  },
+  {
+   "name": "portrait-hero",
+   "kind": "portrait",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1165,
+    18,
+    475,
+    507
+   ],
+   "native_wh": [
+    950,
+    1014
+   ],
+   "note": "bottom edge is cut by the palette panel in the source (y=525); the bust is cropped there, not amputated by us",
+   "file": "references/upscaled-2x/portrait-hero-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-neutral",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    20,
+    660,
+    217,
+    219
+   ],
+   "native_wh": [
+    217,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-neutral-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-neutral",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    20,
+    660,
+    217,
+    219
+   ],
+   "native_wh": [
+    217,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-neutral-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-neutral-mask.png"
+  },
+  {
+   "name": "expr-neutral",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    20,
+    660,
+    217,
+    219
+   ],
+   "native_wh": [
+    434,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-neutral-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-happy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    237,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    207,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-happy-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-happy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    237,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    207,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-happy-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-happy-mask.png"
+  },
+  {
+   "name": "expr-happy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    237,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    414,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-happy-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-thinking",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    444,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    199,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-thinking-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-thinking",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    444,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    199,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-thinking-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-thinking-mask.png"
+  },
+  {
+   "name": "expr-thinking",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    444,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    398,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-thinking-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-shy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    643,
+    660,
+    189,
+    219
+   ],
+   "native_wh": [
+    189,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-shy-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-shy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    643,
+    660,
+    189,
+    219
+   ],
+   "native_wh": [
+    189,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-shy-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-shy-mask.png"
+  },
+  {
+   "name": "expr-shy",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    643,
+    660,
+    189,
+    219
+   ],
+   "native_wh": [
+    378,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-shy-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-confused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    832,
+    660,
+    201,
+    219
+   ],
+   "native_wh": [
+    201,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-confused-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-confused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    832,
+    660,
+    201,
+    219
+   ],
+   "native_wh": [
+    201,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-confused-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-confused-mask.png"
+  },
+  {
+   "name": "expr-confused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    832,
+    660,
+    201,
+    219
+   ],
+   "native_wh": [
+    402,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-confused-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-worried",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1033,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    199,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-worried-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-worried",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1033,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    199,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-worried-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-worried-mask.png"
+  },
+  {
+   "name": "expr-worried",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1033,
+    660,
+    199,
+    219
+   ],
+   "native_wh": [
+    398,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-worried-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-amused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1232,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    207,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-amused-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-amused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1232,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    207,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-amused-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-amused-mask.png"
+  },
+  {
+   "name": "expr-amused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1232,
+    660,
+    207,
+    219
+   ],
+   "native_wh": [
+    414,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-amused-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  },
+  {
+   "name": "expr-focused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1439,
+    660,
+    212,
+    219
+   ],
+   "native_wh": [
+    212,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-focused-sheet.png",
+   "upscaled": false,
+   "background": "original sheet blue, untouched",
+   "method": "plain crop; every pixel identical to source (checked)"
+  },
+  {
+   "name": "expr-focused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1439,
+    660,
+    212,
+    219
+   ],
+   "native_wh": [
+    212,
+    219
+   ],
+   "note": "",
+   "file": "references/native/expr-focused-cutout.png",
+   "upscaled": false,
+   "background": "transparent",
+   "method": "Apple Vision VNGenerateForegroundInstanceMaskRequest mask; strongly blue sheet pixels removed; soft-edge pixels recoloured from nearest solid pixel; fully opaque pixels identical to source (checked)",
+   "mask": "references/masks/expr-focused-mask.png"
+  },
+  {
+   "name": "expr-focused",
+   "kind": "expression",
+   "source": "src/rafie-approved-base.png (byte-identical copy of design/rafie-animation-assessment/rafie-approved-base.png, 1672x941)",
+   "source_crop_xywh": [
+    1439,
+    660,
+    212,
+    219
+   ],
+   "native_wh": [
+    424,
+    438
+   ],
+   "note": "",
+   "file": "references/upscaled-2x/expr-focused-cutout-UPSCALED-2x-lanczos.png",
+   "upscaled": true,
+   "upscale": "2x lanczos interpolation (ffmpeg); no new detail"
+  }
+ ],
+ "reference_board": "references/clean-reference-board.png",
+ "test_stills": [
+  {
+   "file": "test-stills/shot1-establishing-arrivals.png",
+   "wh": [
+    1080,
+    1920
+   ],
+   "guides_overlay": "checks/shot1-establishing-arrivals-guides.png",
+   "readiness": "COMPOSITION STUDY ONLY - not an animation-ready keyframe, not approved",
+   "environment": "existing original airport plate (design/rafie-series/v1/assets/plate-a-bg.png), window [0, 0, 1080, 1920], graded warm/cool here",
+   "fie_layer": {
+    "fie_source": "three-quarter-cutout-CHARCOAL-GLASSES-EDIT.png",
+    "fie_scale": 1.0,
+    "fie_box_in_frame_xywh": [
+     555,
+     979,
+     170,
+     521
+    ],
+    "fie_fully_inside_frame": true
+   },
+   "caption_band_y": [
+    1580,
+    1780
+   ],
+   "purple_px": {
+    "purple_total": 286,
+    "on_fie": 286,
+    "environment": 0
+   },
+   "why_not_keyframe": "native-resolution figure but sheet studio pose and lighting, not lit by the hall; small (about 520 px tall)"
+  },
+  {
+   "file": "test-stills/shot2-medium-notices-signage.png",
+   "wh": [
+    1080,
+    1920
+   ],
+   "guides_overlay": "checks/shot2-medium-notices-signage-guides.png",
+   "readiness": "COMPOSITION STUDY ONLY - not an animation-ready keyframe, not approved",
+   "environment": "existing original airport plate (design/rafie-series/v1/assets/plate-a-bg.png, plate-a-fg.png carousel), window [216, 300, 864, 1536], graded warm/cool here",
+   "fie_layer": {
+    "fie_source": "portrait-hero-cutout.png",
+    "fie_scale": 1.8,
+    "fie_box_in_frame_xywh": [
+     -30,
+     517,
+     855,
+     913
+    ],
+    "fie_fully_inside_frame": false
+   },
+   "caption_band_y": [
+    1520,
+    1760
+   ],
+   "purple_px": {
+    "purple_total": 3536,
+    "on_fie": 3536,
+    "environment": 0
+   },
+   "why_not_keyframe": "hero pose reused (not a new noticing pose), upscaled 1.8x, studio lighting"
+  },
+  {
+   "file": "test-stills/shot3-closeup-thoughtful.png",
+   "wh": [
+    1080,
+    1920
+   ],
+   "guides_overlay": "checks/shot3-closeup-thoughtful-guides.png",
+   "readiness": "COMPOSITION STUDY ONLY - not an animation-ready keyframe, not approved",
+   "environment": "existing original airport plate (design/rafie-series/v1/assets/plate-a-bg.png), window [324, 380, 648, 1152], graded warm/cool here",
+   "fie_layer": {
+    "fie_source": "expr-thinking-cutout.png",
+    "fie_scale": 5.0,
+    "fie_box_in_frame_xywh": [
+     40,
+     895,
+     995,
+     1095
+    ],
+    "fie_fully_inside_frame": false
+   },
+   "caption_band_y": [
+    600,
+    860
+   ],
+   "purple_px": {
+    "purple_total": 3461,
+    "on_fie": 3461,
+    "environment": 0
+   },
+   "why_not_keyframe": "upscaled 5x from a 199x219 bust (soft, light hair halo), no backpack straps in the source bust"
+  }
+ ],
+ "review_board": "review-board.png",
+ "editable_sources": [
+  "src/crops.json",
+  "src/shots.json",
+  "src/extract.py",
+  "src/glasses.py",
+  "src/composite.py",
+  "src/boards.py",
+  "src/boards/*.html",
+  "src/vision_mask.swift",
+  "src/verify.py",
+  "src/manifest.py",
+  "src/run.sh"
+ ],
+ "repeat_command": "sh /Users/agent/biz/sayfie/design/rafie-animation-test/v1/src/run.sh",
+ "checks": {
+  "verify_summary": {
+   "all_identity_and_size_checks_pass": true,
+   "png_count": 64,
+   "total_purple_px": 59028
+  },
+  "reports": [
+   "checks/verify-report.json",
+   "checks/extract-report.json",
+   "checks/glasses-edit-report.json",
+   "checks/composite-report.json",
+   "checks/purple-split.json"
+  ]
+ }
+}

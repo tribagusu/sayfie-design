@@ -1,0 +1,177 @@
+[
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "mic.fill",
+    "w" : 128,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 115,
+    "name" : "textformat.size",
+    "w" : 175,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "gauge.with.dots.needle.33percent",
+    "w" : 150,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "circle.lefthalf.filled",
+    "w" : 150,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "arrow.triangle.2.circlepath",
+    "w" : 157,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "speaker.wave.2.fill",
+    "w" : 189,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 131,
+    "name" : "pencil",
+    "w" : 136,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 137,
+    "name" : "chevron.left",
+    "w" : 100,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 137,
+    "name" : "chevron.right",
+    "w" : 100,
+    "weight" : "bold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.left",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "chevron.right",
+    "w" : 98,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.up",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.down",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 122,
+    "name" : "arrowtriangle.right.fill",
+    "w" : 131,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 127,
+    "name" : "play.fill",
+    "w" : 113,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 157,
+    "name" : "arrow.counterclockwise",
+    "w" : 133,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 138,
+    "name" : "film",
+    "w" : 180,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 178,
+    "name" : "play.square.stack",
+    "w" : 142,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "questionmark.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "hand.point.up.left.fill",
+    "w" : 127,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 164,
+    "name" : "hand.tap.fill",
+    "w" : 142,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]

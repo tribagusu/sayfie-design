@@ -1,0 +1,7 @@
+1ae16a7089a2014011b9ac229825c9f881146833d70a737ee43c6333dd43eda5  ../rafie-talking-sample/v4/talking-sample-v4.mp4
+d74d0e5d953b4ba178efcaeba5c29e4c0c1bc482139fdebe1791c7c31071b145  ../rafie-talking-sample/v4/assets/tex-bust-4x-v4.png
+dd0b743100cf7c86db2f9e02175b528cb3041f09b0a02356df62ac42012632a3  ../rafie-talking-sample/v4/assets/tex-bg-mid.png
+8d2a2dae72e8ca3c77eca2144a90bfe66a08e378206f1f27512689dfe9853763  ../rafie-talking-sample/v4/assets/tex-bg-soft.png
+e8c0140e849470f40a52a0c7f512553a8d7c5831f41f488a8e3f82b7edc09b81  ../rafie-face-study/face-body-options-v3.png
+413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682  ../rafie-series/v1/fonts/BricolageGrotesque.ttf
+89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8  ../rafie-series/v1/fonts/PlusJakartaSans.ttf

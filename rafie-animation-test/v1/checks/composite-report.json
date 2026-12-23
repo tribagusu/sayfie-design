@@ -1,0 +1,35 @@
+{
+ "shot1-establishing-arrivals": {
+  "fie_source": "three-quarter-cutout-CHARCOAL-GLASSES-EDIT.png",
+  "fie_scale": 1.0,
+  "fie_box_in_frame_xywh": [
+   555,
+   979,
+   170,
+   521
+  ],
+  "fie_fully_inside_frame": true
+ },
+ "shot2-medium-notices-signage": {
+  "fie_source": "portrait-hero-cutout.png",
+  "fie_scale": 1.8,
+  "fie_box_in_frame_xywh": [
+   -30,
+   517,
+   855,
+   913
+  ],
+  "fie_fully_inside_frame": false
+ },
+ "shot3-closeup-thoughtful": {
+  "fie_source": "expr-thinking-cutout.png",
+  "fie_scale": 5.0,
+  "fie_box_in_frame_xywh": [
+   40,
+   895,
+   995,
+   1095
+  ],
+  "fie_fully_inside_frame": false
+ }
+}

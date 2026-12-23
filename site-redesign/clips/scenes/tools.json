@@ -1,0 +1,721 @@
+{
+ "listen": {
+  "duration": 9.333333333333334,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-listen-voice.mov",
+  "spans": [
+   {
+    "a": 0.2,
+    "b": 1.45,
+    "speed": 0.75,
+    "length": 1.6666666666666667,
+    "off": 0
+   },
+   {
+    "a": 1.45,
+    "b": 5.3,
+    "speed": 2.4,
+    "length": 1.6041666666666665,
+    "off": 1.4666666666666668
+   },
+   {
+    "a": 5.95,
+    "b": 6.65,
+    "speed": 1,
+    "length": 0.7000000000000002,
+    "off": 2.8708333333333336
+   },
+   {
+    "a": 7.4,
+    "b": 8.35,
+    "speed": 1.5,
+    "length": 0.6333333333333329,
+    "off": 3.3708333333333336
+   },
+   {
+    "a": 9.2,
+    "b": 10.25,
+    "speed": 1.6,
+    "length": 0.6562500000000004,
+    "off": 3.8041666666666663
+   },
+   {
+    "a": 10.25,
+    "b": 11.5,
+    "speed": 1,
+    "length": 1.25,
+    "off": 4.260416666666667
+   },
+   {
+    "a": 11.7,
+    "b": 13.5,
+    "speed": 1.4,
+    "length": 1.2857142857142863,
+    "off": 5.310416666666667
+   },
+   {
+    "a": 14.2,
+    "b": 18.4,
+    "speed": 1.25,
+    "length": 3.3599999999999994,
+    "off": 6.396130952380953
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.0667,
+     353,
+     84
+    ]
+   ],
+   [
+    [
+     1.6708,
+     201,
+     640
+    ],
+    [
+     1.9,
+     201,
+     640
+    ],
+    [
+     2.4083,
+     201,
+     490
+    ],
+    [
+     2.5458,
+     201,
+     490
+    ]
+   ],
+   [
+    [
+     2.7408,
+     339,
+     622
+    ]
+   ],
+   [
+    [
+     3.1908,
+     366,
+     90
+    ]
+   ],
+   [
+    [
+     3.6104,
+     111,
+     673
+    ]
+   ],
+   [
+    [
+     5.1247,
+     201,
+     746
+    ]
+   ],
+   [
+    [
+     6.2121,
+     201,
+     772
+    ]
+   ]
+  ]
+ },
+ "captions": {
+  "duration": 8.866666666666667,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-captions.mov",
+  "spans": [
+   {
+    "a": 2.2,
+    "b": 2.9,
+    "speed": 0.4,
+    "length": 1.7499999999999993,
+    "off": 0
+   },
+   {
+    "a": 2.9,
+    "b": 6.4,
+    "speed": 1.5,
+    "length": 2.3333333333333335,
+    "off": 1.5499999999999994
+   },
+   {
+    "a": 15.6,
+    "b": 21.2,
+    "speed": 1,
+    "length": 5.6,
+    "off": 3.6833333333333327
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.3633,
+     132,
+     627
+    ]
+   ],
+   [
+    [
+     2.6967,
+     212,
+     627
+    ]
+   ],
+   [
+    [
+     3.7633,
+     127,
+     678
+    ]
+   ],
+   [
+    [
+     5.0633,
+     201,
+     562
+    ]
+   ]
+  ]
+ },
+ "split-take": {
+  "duration": 6.6,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-split-take.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 2.4,
+    "speed": 1,
+    "length": 2.4,
+    "off": 0
+   },
+   {
+    "a": 5.5,
+    "b": 7.6,
+    "speed": 1,
+    "length": 2.0999999999999996,
+    "off": 2.1999999999999997
+   },
+   {
+    "a": 8.3,
+    "b": 9.3,
+    "speed": 1,
+    "length": 1,
+    "off": 4.1
+   },
+   {
+    "a": 13.4,
+    "b": 15.5,
+    "speed": 1,
+    "length": 2.0999999999999996,
+    "off": 4.8999999999999995
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.17,
+     201,
+     782
+    ]
+   ],
+   [
+    [
+     2.34,
+     201,
+     782
+    ]
+   ],
+   [
+    [
+     4.08,
+     201,
+     782
+    ]
+   ],
+   [
+    [
+     4.85,
+     201,
+     782
+    ]
+   ]
+  ]
+ },
+ "full-take": {
+  "duration": 8,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-full-take.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 8.4,
+    "speed": 1,
+    "length": 8.4,
+    "off": 0
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.14,
+     201,
+     782
+    ]
+   ]
+  ]
+ },
+ "thumb-scroll": {
+  "duration": 7.5,
+  "loop": 0.5,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-thumb-scroll.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 8,
+    "speed": 1,
+    "length": 8,
+    "off": 0
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.55,
+     201,
+     590
+    ],
+    [
+     2,
+     201,
+     590
+    ],
+    [
+     3.5,
+     201,
+     650
+    ],
+    [
+     4.53,
+     201,
+     650
+    ]
+   ]
+  ]
+ },
+ "dual-camera": {
+  "duration": 7.6,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-dual-camera.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 3,
+    "speed": 1,
+    "length": 3,
+    "off": 0
+   },
+   {
+    "a": 3.6,
+    "b": 7,
+    "speed": 1,
+    "length": 3.4,
+    "off": 2.8
+   },
+   {
+    "a": 7.9,
+    "b": 9.9,
+    "speed": 1,
+    "length": 2,
+    "off": 6
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.53,
+     200,
+     808
+    ]
+   ],
+   [
+    [
+     2.91,
+     281,
+     199
+    ]
+   ],
+   [
+    [
+     5.06,
+     281,
+     400
+    ]
+   ],
+   [
+    [
+     6.26,
+     248,
+     629
+    ]
+   ]
+  ]
+ },
+ "trim": {
+  "duration": 7,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-trim.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 7.4,
+    "speed": 1,
+    "length": 7.4,
+    "off": 0
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.4,
+     194,
+     632
+    ],
+    [
+     2,
+     194,
+     632
+    ],
+    [
+     4.4,
+     290,
+     632
+    ],
+    [
+     5.33,
+     290,
+     632
+    ]
+   ]
+  ]
+ },
+ "cover": {
+  "duration": 8.1,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-cover.mov",
+  "spans": [
+   {
+    "a": 5.5,
+    "b": 9.8,
+    "speed": 1,
+    "length": 4.300000000000001,
+    "off": 0
+   },
+   {
+    "a": 17.3,
+    "b": 22.6,
+    "speed": 1.2,
+    "length": 4.416666666666668,
+    "off": 4.1000000000000005
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.2,
+     300,
+     640
+    ],
+    [
+     1.3,
+     300,
+     640
+    ],
+    [
+     3.3,
+     160,
+     640
+    ],
+    [
+     3.4,
+     160,
+     640
+    ]
+   ],
+   [
+    [
+     4.9167,
+     336,
+     664
+    ]
+   ],
+   [
+    [
+     6.6667,
+     120,
+     664
+    ]
+   ]
+  ]
+ },
+ "frame": {
+  "duration": 7.433333333333334,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-frame.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 2.4,
+    "speed": 1,
+    "length": 2.4,
+    "off": 0
+   },
+   {
+    "a": 3.1,
+    "b": 4.3,
+    "speed": 1,
+    "length": 1.1999999999999997,
+    "off": 2.1999999999999997
+   },
+   {
+    "a": 4.9,
+    "b": 6.4,
+    "speed": 1,
+    "length": 1.5,
+    "off": 3.1999999999999993
+   },
+   {
+    "a": 7.2,
+    "b": 8.8,
+    "speed": 1,
+    "length": 1.6000000000000005,
+    "off": 4.499999999999999
+   },
+   {
+    "a": 9.45,
+    "b": 11.4,
+    "speed": 1,
+    "length": 1.950000000000001,
+    "off": 5.8999999999999995
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.33,
+     200,
+     808
+    ]
+   ],
+   [
+    [
+     2.2,
+     85,
+     808
+    ]
+   ],
+   [
+    [
+     3.2,
+     59,
+     620
+    ]
+   ],
+   [
+    [
+     4.41,
+     153,
+     620
+    ]
+   ],
+   [
+    [
+     5.79,
+     248,
+     620
+    ]
+   ]
+  ]
+ },
+ "overlay": {
+  "duration": 7.866666666666666,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-overlay.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 4,
+    "speed": 1,
+    "length": 4,
+    "off": 0
+   },
+   {
+    "a": 6.3,
+    "b": 7.8,
+    "speed": 1,
+    "length": 1.5,
+    "off": 3.8
+   },
+   {
+    "a": 15,
+    "b": 18.8,
+    "speed": 1.2,
+    "length": 3.1666666666666674,
+    "off": 5.1
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.29,
+     201,
+     562
+    ]
+   ],
+   [
+    [
+     5.1167,
+     210,
+     682
+    ],
+    [
+     5.5333,
+     210,
+     682
+    ],
+    [
+     7.0333,
+     274,
+     682
+    ],
+    [
+     7.2,
+     274,
+     682
+    ]
+   ]
+  ]
+ },
+ "day-1-vs-today": {
+  "duration": 7.5,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-day-1.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 7.9,
+    "speed": 1,
+    "length": 7.9,
+    "off": 0
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.53,
+     292,
+     540
+    ]
+   ],
+   [
+    [
+     4.07,
+     201,
+     474
+    ]
+   ]
+  ]
+ },
+ "storage": {
+  "duration": 7.6,
+  "loop": 0.4,
+  "cut": 0.2,
+  "recording": "/Users/agent/biz/sayfie/design/site-screens/app-2026-12-18/recordings/tool-storage.mov",
+  "spans": [
+   {
+    "a": 0,
+    "b": 5.3,
+    "speed": 1,
+    "length": 5.3,
+    "off": 0
+   },
+   {
+    "a": 5.6,
+    "b": 7,
+    "speed": 1,
+    "length": 1.4000000000000004,
+    "off": 5.1
+   },
+   {
+    "a": 8.3,
+    "b": 10,
+    "speed": 1,
+    "length": 1.6999999999999993,
+    "off": 6.3
+   }
+  ],
+  "touches": [
+   [
+    [
+     1.55,
+     201,
+     640
+    ],
+    [
+     2.1,
+     201,
+     569
+    ],
+    [
+     2.6,
+     201,
+     487
+    ],
+    [
+     3.1,
+     201,
+     408
+    ],
+    [
+     3.53,
+     201,
+     348
+    ]
+   ],
+   [
+    [
+     5.13,
+     356,
+     344
+    ]
+   ],
+   [
+    [
+     6.37,
+     201,
+     468
+    ]
+   ]
+  ]
+ }
+}

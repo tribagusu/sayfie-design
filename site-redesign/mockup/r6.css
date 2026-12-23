@@ -1,0 +1,216 @@
+/* Round 6: Home in the dark (the founder's call, after stability.ai's mood). Loaded after base.css, site.css and how.css.
+   Neutral charcoal ground with a fine grain, saffron is the one accent, ivory text. Content under the hero is capped at 1200px. */
+:root {
+  --bg: #1c1c1c; /* new dark ground */
+  --surface: #262626; /* new: cards, chips, the menu bar */
+  --surface-2: #303030; /* new: done steps, tags */
+  --line: #3a3a3a; /* new: hairlines */
+  --line-strong: #5a5a5a; /* new: ruler ticks, block borders */
+  --text: #f4f0e8; /* ivory, 15.0:1 on --bg */
+  --text-2: #bdb8ae; /* 8.6:1 on --bg, 7.7:1 on --surface */
+  --text-3: #9a958c; /* 5.7:1 on --bg, 5.1:1 on --surface */
+  --max: 1200px; /* new: the widest any section's content gets */
+  --wl: max(var(--gut), (100% - var(--max)) / 2);
+  --bg-raised: #fffcf5; --sunny-soft: #fdf0d9; /* kept for the saffron stage's disc and Play/Pause */
+}
+@media (min-width: 1800px) { :root { --screen: 1080px; } } /* mockup only: the 1920 x 1080 render */
+body { background: var(--bg) url(assets/r6/grain.png); color: var(--text); }
+.wrap { width: min(100% - 2 * var(--gut), var(--max)); }
+:focus-visible { outline-color: var(--sunny); }
+
+/* Download: a saffron pill that looks like a button but does nothing before launch (aria-disabled). Hover, focus or a tap shows the hint. */
+.dl { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 9px; height: 44px; padding: 0 20px 0 16px; border: 0; border-radius: var(--radius-pill); background: var(--sunny); color: var(--sunny-ink); font-weight: 800; font-size: 15px; white-space: nowrap; cursor: default; }
+.dl .icon { width: 18px; height: 18px; }
+.dl--lg { height: 56px; font-size: 17px; padding: 0 28px 0 22px; }
+.dl--lg .icon { width: 20px; height: 20px; }
+.dl__tip { position: absolute; z-index: 20; left: 50%; top: calc(100% + 12px); translate: -50% 0; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px 0 12px; border-radius: 10px; background: var(--surface-2); color: var(--text); font-size: 13px; font-weight: 700; white-space: nowrap; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, .6); opacity: 0; pointer-events: none; transition: opacity .15s var(--ease); }
+.dl__tip::before { content: ""; position: absolute; left: 50%; top: -5px; width: 10px; height: 10px; margin-left: -5px; background: inherit; transform: rotate(45deg); border-radius: 2px; }
+.dl__tip i { width: 8px; height: 8px; border-radius: 50%; background: var(--sunny); }
+.dl--side .dl__tip { left: calc(100% + 14px); top: 50%; translate: 0 -50%; }
+.dl--side .dl__tip::before { left: -4px; top: 50%; margin: -5px 0 0; }
+.dl:hover .dl__tip, .dl:focus-visible .dl__tip, html[data-dl="hover"] .dl .dl__tip { opacity: 1; }
+
+/* Header: no capsule, no ground, over the hero; scrolls away with the page. */
+.nav6 { position: absolute; top: 0; left: 0; right: 0; z-index: 10; }
+.nav6__bar { height: 72px; display: flex; align-items: center; justify-content: space-between; }
+.nav6__brand img { height: 28px; width: auto; }
+.nav6__links { display: flex; gap: 4px; }
+.nav6 .nav__link { color: var(--text); height: 44px; padding: 0 14px; font-size: 16px; }
+.nav6 .nav__link:hover { background: rgba(255, 255, 255, .08); }
+.nav6 .count { background: rgba(255, 255, 255, .12); color: var(--text); min-width: 24px; height: 24px; font-size: 12px; }
+.nav6__menu { width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .1); color: var(--text); display: grid; place-items: center; }
+.nav6__menu .icon { width: 20px; height: 20px; }
+@media (min-width: 1024px) {
+  .nav6__bar { height: 92px; }
+  .nav6__brand img { height: 30px; }
+  /* N-1 (default): one group in the middle: logo, Tools, Pricing, Download. */
+  html:not([data-nav="n2"]) .nav6__bar { justify-content: center; gap: 28px; }
+  html:not([data-nav="n2"]) .nav6__brand { margin-right: 8px; }
+  /* N-2: as the reference, logo left, links centred, Download right. */
+  html[data-nav="n2"] .nav6__bar { display: grid; grid-template-columns: 1fr auto 1fr; }
+  html[data-nav="n2"] .nav6__bar > .dl { justify-self: end; }
+}
+
+/* Hero: the screen's height; words left inside the 1200 column, the video panel from there to the right, top and bottom edges. */
+.hero6 { position: relative; }
+.hero6__text { position: relative; z-index: 3; padding-top: 112px; }
+.hero6__h1 { font-size: clamp(40px, 34.06px + 1.524vw, 56px); line-height: 1.02; letter-spacing: -.035em; color: var(--text); }
+.hero6__h1 .ribbon { margin-top: .12em; box-shadow: inset 0 -4px 0 var(--sunny-dark); }
+.hero6__lead { margin-top: 18px; font-size: clamp(17px, 15.89px + .286vw, 20px); line-height: 1.45; font-weight: 600; color: var(--text-2); max-width: 26ch; }
+.hero6__actions { margin-top: 28px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.hero6__fact { font-size: 15px; font-weight: 600; color: var(--text-3); }
+.hero6__media { position: relative; z-index: 1; margin: 36px calc(-1 * var(--gut)) 0; height: 500px; overflow: hidden; }
+.hero6__media::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(to bottom, var(--bg), rgba(28, 28, 28, 0) 16%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 14%); }
+.hero6 .pp { z-index: 5; right: 14px; bottom: 14px; border: 1.5px solid rgba(244, 240, 232, .5); background: rgba(28, 28, 28, .55); box-shadow: none; backdrop-filter: blur(6px); }
+.hero6 .pp svg { fill: var(--text); }
+.hero6 .pp:hover { background: rgba(28, 28, 28, .8); }
+
+/* H-1: two phones on the dark panel with a soft saffron light behind them. */
+.media-h1 { display: none; position: absolute; inset: 0; background: radial-gradient(closest-side, rgba(240, 180, 73, .34), rgba(240, 180, 73, .08) 60%, rgba(240, 180, 73, 0)) 50% 58% / 92% 86% no-repeat, var(--surface); }
+.media-h1 .phone { position: absolute; top: 50%; left: 50%; }
+.media-h1 .h1-listen { --w: 168px; translate: -96% -44%; }
+.media-h1 .h1-full { --w: 180px; translate: -8% -52%; z-index: 1; }
+/* H-2: the Full take itself, no phone frame, filling the panel; Listen floats in front as two cards cut from its real screen. */
+.media-h2 { position: absolute; inset: 0; }
+.media-h2 > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 88%; filter: brightness(.62); }
+.h2-card { position: absolute; z-index: 3; width: 210px; border-radius: 14px; overflow: hidden; background: #000; border: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 24px 48px -12px rgba(0, 0, 0, .7); }
+.h2-card img { width: 100%; height: auto; }
+.h2-card--lines { left: 16px; bottom: 96px; }
+.h2-card--controls { left: 44px; bottom: 26px; }
+html[data-hero="h1"] .media-h1 { display: block; }
+html[data-hero="h1"] .media-h2 { display: none; }
+
+@media (min-width: 1024px) {
+  .hero6 { height: var(--screen); }
+  .hero6__wrap { position: static; width: auto; }
+  .hero6__text { position: absolute; z-index: 3; left: var(--wl); top: 50%; translate: 0 -46%; width: 440px; padding: 0; }
+  .hero6__actions { margin-top: 32px; }
+  .hero6__media { position: absolute; margin: 0; top: 0; bottom: 0; right: 0; left: calc(var(--wl) + 400px); height: auto; }
+  .hero6__media::after { background: linear-gradient(to right, var(--bg), rgba(28, 28, 28, .82) 7%, rgba(28, 28, 28, 0) 34%), linear-gradient(to bottom, rgba(28, 28, 28, .78), rgba(28, 28, 28, 0) 20%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 16%); }
+  .hero6 .pp { right: max(var(--gut), (100vw - var(--max)) / 2); bottom: 28px; }
+  .media-h1 .phone { left: calc(50vw - max(var(--gut), (100vw - var(--max)) / 2) - 180px); }
+  .media-h1 .h1-listen { --w: calc(var(--screen) * .345); translate: -96% -45%; }
+  .media-h1 .h1-full { --w: calc(var(--screen) * .365); translate: -10% -50%; }
+  .h2-card { width: clamp(260px, 22vw, 340px); }
+  .h2-card--lines { left: 4%; top: 34%; bottom: auto; }
+  .h2-card--controls { left: 10%; top: calc(34% + clamp(260px, 22vw, 340px) * .58 + 16px); bottom: auto; }
+}
+
+/* How it works, V1 in the dark: the track follows the page, the stage stays saffron (the one big colour field; the dark globe sits on it). */
+.how6 .h2 { color: var(--text); }
+.how6 .ruler { background-image: repeating-linear-gradient(to right, var(--line-strong) 0 2px, transparent 2px 14px); }
+.how6 .ruler::after { background: var(--line-strong); }
+.how6 .ruler span { color: var(--text-3); }
+.how6 .blk { border: 1.5px solid var(--line); background: var(--surface); color: var(--text-3); }
+.how6 .blk.done { background: var(--surface-2); border-color: var(--surface-2); color: var(--text); }
+.how6 .blk.on { border-color: var(--sunny); color: var(--sunny-ink); box-shadow: none; background: linear-gradient(to right, var(--sunny) calc(var(--p) * 100%), #f6d595 0); }
+.how6 .head::before { background: var(--text); }
+@media (min-width: 1024px) {
+  .how6 .ruler { background-image: repeating-linear-gradient(to right, var(--line-strong) 0 2px, transparent 2px 16px); }
+  .how6 .blk.on { box-shadow: none; }
+  .how6 .v1__say { width: 40%; }
+}
+
+/* Banner before the footer: one big line "For <who>", the word in a saffron box that changes; the brand line small above it. */
+.band6 { position: relative; padding: 96px 0 88px; }
+.band6__kicker { font-size: clamp(18px, 16.51px + .381vw, 22px); line-height: 1.3; letter-spacing: -.02em; color: var(--text-2); }
+.band6__kicker .ribbon { font-size: 1em; margin: 0 0 0 .1em; padding: 0 .2em .06em; box-shadow: inset 0 -2px 0 var(--sunny-dark); }
+.band6__for { margin-top: 22px; font-size: clamp(36px, 14.46px + 5.524vw, 94px); line-height: 1.1; letter-spacing: -.045em; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; column-gap: .28em; }
+.w6 { position: relative; display: inline-block; height: 1.18em; overflow: hidden; padding: 0 .2em; border-radius: .16em; background: var(--sunny); color: var(--sunny-ink); box-shadow: inset 0 -6px 0 var(--sunny-dark); transform: rotate(1.5deg); white-space: nowrap; transition: width .4s var(--ease); }
+.w6 > span { display: block; line-height: 1.12; transition: translate .4s var(--ease); }
+.w6 > span + span { position: absolute; left: .2em; top: 0; }
+/* frame 2: language learners slides up and out, teachers comes in from below */
+.w6--mid > span:first-child { translate: 0 -70%; opacity: .7; }
+.w6--mid > span + span { translate: 0 52%; }
+.chips6 { display: none; margin-top: 26px; flex-wrap: wrap; gap: 12px; font-size: clamp(20px, 15.54px + 1.143vw, 32px); font-weight: 800; letter-spacing: -.02em; }
+.chips6 span { display: inline-flex; align-items: center; height: 2.05em; padding: 0 .8em; border-radius: var(--radius-pill); background: var(--sunny); color: var(--sunny-ink); }
+.band6__promise { margin-top: 34px; display: flex; align-items: flex-start; gap: 10px; font-size: 15px; font-weight: 600; line-height: 1.45; color: var(--text-2); }
+.band6__promise .icon { width: 18px; height: 18px; margin-top: 1px; color: var(--sunny); }
+.band6 .pp { position: relative; right: auto; bottom: auto; margin-top: 24px; border: 1.5px solid rgba(244, 240, 232, .5); background: transparent; box-shadow: none; }
+.band6 .pp svg { fill: var(--text); }
+.band6__inner { position: relative; }
+[data-bf] { display: none; }
+html[data-band="1"] [data-bf="1"], html[data-band="2"] [data-bf="2"], html[data-band="3"] [data-bf="3"] { display: inline-block; }
+/* Still (reduced motion): no moving word, the six as chips. */
+html[data-band="still"] .band6__for { display: block; }
+html[data-band="still"] .chips6 { display: flex; }
+html[data-band="still"] .band6 .pp { display: none; }
+@media (prefers-reduced-motion: reduce) { .w6, .w6 > span { transition: none; } }
+@media (min-width: 1024px) {
+  .band6 { padding: 160px 0 150px; }
+  .band6 .pp { position: absolute; right: 0; bottom: -6px; margin: 0; }
+  .band6__for { margin-top: 26px; }
+  .band6__promise { margin-top: 44px; font-size: 16px; }
+}
+/* Alternative ground: a rounded saffron panel inside the 1200 column (word box turns ink). */
+html[data-bandbg="saffron"] .band6__inner { background: var(--sunny); border-radius: var(--radius-stage); padding: 64px 28px 60px; }
+html[data-bandbg="saffron"] .band6__kicker, html[data-bandbg="saffron"] .band6__for, html[data-bandbg="saffron"] .band6__promise, html[data-bandbg="saffron"] .band6__promise .icon { color: var(--sunny-ink); }
+html[data-bandbg="saffron"] .band6__kicker .ribbon { background: var(--bg-raised); box-shadow: inset 0 -2px 0 var(--line-strong); }
+html[data-bandbg="saffron"] .w6 { background: var(--sunny-ink); color: var(--sunny); box-shadow: inset 0 -6px 0 #000; }
+html[data-bandbg="saffron"] .band6 .pp { right: 22px; bottom: 22px; border-color: var(--sunny-ink); }
+html[data-bandbg="saffron"] .band6 .pp svg { fill: var(--sunny-ink); }
+@media (min-width: 1024px) { html[data-bandbg="saffron"] .band6__inner { padding: 96px 80px 88px; } html[data-bandbg="saffron"] .band6 { padding: 120px 0; } }
+
+/* Footer: dark, the dark-ground lockup (saffron tile, ivory word), no pill. */
+.foot6 { border-top: 1px solid var(--line); padding: 40px 0 44px; color: var(--text-2); }
+.foot6 .foot__brand img { height: 28px; }
+.foot6 .foot__name { color: var(--text-2); font-weight: 700; }
+.foot6 .foot__h { color: var(--sunny); }
+.foot6 .foot__cols li a { color: var(--text-2); }
+.foot6 .foot__cols li a:hover { color: var(--text); }
+.foot6 .foot__cols small { background: var(--surface-2); color: var(--text-2); }
+.foot6 .foot__legal { color: var(--text-3); }
+@media (min-width: 1024px) { .foot6 { padding: 56px 0 60px; } }
+
+/* Phone menu sheet, dark. */
+.sheet { background: var(--bg); }
+.sheet__bar { border: 0; background: none; box-shadow: none; padding: 0; }
+.sheet__bar img { height: 28px; }
+.sheet__h { color: var(--sunny); }
+.sheet__list a { color: var(--text); }
+.sheet__foot { border-top-color: var(--line); }
+.sheet__foot a { color: var(--text-2); }
+.sheet .dl { width: 100%; height: 56px; font-size: 16px; }
+.sheet .dl__tip { opacity: 1; position: static; translate: none; margin: 10px auto 0; background: none; box-shadow: none; color: var(--text-2); justify-content: center; display: flex; }
+.sheet .dl__tip::before { display: none; }
+.sheet__dl { display: flex; flex-direction: column; }
+
+/* Mockup only: render one part. */
+html[data-only="how"] :is(.nav6, .hero6, .band6, .foot6) { display: none; }
+html[data-only="band"] :is(.nav6, .hero6, .how6) { display: none; }
+html[data-only="head"] :is(.how6, .band6, .foot6) { display: none; }
+
+/* ---- Round 6b: H-3, a sideways Full take fills the panel ----
+   --s maps the app's points to the page: the chrome is CameraLandscapeLayout (lens on the left)
+   laid out on the panel below the header. The close X is left out of the clip on purpose. */
+.media-h3 { display: none; position: absolute; inset: 0; --s: .56; --top: 0px; }
+html[data-hero="h3"] .media-h1, html[data-hero="h3"] .media-h2 { display: none; }
+html[data-hero="h3"] .media-h3 { display: block; }
+.h3-plate { position: absolute; inset: 0; overflow: hidden; background: #120d08; }
+.h3-room { position: absolute; inset: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; object-position: 50% 50%; filter: blur(22px) brightness(.42) saturate(.9); }
+.h3-tim { position: absolute; left: var(--tim-x, 54%); bottom: -3%; height: 108%; width: auto; translate: -50% 0; filter: brightness(.5) saturate(.9);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 24%, #000 76%, transparent); mask-image: linear-gradient(to right, transparent, #000 24%, #000 76%, transparent); }
+.h3-ui { position: absolute; left: 0; right: 0; top: var(--top); bottom: 0; font-family: -apple-system, system-ui, sans-serif; color: #fff; }
+.h3-box { position: absolute; left: calc(52px * var(--s)); top: calc(8px * var(--s)); width: calc(204px * var(--s)); height: calc(153px * var(--s)); border: 1.5px solid rgba(255, 255, 255, .42); border-radius: calc(16px * var(--s)); background: rgba(0, 0, 0, .16); overflow: hidden; }
+.h3-box p { margin: 0; padding: calc(18px * var(--s)) calc(16px * var(--s)) 0; font-size: calc(32px * var(--s)); line-height: 1; font-weight: 400; letter-spacing: 0; }
+.h3-clock { position: absolute; right: calc(232px * var(--s)); top: calc(15px * var(--s)); display: flex; align-items: center; gap: calc(6px * var(--s)); padding: calc(6px * var(--s)) calc(12px * var(--s)); border-radius: 100px; background: #ff3b30; font-size: calc(15px * var(--s)); font-weight: 600; font-variant-numeric: tabular-nums; line-height: calc(18px * var(--s)); }
+.h3-clock i { width: calc(8px * var(--s)); height: calc(8px * var(--s)); border-radius: 50%; background: #fff; }
+.h3-stop { position: absolute; right: calc(60px * var(--s)); top: calc(50% - 10.5px * var(--s) - 36px * var(--s)); width: calc(72px * var(--s)); height: calc(72px * var(--s)); border-radius: 50%; border: calc(2px * var(--s)) solid rgba(255, 255, 255, .55); background: rgba(0, 0, 0, .28); display: grid; place-items: center; }
+.h3-stop i { width: calc(28px * var(--s)); height: calc(28px * var(--s)); border-radius: calc(6px * var(--s)); background: #e5573b; }
+.h3-flip { position: absolute; right: calc(74px * var(--s)); top: calc(50% - 10.5px * var(--s) + 68px * var(--s)); width: calc(44px * var(--s)); height: calc(44px * var(--s)); border-radius: 50%; background: rgba(28, 28, 28, .72); display: grid; place-items: center; }
+.h3-flip svg { width: 52%; height: 52%; }
+.media-h3 .h3-listen { position: absolute; z-index: 4; --w: 84px; left: 14px; bottom: 16px; box-shadow: 0 24px 50px -12px rgba(0, 0, 0, .8), 0 0 0 1px rgba(255, 255, 255, .08); }
+html[data-listen="off"] .media-h3 .h3-listen { display: none; }
+html[data-hero="h3"] .hero6__media { height: 300px; }
+html[data-hero="h3"] .hero6__media::after { background: linear-gradient(to bottom, var(--bg), rgba(28, 28, 28, 0) 5%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 6%); }
+@media (min-width: 1024px) {
+  .media-h3 { --s: 1.2; --top: 92px; }
+  .h3-tim { --tim-x: 57%; }
+  .h3-plate { -webkit-mask-image: linear-gradient(to right, transparent, rgba(0, 0, 0, .55) 9%, #000 26%); mask-image: linear-gradient(to right, transparent, rgba(0, 0, 0, .55) 9%, #000 26%); }
+  .media-h3 .h3-listen { --w: calc(var(--screen) * .165); left: calc(var(--s) * 52px); bottom: calc(var(--screen) * .08); }
+  html[data-hero="h3"] .hero6__media { height: auto; }
+}
+@media (min-width: 1800px) {
+  .media-h3 { --s: 1.44; }
+  html[data-hero="h3"] .hero6__media::after { background: linear-gradient(to bottom, rgba(28, 28, 28, .8), rgba(28, 28, 28, 0) 11%), linear-gradient(to top, var(--bg), rgba(28, 28, 28, 0) 12%); }
+}

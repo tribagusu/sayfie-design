@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Round 8 sheet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #121212; color: #f4f0e8; width: 1600px; padding: 28px 28px 32px; }
+h1 { font: 800 38px/1.05 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+h2 { font: 800 24px/1.1 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; margin-bottom: 10px; }
+.sub { font-size: 17px; font-weight: 600; color: #bdb8ae; margin: 6px 0 22px; max-width: 1400px; }
+h3 { font: 800 16px/1.2 "Jakarta", sans-serif; margin-bottom: 8px; color: #bdb8ae; }
+img { display: block; height: auto; border-radius: 8px; box-shadow: 0 0 0 1px #3a3a3a; }
+.g2 { display: grid; grid-template-columns: repeat(2, 760px); gap: 26px 24px; }
+.row { display: flex; gap: 24px; margin-top: 26px; align-items: flex-start; }
+.m img { border-radius: 16px; box-shadow: 0 0 0 3px #5a5a5a; }
+.stack { display: grid; gap: 22px; }
+section[hidden] { display: none; }
+.rec { color: #f0b449; }
+</style></head>
+<body>
+<section data-k="first" hidden><h1>Round 8, first screen: #2c2c2c and no fact line</h1><p class="sub">The page ground is lighter (#2c2c2c, the founder). The hero holds the h1 and the lead only, centred on the screen's height; on phones the Download follows the lead, then the scene. The scene is still a stand-in.</p>
+<div class="row"><div><img decoding="sync" width="760" height="475" src="../exports/parts/small/r8-first-1440-760.png"></div><div class="m"><h3>390</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r8-first-390-240.png"></div></div></section>
+<section data-k="band" hidden><h1>Banner and footer: light (main) and dark (comparison)</h1><p class="sub">Main: one light paper block (#f7f4ed) with a straight full-width top edge: the banner, then the footer under a hairline in the 1200 column. Tagline plain in soft ink, "For" in ink, the saffron word box with its darker saffron bottom edge and a soft warm drop, no ink outline. The privacy promise moved to the footer, under the lockup (saffron tile, ink word). Comparison: the banner a step darker than the page (#222 on #2c2c2c) and a dark footer.</p>
+<h2 class="rec">Light (recommended)</h2>
+<div class="g2"><div><h3>Frame 1</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r8-band-light-1-760.png"></div><div><h3>Frame 2: sliding to the next word</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r8-band-light-2-760.png"></div><div><h3>Still (reduced motion): six chips</h3><img decoding="sync" width="760" height="451" src="../exports/parts/small/r8-band-light-still-760.png"></div><div class="m"><h3>390, frame 1</h3><img decoding="sync" width="300" height="491" src="../exports/parts/small/r8-band-light-390-300.png"></div></div>
+<h2 style="margin-top:34px">Dark comparison (Home only)</h2>
+<div class="g2"><div><h3>Frame 1</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r8-band-dark-1-760.png"></div><div><h3>Still</h3><img decoding="sync" width="760" height="451" src="../exports/parts/small/r8-band-dark-still-760.png"></div></div>
+<div class="row"><div class="m"><h3>Dark, 390</h3><img decoding="sync" width="300" height="490" src="../exports/parts/small/r8-band-dark-390-300.png"></div><div><h3>Home 1440, light ending</h3><img decoding="sync" width="360" height="625" src="../exports/parts/small/r8-home-1440-360.png"></div><div><h3>Home 1440, dark ending</h3><img decoding="sync" width="360" height="624" src="../exports/parts/small/r8-home-dark-1440-360.png"></div></div></section>
+<script>const k = new URLSearchParams(location.search).get('k') || 'first'; document.querySelector(`[data-k="${k}"]`).hidden = false; document.body.setAttribute('data-h', document.documentElement.scrollHeight);</script>
+</body></html>

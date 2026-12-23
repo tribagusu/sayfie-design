@@ -1,0 +1,119 @@
+{
+ "fonts": [
+  {
+   "family": "Bricolage Grotesque",
+   "status": "loaded",
+   "weight": "200 800"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "status": "loaded",
+   "weight": "200 800"
+  }
+ ],
+ "frames": {
+  "components": {
+   "w": 3480,
+   "h": 4171,
+   "minFontPx": 29.92,
+   "minFontEl": "mark:THINKS",
+   "essentialOutsideSafe": [],
+   "overflow": [],
+   "lineViolations": [],
+   "scrollOverflow": false,
+   "redundantOptionText": [],
+   "cards": [
+    {
+     "letter": "A",
+     "sentence": "Placeholder: first choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 786,
+     "bottom": 978,
+     "fontPx": 50
+    },
+    {
+     "letter": "B",
+     "sentence": "Placeholder: second choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 1008,
+     "bottom": 1200,
+     "fontPx": 50
+    },
+    {
+     "letter": "C",
+     "sentence": "Other suggestion...",
+     "sentenceLines": 1,
+     "heightPx": 192,
+     "top": 1230,
+     "bottom": 1422,
+     "fontPx": 50
+    },
+    {
+     "letter": "A",
+     "sentence": "Placeholder: first choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 1556,
+     "bottom": 1748,
+     "fontPx": 50
+    },
+    {
+     "letter": "B",
+     "sentence": "Placeholder: second choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 1778,
+     "bottom": 1970,
+     "fontPx": 50
+    },
+    {
+     "letter": "C",
+     "sentence": "Other suggestion...",
+     "sentenceLines": 1,
+     "heightPx": 192,
+     "top": 2000,
+     "bottom": 2192,
+     "fontPx": 50
+    },
+    {
+     "letter": "C",
+     "sentence": "Other suggestion...",
+     "sentenceLines": 1,
+     "heightPx": 192,
+     "top": 2288,
+     "bottom": 2480,
+     "fontPx": 50
+    },
+    {
+     "letter": "C",
+     "sentence": "Other suggestion...",
+     "sentenceLines": 1,
+     "heightPx": 192,
+     "top": 2510,
+     "bottom": 2702,
+     "fontPx": 50
+    },
+    {
+     "letter": "A",
+     "sentence": "Placeholder: a longer sentence for choice A that takes three lines.",
+     "sentenceLines": 3,
+     "heightPx": 192,
+     "top": 2836,
+     "bottom": 3028,
+     "fontPx": 50
+    }
+   ],
+   "colHeights": [
+    3379,
+    3553,
+    3781
+   ]
+  }
+ },
+ "fontChecks": {
+  "bricolage800": true,
+  "jakarta700": true
+ }
+}

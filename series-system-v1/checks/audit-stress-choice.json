@@ -1,0 +1,136 @@
+{
+ "view": "choice",
+ "stress": true,
+ "fonts": {
+  "Bricolage Grotesque 800": true,
+  "Bricolage Grotesque 600": true,
+  "Plus Jakarta Sans 700": true,
+  "Plus Jakarta Sans 600": true
+ },
+ "images": [
+  {
+   "src": "assets/bg-arrivals-mid.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/bg-arrivals-soft.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/bg-arrivals-soft.png",
+   "w": 941,
+   "h": 1672,
+   "ok": true
+  },
+  {
+   "src": "assets/rafie-A-bust-4x-v4restline.png",
+   "w": 1052,
+   "h": 1624,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/rafie-A-fullbody-v3crop.png",
+   "w": 290,
+   "h": 890,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-rest-f084.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-smile-f299.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  },
+  {
+   "src": "assets/ref/mouth-open-f040.png",
+   "w": 480,
+   "h": 480,
+   "ok": true
+  }
+ ],
+ "frames": {
+  "f-choice": {
+   "essentials": [
+    {
+     "name": "decide-head",
+     "box": {
+      "x0": 72,
+      "y0": 200,
+      "x1": 920,
+      "y1": 344
+     },
+     "lines": null
+    },
+    {
+     "name": "opt a",
+     "box": {
+      "x0": 72,
+      "y0": 968,
+      "x1": 920,
+      "y1": 1160
+     },
+     "lines": 3
+    },
+    {
+     "name": "opt b",
+     "box": {
+      "x0": 72,
+      "y0": 1180,
+      "x1": 920,
+      "y1": 1372
+     },
+     "lines": 3
+    },
+    {
+     "name": "opt c",
+     "box": {
+      "x0": 72,
+      "y0": 1392,
+      "x1": 920,
+      "y1": 1584
+     },
+     "lines": 1
+    }
+   ],
+   "issues": [],
+   "minFontPx": 38,
+   "face": {
+    "x0": 330.376,
+    "x1": 677.5139999999999,
+    "y0": 576.762,
+    "y1": 923.9
+   },
+   "text": "YOU DECIDE A B C A Example: a longer choice sentence that needs all three lines. B Example: another long choice that also runs to three full lines. C Other suggestion... Tell Fie in the comments. REVIEW LAYOUT - example copy, not final scene art",
+   "cardSizes": [
+    "848x192",
+    "848x192",
+    "848x192"
+   ]
+  }
+ },
+ "fontFaces": [
+  "Bricolage Grotesque 200 800 loaded",
+  "Plus Jakarta Sans 200 800 loaded"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "fonts": [
+  {
+   "family": "Bricolage Grotesque",
+   "status": "loaded",
+   "weight": "200 800"
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "status": "loaded",
+   "weight": "200 800"
+  }
+ ],
+ "frames": {
+  "decide": {
+   "w": 1080,
+   "h": 1920,
+   "minFontPx": 38,
+   "minFontEl": "p:Tell Fie in the comments.",
+   "essentialOutsideSafe": [],
+   "overflow": [],
+   "lineViolations": [],
+   "scrollOverflow": false,
+   "redundantOptionText": [],
+   "cards": [
+    {
+     "letter": "A",
+     "sentence": "Placeholder: first choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 960,
+     "bottom": 1152,
+     "fontPx": 50
+    },
+    {
+     "letter": "B",
+     "sentence": "Placeholder: second choice sentence goes here.",
+     "sentenceLines": 2,
+     "heightPx": 192,
+     "top": 1174,
+     "bottom": 1366,
+     "fontPx": 50
+    },
+    {
+     "letter": "C",
+     "sentence": "Other suggestion...",
+     "sentenceLines": 1,
+     "heightPx": 192,
+     "top": 1388,
+     "bottom": 1580,
+     "fontPx": 50
+    }
+   ],
+   "headerBottom": 343
+  }
+ },
+ "fontChecks": {
+  "bricolage800": true,
+  "jakarta700": true
+ }
+}

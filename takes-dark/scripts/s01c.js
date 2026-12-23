@@ -1,0 +1,1 @@
+const s=Page("01c Takes page, only a Split take in progress",2800,0,S0,{fill:l=>{SplitRow(l,S0);Empty(l,S0,"Tap your Split take to carry on, then tap Finish to make your first take.")}});Done(s);Probs(s);Export([s],"png",OUT,{scale:2});

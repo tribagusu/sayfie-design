@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Round 4 sheet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #ece7dc; color: #33302a; width: 1600px; padding: 28px 28px 32px; }
+h1 { font: 800 38px/1.05 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+.sub { font-size: 17px; font-weight: 600; color: #57534a; margin: 6px 0 22px; }
+h3 { font: 800 20px/1.1 "Jakarta", sans-serif; margin-bottom: 8px; }
+img { display: block; height: auto; border-radius: 8px; box-shadow: 0 8px 24px -12px rgba(0,0,0,.4); }
+.g2 { display: grid; grid-template-columns: repeat(2, 760px); gap: 22px 24px; }
+.g4 { display: grid; grid-template-columns: repeat(4, 300px); gap: 24px; margin-top: 30px; justify-content: space-between; }
+.post { display: grid; grid-template-columns: 1000px 480px; gap: 28px 36px; align-items: start; }
+.post__col { display: grid; gap: 20px; }
+.m img { border-radius: 18px; border: 3px solid #2e2008; }
+section[hidden] { display: none; }
+</style></head>
+<body>
+<section data-k="how" hidden>
+  <h1>How it works, V1 final</h1><p class="sub">The four states at 1440, then at 390. Step 4 uses S4-a, the globe.</p>
+  <div class="g2">
+    <div><h3>1 Listen</h3><img decoding="sync" width="760" height="475" src="../exports/parts/small/r4-how-1440-1.png"></div>
+    <div><h3>2 Record</h3><img decoding="sync" width="760" height="475" src="../exports/parts/small/r4-how-1440-2.png"></div>
+    <div><h3>3 Add captions</h3><img decoding="sync" width="760" height="475" src="../exports/parts/small/r4-how-1440-3.png"></div>
+    <div><h3>4 Post it</h3><img decoding="sync" width="760" height="475" src="../exports/parts/small/r4-how-1440-4.png"></div>
+  </div>
+  <div class="g4 m">
+    <img decoding="sync" width="300" height="649" src="../exports/parts/small/r4-how-390-1.png"><img decoding="sync" width="300" height="649" src="../exports/parts/small/r4-how-390-2.png"><img decoding="sync" width="300" height="649" src="../exports/parts/small/r4-how-390-3.png"><img decoding="sync" width="300" height="649" src="../exports/parts/small/r4-how-390-4.png">
+  </div>
+</section>
+<section data-k="a" hidden>
+  <h1>S4-a, the globe</h1><p class="sub">Start, middle, end at 1440 (the stage only). Right: the end state at 390. The end is also the still for reduced motion.</p>
+  <div class="post"><div class="post__col">
+    <div><h3>Start: the take is posted</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-a-1.png"></div>
+    <div><h3>Middle: copies travel out</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-a-2.png"></div>
+    <div><h3>End: around the world</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-a-3.png"></div>
+  </div><div class="m"><h3>390, end</h3><img decoding="sync" width="480" height="800" src="../exports/parts/small/r4-post-a-390.png"></div></div>
+</section>
+<section data-k="b" hidden>
+  <h1>S4-b, day and night</h1><p class="sub">Start, middle, end at 1440 (the stage only). Right: the end state at 390. The end is also the still for reduced motion.</p>
+  <div class="post"><div class="post__col">
+    <div><h3>Start: morning, the take is posted</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-b-1.png"></div>
+    <div><h3>Middle: it travels with the day</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-b-2.png"></div>
+    <div><h3>End: seen by day and by night</h3><img decoding="sync" width="1000" height="389" src="../exports/parts/small/r4-post-b-3.png"></div>
+  </div><div class="m"><h3>390, end</h3><img decoding="sync" width="480" height="800" src="../exports/parts/small/r4-post-b-390.png"></div></div>
+</section>
+<script>const k = new URLSearchParams(location.search).get('k') || 'how'; document.querySelector(`[data-k="${k}"]`).hidden = false; document.body.setAttribute('data-h', document.documentElement.scrollHeight);</script>
+</body></html>
