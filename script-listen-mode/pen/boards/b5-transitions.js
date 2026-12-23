@@ -1,0 +1,16 @@
+const b=board("11-transitions-board",12700,"Switching modes","Tap the mode button. Only the chrome changes; the text view stays where it is. Times in seconds, ease-in-out. With Reduce Motion every move becomes a 0.2 s crossfade.");
+const r=row(b,"Ends",48);
+col(r,"Script","Before the tap",SC["02-script"]);
+const tl=Insert(r,{type:"frame",name:"Timeline",layout:"vertical",gap:14,width:560,padding:[40,0,0,0]});
+Insert(tl,T("Script to Listen",{name:"Heading",fontSize:20,fontWeight:"700",fill:"$camText"}));
+const scale=1200;const lane=(label,a,d,color,note)=>{const l=Insert(tl,{type:"frame",name:"Lane "+label,layout:"vertical",gap:4,width:"fill_container"});Insert(l,T(label+":  "+note,{name:"Lane label",textGrowth:"fixed-width",width:520,fontSize:13,fill:"$camText"}));const tr=Insert(l,{type:"frame",name:"Track",width:480,height:14,layout:"none",fill:"#262626",cornerRadius:4});Insert(tr,{type:"rectangle",name:"Span",x:a*scale,y:0,width:Math.max(3,d*scale),height:14,cornerRadius:4,fill:color})};
+lane("Save, headphones out; credits, doc.text in",0,0.2,"$accent","0 to 0.2, crossfade in place");
+lane("Record fades out",0,0.15,"$recFace","0 to 0.15");
+lane("Keyboard goes down (if open)",0,0.25,"#8E8E93","system timing; page scroll compensates so the text keeps its screen position");
+lane("Dock slides up from below",0.05,0.3,"$accent","0.05 to 0.35, plus its fade");
+lane("Voice chip fades in above the dock",0.25,0.15,"$accent","0.25 to 0.4");
+lane("Words line fades to 0 (keeps its space)",0,0.15,"#8E8E93","0 to 0.15");
+lane("Text view",0,0,"$camText","never moves; only colours change (current sentence white, others camText2) in 0.2");
+Insert(tl,T("Listen to Script runs the same lanes backwards. Playback pauses first; the page opens the keyboard only when the user taps the text.",{name:"Back",textGrowth:"fixed-width",width:"fill_container",fontSize:14,lineHeight:1.4}));
+col(r,"Listen","After the tap: paused on the sentence that held the caret, or the first visible sentence",SC["05-listen-paused"]);
+Update(b,{placeholder:false});

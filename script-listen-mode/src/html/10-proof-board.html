@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><base href="../"><title>Proof: the text does not move</title><link rel="stylesheet" href="style.css"></head><body><div style="width:1360px;padding:40px;background:#0E0E0E" class="col"><div class="board-title">Proof: the text stays where it is</div><div class="board-p" style="margin-top:6px;max-width:1280px">Script mode (left) and Listen mode playing (right) are the same page drawn twice. The build measures every word of the text as the browser laid it out (left, top and width to 0.01 pt): 126 words on the Script screen, 126 on the Listen screen, none moved (largest difference 0.01 pt, the browser's rounding of sub-pixel text runs). Switched while typing (screens 03 and 03b): 126 words, none moved (largest difference 0.01 pt). The dashed lines run across both screens at each line's top.</div><div style="height:28px"></div><div class="row" style="gap:48px;align-items:flex-start">
+        <div style="position:relative;width:684px;height:699px"><img class="shot" src="../exports/02-script.png" style="width:322px;position:absolute;left:0;top:0"><img class="shot" src="../exports/04-listen-playing.png" style="width:322px;position:absolute;left:362px;top:0"><div class="guide" style="left:0;width:684px;top:163px"></div><div class="guide" style="left:0;width:684px;top:190px"></div><div class="guide" style="left:0;width:684px;top:217px"></div><div class="guide" style="left:0;width:684px;top:284px"></div><div class="guide" style="left:0;width:684px;top:311px"></div><div class="guide" style="left:0;width:684px;top:338px"></div><div class="guide" style="left:0;width:684px;top:365px"></div><div class="guide" style="left:0;width:684px;top:392px"></div><div class="guide" style="left:0;width:684px;top:419px"></div><div class="guide" style="left:0;width:684px;top:485px"></div><div class="guide" style="left:0;width:684px;top:512px"></div><div class="guide" style="left:0;width:684px;top:539px"></div><div class="guide" style="left:0;width:684px;top:566px"></div><div class="guide" style="left:0;width:684px;top:593px"></div><div class="guide" style="left:0;width:684px;top:620px"></div><div class="guide" style="left:0;width:684px;top:647px"></div></div>
+        <div class="col" style="gap:10px;width:322px"><div style="position:relative;width:322px;height:699px"><img class="shot" src="../exports/02-script.png" style="width:322px;position:absolute;left:0;top:0"><img class="shot" src="../exports/04-listen-playing.png" style="width:322px;position:absolute;left:0;top:0;opacity:0.5"></div><div class="col" style="gap:4px;max-width:100%"><div class="board-h">Overlay, 50% each</div><div class="board-p">Listen over Script at half opacity. A moved glyph would show twice; only the colours change (the read sentence white, the word saffron), and the header and the footer.</div></div></div>
+      </div></div><script>
+document.fonts.ready.then(()=>{
+ const R=e=>e.getBoundingClientRect(), $=id=>document.getElementById(id);
+ const scr=$('screen'), page=$('page'), inner=$('pageinner'), fl=$('float'), cur=$('cur'), dk=$('dock');
+ if(fl&&dk)fl.style.bottom=dk.offsetHeight+'px';
+ let visTop=0, visBot=0;
+ if(page&&scr){visTop=R(page).top; visBot=fl?R(fl).top:(R(scr).bottom);}
+ if(page&&page.dataset.follow&&cur){
+   const tall=R(cur).height>(visBot-visTop)*0.7, w=$('word');
+   const anchor=page.dataset.follow==='top'&&!tall?visTop+8:visTop+0.3*(visBot-visTop);
+   const s=Math.max(0,R(tall&&w?w:cur).top-anchor+(+page.dataset.scroll||0));
+   inner.style.transform='translateY('+(-s)+'px)'; page.dataset.scroll=s;
+ }
+ document.querySelectorAll('.ms-tint').forEach(sp=>{
+   const edited=sp.classList.contains('mk-edited'); const pr=R(page);
+   const tops=new Set();
+   [...sp.getClientRects()].forEach(r=>{const k=Math.round(r.top);if(tops.has(k))return;tops.add(k);
+     const d=document.createElement('div');d.className='abs';
+     d.style.cssText='left:8px;top:'+(r.top-pr.top+3)+'px;width:3px;height:'+(r.height-6)+'px;border-radius:1.5px;z-index:2;'+(edited?'background:#F0B449':'background:repeating-linear-gradient(to bottom, rgba(255,255,255,0.45) 0 4px, transparent 4px 8px)');
+     page.appendChild(d);});
+ });
+ const lines=[];const tx=$('text');
+ if(tx){const wk=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT);let n,wi=0;while((n=wk.nextNode())){const re=/\S+/g;let m;while((m=re.exec(n.data))){const rg=document.createRange();rg.setStart(n,m.index);rg.setEnd(n,m.index+m[0].length);const r=rg.getBoundingClientRect();lines.push([wi++,r.left.toFixed(2),r.top.toFixed(2),r.width.toFixed(2)].join(','))}}}
+ const tr=$('trail'),bk=$('back'),nt=$('navtitle');
+ let bar='';if(tr&&bk){bar=' BACK '+Math.round(R(bk).right)+' TRAIL '+Math.round(R(tr).left);if(nt){const n=R(nt);bar+=' TITLE '+Math.round(n.left)+'-'+Math.round(n.right)+((n.right>R(tr).left-8||n.left<R(bk).right+8)?' TITLE-COLLIDES':'')}}
+ let curinfo='';if(cur&&page){const c=R(cur);curinfo=' CUR '+Math.round(c.top-visTop)+'..'+Math.round(c.bottom-visTop)+'/'+Math.round(visBot-visTop);if(fl&&c.bottom>R(fl).top+28)curinfo+=' COVER';}
+ const cut=[];document.querySelectorAll('span,div').forEach(e=>{if(e.children.length===0&&e.textContent.trim()&&(e.scrollWidth>e.clientWidth+1)&&getComputedStyle(e).overflow!=='visible')cut.push(e.textContent.trim().slice(0,30))});
+ document.querySelectorAll('[data-measure]').forEach(e=>{const t=$(e.dataset.measure);if(t)e.textContent=Math.round(t.offsetWidth)+' x '+Math.round(t.offsetHeight)+' pt'});
+ document.title='H:'+Math.ceil(document.body.scrollHeight)+' X:'+cut.join('|')+bar+curinfo+' LINES:'+lines.join(';');
+});</script></body></html>
