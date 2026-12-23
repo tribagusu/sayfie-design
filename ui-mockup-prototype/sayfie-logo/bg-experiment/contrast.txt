@@ -1,0 +1,10 @@
+Face vs the background right around it: contrast ratio (WCAG formula), from the ictool renders.
+Face mask taken from the plain render; background = inside the tile, outside a margin around the face.
+1024     default      plain  3.12 | gradient  3.27 | spotlight  3.26
+1024     dark         plain  8.88 | gradient  8.88 | spotlight  7.75
+1024     tintedlight  plain  3.04 | gradient  3.04 | spotlight  2.39
+1024     tinteddark   plain  3.00 | gradient  3.00 | spotlight  2.88
+29pt@3x  default      plain  2.75 | gradient  2.84 | spotlight  2.84
+29pt@3x  dark         plain  8.50 | gradient  8.50 | spotlight  7.45
+29pt@3x  tintedlight  plain  3.02 | gradient  3.02 | spotlight  2.42
+29pt@3x  tinteddark   plain  2.73 | gradient  2.73 | spotlight  2.60

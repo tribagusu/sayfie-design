@@ -1,0 +1,156 @@
+[
+  {
+    "exists" : true,
+    "h" : 126,
+    "name" : "xmark",
+    "w" : 134,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 123,
+    "name" : "xmark",
+    "w" : 131,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 156,
+    "name" : "mic.fill",
+    "w" : 128,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 116,
+    "name" : "textformat.size",
+    "w" : 181,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "gauge.with.dots.needle.33percent",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "circle.lefthalf.filled",
+    "w" : 152,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 152,
+    "name" : "arrow.triangle.2.circlepath",
+    "w" : 156,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.up",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 88,
+    "name" : "chevron.down",
+    "w" : 145,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 122,
+    "name" : "arrowtriangle.right.fill",
+    "w" : 131,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 166,
+    "name" : "hand.raised",
+    "w" : 154,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "arrow.up",
+    "w" : 131,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 142,
+    "name" : "arrow.down",
+    "w" : 131,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 134,
+    "name" : "play.fill",
+    "w" : 118,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "checkmark.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 153,
+    "name" : "xmark.circle",
+    "w" : 153,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 143,
+    "name" : "hand.point.up.left.fill",
+    "w" : 127,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 150,
+    "name" : "hand.point.up.left",
+    "w" : 132,
+    "weight" : "regular"
+  },
+  {
+    "exists" : true,
+    "h" : 139,
+    "name" : "rectangle.inset.bottomtrailing.filled",
+    "w" : 180,
+    "weight" : "medium"
+  },
+  {
+    "exists" : true,
+    "h" : 135,
+    "name" : "cellularbars",
+    "w" : 202,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 129,
+    "name" : "wifi",
+    "w" : 169,
+    "weight" : "semibold"
+  },
+  {
+    "exists" : true,
+    "h" : 107,
+    "name" : "battery.100",
+    "w" : 217,
+    "weight" : "regular"
+  }
+]
