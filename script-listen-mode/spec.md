@@ -195,14 +195,14 @@ Words line: y 158, h 29 in both modes (opacity 1 / 0)
 
 The mockup places both modes from the same measured layout, so this proves the design, not the build. In the build, a UI test (or a snapshot) should compare `layoutManager` line fragment rects before and after the switch.
 
-## 12. Open questions
+## 12. Decided (the founder, 2026-12-23: "ok semua")
 
-1. Words line: reserved and invisible in Listen (recommended) or removed from both modes?
-2. No navigation title in either mode: ok?
-3. Spacing A (recommended) or B?
-4. Blank line drawn short (recommended) or as typed?
-5. Edited marks: underline (recommended) or tint?
-6. Takes Script button: EditButtonStyle secondary small (as drawn) or a text button in accent?
-7. VoiceGuideSheet copy change as in section 8.
-8. Remove the old `.listen` route and its page once Listen lives in the Script page?
-9. Which sentence is current when Listen opens without a caret: first visible (recommended) or where playback last stopped?
+1. Words line: shown in Script, reserved and invisible in Listen.
+2. No navigation title in either mode.
+3. Spacing A: lineSpacing 6, paragraphSpacing 16.
+4. A blank line is kept in the text and drawn short.
+5. Edited marks: the underline (option 1).
+6. Takes Script button: EditButtonStyle secondary small, as drawn.
+7. VoiceGuideSheet copy changes as in section 8.
+8. The old `.listen` route and its page go once Listen lives in the Script page.
+9. Without a caret, Listen starts on the first sentence whose top is visible.
