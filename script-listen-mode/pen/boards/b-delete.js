@@ -1,0 +1,1 @@
+const B=["07-spacing-board","07-paragraph-board","09-board","10-proof-board","11-transitions-board","13-header-board"];Get("Z56u0",(n,c)=>{if(c.depth===1){c.skipChildren();if(B.includes(n.name))Delete(n.id)}});

@@ -1,0 +1,17 @@
+const lines=(scId)=>{let tv=null;Get(scId,(n,c)=>{if(n.name==="Text view (one view, both modes)")tv=n.id});const tb=relB(scId,tv);const out={};Get(tv,(n,c)=>{if(n.type==="text"&&c.depth===1){const y=Math.round((tb.y+n.y)*100)/100;(out[y]=out[y]||[]).push([n.x,n.content])}});return{top:tb.y,lines:Object.keys(out).map(Number).sort((a,b)=>a-b).map(y=>({y,x:Math.min(...out[y].map(s=>s[0])),t:out[y].sort((a,b)=>a[0]-b[0]).map(s=>s[1]).join(" ")}))}};
+const wl=(scId)=>{let id=null,op=1;Get(scId,(n,c)=>{if(/^Words line/.test(n.name)){id=n.id;op=n.opacity??1}});const r=relB(scId,id);return{y:r.y,h:r.h,op}};
+const cmp=(a,b)=>{const A=lines(SC[a]),B=lines(SC[b]);let moved=0,maxd=0;const n=Math.min(A.lines.length,B.lines.length);for(let i=0;i<n;i++){const d=Math.max(Math.abs(A.lines[i].y-B.lines[i].y),Math.abs(A.lines[i].x-B.lines[i].x));maxd=Math.max(maxd,d);if(d>0.01||A.lines[i].t!==B.lines[i].t)moved++}const wa=wl(SC[a]),wb=wl(SC[b]);return `${a}  vs  ${b}:  text view top ${A.top} / ${B.top} pt,  ${n} lines compared,  ${moved} moved or rewrapped,  largest shift ${maxd} pt.  Words line y ${wa.y} h ${wa.h} opacity ${wa.op}  /  y ${wb.y} h ${wb.h} opacity ${wb.op}`};
+const res=[["02-script","04-listen-playing"],["02-script","05-listen-paused"],["02-script","06a-listen-free"],["02b-script-se","04b-listen-playing-se"],["03-script-keyboard","03b-listen-from-keyboard"]].map(p=>cmp(p[0],p[1]));
+res.forEach(r=>Print("PROOF",r));
+const b=board("10-proof-board",11400,"The text does not move","Script and Listen draw one text view at the same place. The words line keeps its space in Listen (opacity 0), so nothing above the text changes height. Numbers below are read from this .pen file: every line's first word, its x and y inside the screen, and the line's words.");
+const r=row(b,"Columns");
+col(r,"Script","02-script",SC["02-script"]);
+col(r,"Listen","04-listen-playing",SC["04-listen-playing"]);
+const c=Insert(r,{type:"frame",name:"Column Overlay",layout:"vertical",gap:10,width:402});
+Insert(c,T("Overlay: Listen at 50% over Script",{name:"Label",fontSize:20,fontWeight:"700",fill:"$camText"}));
+const ov=Insert(c,{type:"frame",name:"Overlay",width:402,height:874,layout:"none",clip:true});
+Copy(SC["02-script"],ov,{name:"Script",x:0,y:0});Copy(SC["04-listen-playing"],ov,{name:"Listen 50%",x:0,y:0,opacity:0.5});
+const box=Insert(b,{type:"frame",name:"Measured",layout:"vertical",gap:8,padding:20,fill:"#000000",cornerRadius:8,width:1302});
+Insert(box,T("Measured in the .pen (pt)",{name:"Heading",fontSize:17,fontWeight:"700",fill:"$camText"}));
+res.forEach((t,i)=>Insert(box,T(t,{name:"Result "+i,textGrowth:"fixed-width",width:"fill_container",fontSize:14,fill:/ 0 moved/.test(t)?"$camText2":"$rec"})));
+Update(b,{placeholder:false});
