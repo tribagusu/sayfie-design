@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Camera settings, iOS 18 to 25, and every Split take (unchanged)</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, 'SF Pro Text', Helvetica, Arial, sans-serif; background: #ffffff; color: #111; padding: 24px; }
+.head { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #555; margin-bottom: 4px; }
+h1 { font-size: 22px; margin-bottom: 16px; }
+.row { display: flex; gap: 28px; align-items: flex-start; }
+.phone { width: 390px; height: 844px; border: 2px solid #222; border-radius: 44px; overflow: hidden; position: relative; background: #000; color: #fff; flex: none; }
+.cap { font-size: 12px; color: #555; margin-top: 6px; text-align: center; width: 390px; }
+.status { height: 47px; display: flex; justify-content: space-between; align-items: center; padding: 0 28px; font-size: 15px; font-weight: 600; color: #fff; position: relative; z-index: 3; }
+.notes { font-size: 14px; line-height: 1.5; color: #222; max-width: 420px; }
+.notes p { margin-bottom: 8px; }
+.notes h2 { font-size: 15px; margin: 14px 0 6px; }
+.notes ol, .notes ul { padding-left: 20px; }
+.notes li { margin-bottom: 6px; }
+.notes code { font-size: 12.5px; background: #f1f1f1; padding: 0 3px; border-radius: 3px; }
+.tag { display: inline-block; font-size: 12px; border: 1px solid #333; border-radius: 4px; padding: 0 5px; margin-right: 4px; background: #fff; }
+.key { display: inline-block; width: 14px; height: 10px; vertical-align: middle; margin-right: 4px; }
+.key.chg { outline: 2px solid #19c3e6; } .key.tgt { outline: 1.5px dashed #ff3bd4; }
+
+/* change and touch-target markers: colours outside the app's palette so they never read as design */
+.changed { outline: 2px solid #19c3e6; outline-offset: -2px; }
+.target { outline: 1.5px dashed #ff3bd4; outline-offset: -1px; }
+
+/* Takes page under the door primer */
+.under { position: absolute; inset: 47px 0 0 0; padding: 12px 16px; }
+.navtitle { font-size: 34px; font-weight: 700; margin: 6px 4px 14px; }
+.card { background: #1c1c1e; border-radius: 8px; height: 74px; margin-bottom: 10px; }
+.dim { position: absolute; inset: 0; background: rgba(0,0,0,.55); z-index: 1; }
+
+/* the primer (record 0059's sheet: camBg, 20 gutter, 24 top, 12 spacing, 44 buttons, radius 8) */
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; background: #1a1a1a; color: #fff; border-radius: 8px 8px 0 0; padding: 24px 20px 38px; z-index: 2; }
+.tile { width: 52px; height: 52px; border-radius: 8px; background: rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.tile svg { width: 26px; height: 26px; }
+.s-title { font-size: 20px; font-weight: 700; margin-bottom: 12px; line-height: 1.25; }
+.s-body { font-size: 17px; line-height: 1.38; margin-bottom: 12px; }
+.s-promise { font-size: 13px; line-height: 1.38; color: rgba(255,255,255,.79); margin-bottom: 12px; }
+.s-notice { font-size: 12px; color: rgba(255,255,255,.79); margin-bottom: 16px; font-weight: 600; }
+.btn { height: 44px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 600; }
+.btn.primary { background: #ffc766; color: #2e2008; margin-bottom: 4px; }
+.btn.text { color: #ffc766; }
+
+/* the iOS alert */
+.alert { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 270px; background: rgba(40,40,42,.97); border-radius: 14px; text-align: center; overflow: hidden; z-index: 4; color: #fff; }
+.alert .a-body { padding: 18px 16px 14px; }
+.alert b { display: block; font-size: 17px; margin-bottom: 6px; }
+.alert p { font-size: 13px; line-height: 1.35; }
+.alert .a-btns { display: flex; border-top: 1px solid #48484a; }
+.alert .a-btns div { flex: 1; height: 44px; display: flex; align-items: center; justify-content: center; font-size: 17px; color: #ffc766; }
+.alert .a-btns div + div { border-left: 1px solid #48484a; font-weight: 600; }
+
+/* the camera behind Camera settings */
+.camera { position: absolute; inset: 0; background: linear-gradient(#3a3a3a, #262626); }
+
+/* Camera settings: a dark grouped Form in a sheet (sheet #1C1C1E, cells #2C2C2E, secondary label 60 %) */
+.settings { position: absolute; left: 0; right: 0; bottom: 0; background: #1c1c1e; border-radius: 10px 10px 0 0; padding: 8px 0 30px; overflow: hidden; z-index: 2; }
+.grab { width: 36px; height: 5px; border-radius: 3px; background: #5a5a5e; margin: 0 auto 10px; }
+.settings .bar { text-align: center; font-weight: 600; font-size: 17px; margin-bottom: 18px; }
+.group { background: #2c2c2e; border-radius: 10px; margin: 0 16px; }
+.cell { min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 16px; font-size: 17px; line-height: 1.29; position: relative; }
+.cell + .cell::before { content: ''; position: absolute; top: 0; left: 16px; right: 0; border-top: .5px solid #48484a; }
+.cell .lbl.dimmed { color: rgba(235,235,245,.6); }
+.toggle { width: 51px; height: 31px; border-radius: 16px; background: #ffc766; position: relative; flex: none; }
+.toggle::after { content: ''; position: absolute; right: 2px; top: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; }
+.toggle.off { background: #39393d; } .toggle.off::after { right: auto; left: 2px; }
+.toggle.disabled { opacity: .5; }
+.seg { flex: 1; height: 32px; border-radius: 9px; background: rgba(118,118,128,.24); display: flex; font-size: 13px; font-weight: 500; }
+.seg span { flex: 1; display: flex; align-items: center; justify-content: center; }
+.seg span:first-child { background: #636366; border-radius: 7px; margin: 2px; }
+.ghdr { font-size: 13px; color: rgba(235,235,245,.6); text-transform: uppercase; padding: 0 32px 7px; }
+.gftr { font-size: 13px; color: rgba(235,235,245,.6); padding: 7px 32px 0; line-height: 1.38; margin-bottom: 26px; }
+.action { color: #ffc766; }
+.glyph { color: rgba(255,255,255,.79); font-size: 17px; flex: none; }
+
+/* AX5: system sizes at accessibility extra extra extra large (body 53, footnote 44 -> scaled for the 390 frame) */
+.ax .settings { top: 47px; padding-top: 6px; }
+.ax .bar { font-size: 22px; }
+.ax .cell { font-size: 40px; line-height: 1.18; padding: 14px 16px; align-items: center; }
+.ax .ghdr { font-size: 30px; }
+.ax .gftr { font-size: 30px; line-height: 1.22; }
+.ax .scroll { position: absolute; right: 3px; width: 3px; border-radius: 2px; background: #8e8e93; }
+
+/* Privacy page */
+.priv { position: absolute; inset: 47px 0 0 0; padding: 6px 16px; }
+.priv .pt { font-size: 17px; font-weight: 600; text-align: center; margin-bottom: 18px; }
+.fact { display: flex; gap: 12px; background: #1c1c1e; border-radius: 8px; padding: 14px; margin-bottom: 10px; }
+.fact .ic { width: 28px; flex: none; color: #ffc766; font-size: 13px; }
+.fact b { display: block; font-size: 17px; margin-bottom: 4px; }
+.fact p { font-size: 15px; line-height: 1.38; color: rgba(255,255,255,.79); }
+.fact.faded { opacity: .4; }
+ body { width: 914px; }</style></head><body>
+<div class="head">Speech catch-up · revision 2 · 08-settings-ios18-25</div><h1>Camera settings, iOS 18 to 25, and every Split take (unchanged)</h1>
+<div class="row"><div><div class="phone"><div class="status"><span>9:41</span><span>●●●</span></div><div class="camera"></div><div class="settings" style="top:150px"><div class="grab"></div><div class="bar">Camera settings</div>
+<div class="group"><div class="cell">Mirror output<div class="toggle"></div></div>
+<div class="cell">Thumb scroll<div class="toggle"></div></div>
+<div class="cell"><div class="seg"><span>720p</span><span>1080p</span><span>4K</span></div></div></div>
+<div class="gftr" style="margin-bottom:14px"></div>
+<div class="ghdr">Script</div>
+<div class="group"><div class="cell"><div class="seg"><span>Auto</span><span>Left</span><span>Right</span></div></div>
+<div class="cell target">Pause on silence<div class="toggle"></div></div></div>
+<div class="gftr">The text waits when you stop talking. In a noisy place, turn this off.</div></div></div><div class=cap>Today&#x27;s sheet, word for word</div></div><div class="notes"><p style="font-size:12.5px;color:#555"><span class="key chg"></span>changed in revision 2 &nbsp; <span class="key tgt"></span>touch target, 44 pt or more</p><p><span class="tag">State</span> iOS 18 to 25 (the XR), any Speech answer. Also the Split take camera on every iOS, whose sheet keeps its Tight cuts section below.</p>
+<p>No switch, no row, today's footer: "The text waits when you stop talking. In a noisy place, turn this off."</p>
+<p>Also used on iOS 26+ once the phone is known to have no on-device English (fails closed): the switch is hidden rather than offered for something that cannot run.</p></div></div></body></html>

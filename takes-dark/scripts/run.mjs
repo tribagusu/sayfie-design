@@ -1,0 +1,16 @@
+// usage: node run.mjs <pen file> <libfile|-> <snippet files... | @wait:N>
+import fs from 'fs'; import {spawn} from 'child_process';
+const [pen, lib, ...files] = process.argv.slice(2);
+const libsrc = lib === '-' ? '' : fs.readFileSync(lib,'utf8');
+const args = ['interactive','--out',pen]; if (fs.existsSync(pen)) args.splice(1,0,'--in',pen);
+const p = spawn('pen', args, {cwd: process.cwd()});
+let out=''; p.stdout.on('data',d=>out+=d); p.stderr.on('data',d=>out+=d);
+const sleep = ms => new Promise(r=>setTimeout(r,ms));
+for (const f of files) {
+  if (f.startsWith('@wait:')) { await sleep(+f.slice(6)*1000); continue; }
+  p.stdin.write('execute({ input: ' + JSON.stringify(libsrc + '\n' + fs.readFileSync(f,'utf8')) + ' })\n');
+}
+p.stdin.write('save()\n');
+p.stdin.write('exit()\n');
+await new Promise(r=>p.on('close',r));
+console.log(out.replace(/\x1b\[[0-9;]*m/g,'').split('\n').filter(l=>!/^\s*[│╭╰]/.test(l)).join('\n').slice(-30000));

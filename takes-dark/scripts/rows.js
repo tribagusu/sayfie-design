@@ -1,0 +1,2 @@
+const FILL=(S)=>l=>{SplitRow(l,S);UnfRow(l,S);FinRow(l,S,"Take 3","1 min 4 sec · 52.1 MB · 1080p · today",{img:IMG.t3,fav:true});FinRow(l,S,"Take 2","58 sec · 47.3 MB · 1080p · yesterday",{img:IMG.t2,split:true});FinRow(l,S,"Take 1","1 min 12 sec · 58.9 MB · 1080p · 12 Oct",{img:IMG.t1})};
+function Empty(l,S,hint){const f=Fr(l,{name:"Empty state",width:"fill_container",layout:"vertical",gap:2,padding:[4,0,0,0]});TxW(f,"No takes yet",jk(500,S.head,S),V.t1,{name:"No takes yet"});TxW(f,hint,jk(500,S.foot,S),V.t2,{name:"hint"})}
