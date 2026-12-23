@@ -1,0 +1,49 @@
+/* Shared by both directions: the brand's two faces, the wrap, the 12-column grid and the mockup's screen unit.
+   Mockup only: --screen stands in for 100svh (900px at 1440x900, 844px at 390x844) so a tall full-page shot keeps the section heights. */
+@font-face { font-family: "Bricolage"; src: url(assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2-variations"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Jakarta"; src: url(assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2-variations"); font-weight: 200 800; font-display: swap; }
+
+:root {
+  --screen: 844px;
+  /* Interpolated from 390 to 1440: a + (b - a) * (100vw - 390px) / 1050px. */
+  --gut: clamp(24px, 3.2px + 5.333vw, 80px);
+  --padt: clamp(96px, 87.09px + 2.286vw, 120px);
+  --padb: clamp(48px, 39.09px + 2.286vw, 72px);
+  --col-gap: clamp(12px, 7.54px + 1.143vw, 24px);
+  --radius-pill: 100px;
+  --radius-xl: 26px;
+  --radius-m: 16px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+@media (min-width: 1024px) { :root { --screen: 900px; } }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Jakarta", system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+
+.display { font-family: "Bricolage", system-ui, sans-serif; font-variation-settings: "opsz" 96; font-weight: 800; }
+.wrap { width: min(100% - 2 * var(--gut), 1280px); margin-inline: auto; position: relative; z-index: 1; }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); }
+.section { position: relative; height: calc(var(--h, 1) * var(--screen)); padding-top: var(--padt); padding-bottom: var(--padb); overflow: hidden; }
+.icon { width: 1em; height: 1em; flex: none; }
+@media (max-width: 1023px) { .desktop-only { display: none !important; } }
+@media (min-width: 1024px) { .phone-only { display: none !important; } }
+
+/* A whole phone: dark frame, the real screenshot inside, the Dynamic Island drawn on top (frame, not app). */
+.phone { --w: 300px; position: relative; width: var(--w); padding: calc(var(--w) * .0254); border-radius: calc(var(--w) * .155); background: #141414; box-shadow: inset 0 0 0 max(1px, calc(var(--w) * .0042)) #3a3a3a; flex: none; }
+.phone .screen { position: relative; border-radius: calc(var(--w) * .13); overflow: hidden; background: #000; }
+.phone .screen img { width: 100%; height: auto; }
+.phone::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); top: calc(var(--w) * .0254 + var(--w) * .9492 * 37 / 1206); width: calc(var(--w) * .9492 * .311); height: calc(var(--w) * .9492 * .092); background: #000; border-radius: 999px; }
+
+/* Stand-in for the app's Darkness setting raised on the camera screens: midtones (the photo) go down, white script stays white. */
+img.darkness { filter: url(#darkness); }
+
+/* State frames of a moving pattern: only the active layer shows. */
+[data-step] { display: none; }
+
+/* Mockup only: ?only=how renders the How it works section alone, for the state frames. */
+html[data-only="how"] .nav, html[data-only="how"] .hero, html[data-only="how"] .closing { display: none; }

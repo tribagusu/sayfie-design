@@ -1,0 +1,95 @@
+/* Round 9: the founder turned it round. The page body is light paper (header, hero, From script to video, every inner page),
+   and the ending is one dark block (#1e1e1e): the banner and the footer. Loaded after r8.css.
+   How the block works: :root holds the light tokens; .band6 and .foot6 re-declare the same token names with the dark values,
+   so every rule below them (r6 to r8) reads the dark set without a second copy of the rules.
+   spec.md section 12 is the source of truth for the build; this file is the mockup's last layer. */
+:root {
+  /* Light body: site.css's paper tokens again (contrast on --bg #f7f4ed) */
+  --bg: #f7f4ed;
+  --surface: #fffcf5;     /* = --bg-raised: tooltips, raised blocks. --text 12.8:1, --text-3 5.3:1 */
+  --surface-2: #ece7dc;   /* = --bg-sunken: quiet fills. --text-2 6.2:1; never --text-3 on it (4.4:1) */
+  --line: #e4dece;
+  --line-strong: #cec6b3;
+  --text: #33302a;        /* 12.0:1 */
+  --text-2: #57534a;      /* 7.0:1 */
+  --text-3: #6f6a5f;      /* 4.9:1 */
+  /* The dark ending (new) */
+  --night: #1e1e1e;       /* the banner and footer block; ivory 14.7:1 */
+}
+body { background: var(--bg); color: var(--text); }   /* no grain on paper */
+.svg-defs { position: absolute; }                      /* the hidden filter defs (was an inline style) */
+html { background: var(--night); }                     /* overscroll past the footer shows the block, not paper */
+:focus-visible { outline-color: var(--sunny-ink); }
+
+/* ---------- The dark block: banner + footer ---------- */
+.band6, .foot6 {
+  --bg: var(--night);
+  --surface: #2a2a2a;     /* ivory 12.9:1, --text-2 7.8:1, --text-3 4.9:1 */
+  --surface-2: #333333;   /* ivory 11.1:1, --text-2 6.9:1 */
+  --line: #3a3a3a;
+  --line-strong: #5a5a5a;
+  --text: #f4f0e8;        /* 14.7:1 on --night */
+  --text-2: #c4bfb5;      /* 9.1:1 */
+  --text-3: #9a958c;      /* 5.6:1 */
+  background: var(--night) url(assets/r9/grain.avif);   /* 160 px grey grain, AVIF 3.3 KB */
+  color: var(--text);
+}
+.band6 :focus-visible, .foot6 :focus-visible { outline-color: var(--sunny); }
+/* The meeting edge. Main (round): the block's top corners take the stage radius, so the ending reads as one panel rising over the paper.
+   Comparison (?edge=straight): a straight full-width line, as round 8. */
+html[data-edge="round"] .band6 { border-radius: var(--radius-stage) var(--radius-stage) 0 0; }
+/* The footer is the same field under a hairline in the 1200 column. */
+.foot6 { padding-top: 0; }
+.foot6 .foot { border-top: 1px solid var(--line); padding-top: 40px; }
+@media (min-width: 1024px) { .foot6 .foot { padding-top: 56px; } }
+.foot6 .foot__promise { color: var(--text-2); }
+.foot6 .foot__promise .icon { color: var(--sunny); }
+
+/* ---------- Header on paper ---------- */
+.nav6 .nav__link { color: var(--text); }
+.nav6 .nav__link:hover { background: rgba(46, 32, 8, .06); }
+.nav6 .nav__link[aria-current="page"] { color: var(--sunny-text); background: var(--sunny-soft); }
+.nav6 .count { background: rgba(46, 32, 8, .08); color: var(--text); }
+.nav6__menu { background: rgba(46, 32, 8, .07); color: var(--text); }
+/* Download on paper: the same saffron pill; its darker saffron bottom edge (the ribbon's) lifts it off the paper. */
+.dl { box-shadow: inset 0 -3px 0 var(--sunny-dark); }
+/* The hint: an ink chip, so it reads on paper and over the scene alike. */
+.dl__tip { background: var(--sunny-ink); color: var(--bg-raised); box-shadow: 0 0 0 1px rgba(255, 252, 245, .16), 0 10px 24px -10px rgba(46, 32, 8, .5); }
+
+/* Phone menu sheet, light. */
+.sheet { background: var(--bg); }
+.sheet__h { color: var(--sunny-text); }
+.sheet .dl__tip { background: none; box-shadow: none; color: var(--text-2); }
+
+/* ---------- Home hero on paper ---------- */
+/* The scene is a warm, dim room: on paper it is a framed picture, not a fade. No scrims; a hard edge with the stage radius. */
+html[data-hero="h7"] .hero6__media::after { display: none; }
+/* Round 9b: the real scene (1280 x 732). It covers the panel, and frame x 23% sits on the panel's left edge, so the phone (x 27.5% to 34.7%) is always in, whatever the panel's shape; it only right-aligns when that would leave a gap. No breakpoint needed. */
+.scene9 { overflow: hidden; cursor: pointer; background: #2a1d14; border-radius: var(--radius-stage); container-type: size; }
+.scene9__video { --sw: max(100cqw, 174.86cqh); position: absolute; top: 50%; translate: 0 -50%; width: var(--sw); height: auto; aspect-ratio: 1280 / 732; left: max(-0.23 * var(--sw), 100cqw - var(--sw)); }
+.scene9:focus-visible { outline: 3px solid var(--sunny-ink); outline-offset: 3px; border-radius: var(--radius-stage); }
+html[data-hero="h7"] .hero6__media { margin: 30px 0 0; height: 380px; }
+.hero6 { padding-bottom: 8px; }
+@media (min-width: 1024px) {
+  .hero6 { padding-bottom: 0; }
+  /* Desktop: the panel bleeds off the right edge; it starts under the header (the links never sit on the picture) and stops 24 px above the fold. */
+  html[data-hero="h7"] .hero6__media { top: 92px; bottom: 24px; height: auto; margin: 0; left: calc(var(--wl) + 400px); border-radius: var(--radius-stage) 0 0 var(--radius-stage); }
+  .scene9:focus-visible { border-radius: var(--radius-stage) 0 0 var(--radius-stage); outline-offset: -3px; outline-color: var(--sunny); }
+  /* The words centre on the panel's middle, not the window's. */
+  .hero6__text { top: calc(92px + (100% - 116px) / 2); }
+}
+
+/* ---------- From script to video: r5-B light (how.css), no overrides but the 1200 column ---------- */
+
+/* ---------- Inner pages on paper ---------- */
+.page-light .nav6 .nav6__bar { height: 72px; }
+@media (min-width: 1024px) { .page-light .nav6 .nav6__bar { height: 92px; } }
+.page-light .phero .dl { margin-top: 26px; }
+.page-light .section { overflow: visible; }
+/* Pricing: Free stays the page's one saffron field. Pro is dark, the ending's own #1e1e1e, with Pro's saffron bottom edge. */
+.page-light .plan--pro { background: var(--night); border-color: var(--night); }
+.page-light .plan__small, .page-light .plan__plus { color: #d9cfb8; }   /* 10.8:1 on --night */
+
+/* Mockup only: the band renders keep a strip of paper above the block, so the meeting edge shows. */
+html[data-only="band"] main { padding-top: 72px; }
+html[data-only="band"] .how { display: none; }

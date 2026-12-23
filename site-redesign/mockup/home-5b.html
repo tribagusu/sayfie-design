@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfie: English on Camera (Home 5-B)</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="how.css">
+<script>{ const q = new URLSearchParams(location.search), d = document.documentElement; d.dataset.state = q.get('state') || '1'; d.dataset.frame = q.get('frame') || '3'; d.dataset.close = q.get('close') || 'light'; if (q.get('only')) d.dataset.only = q.get('only'); }</script>
+</head>
+<body class="page-home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="darkness" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="gamma" exponent="1.4"/><feFuncG type="gamma" exponent="1.4"/><feFuncB type="gamma" exponent="1.4"/></feComponentTransfer></filter></svg>
+
+<!-- Header: a paper sticker capsule (ink outline, hard ink shadow). -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a href="#" class="nav__brand" aria-label="Sayfie home"><img class="desktop-only" src="assets/brand/d1-lockup-light.svg" alt="Sayfie"><img class="phone-only" src="assets/brand/d1-lockup-light-small.svg" alt="Sayfie"></a>
+    <nav class="nav__links desktop-only" aria-label="Main">
+      <button class="nav__link" aria-expanded="false">Tools <b class="count">12</b> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="#" class="nav__link">Pricing</a>
+    </nav>
+    <span class="soon desktop-only"><span class="soon__dot"></span>Coming soon on iOS</span>
+    <button class="nav__menu phone-only" aria-label="Open the menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<!-- Phone menu, open: a full-screen paper sheet, the 12 tools as text in the three groups of ux.md 4.3. -->
+<div class="sheet phone-only" role="dialog" aria-label="Menu">
+  <div class="sheet__bar"><img src="assets/brand/d1-lockup-light-small.svg" alt="Sayfie"><button class="nav__menu" aria-label="Close the menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></button></div>
+  <div class="sheet__body">
+    <p class="sheet__h">Practise and record</p>
+    <ul class="sheet__list"><li><a href="#">Listen</a></li><li><a href="#">Split take</a></li><li><a href="#">Full take</a></li><li><a href="#">Thumb scroll</a></li><li><a href="#">Dual camera</a></li></ul>
+    <p class="sheet__h">Edit</p>
+    <ul class="sheet__list"><li><a href="#">Trim</a></li><li><a href="#">Captions</a></li><li><a href="#">Cover</a></li><li><a href="#">Frame</a></li><li><a href="#">Overlay</a></li></ul>
+    <p class="sheet__h">Keep</p>
+    <ul class="sheet__list"><li><a href="#">Day 1 vs today</a></li><li><a href="#">Storage</a></li></ul>
+    <div class="sheet__foot"><a href="#">See all tools</a><a href="#">Pricing</a></div>
+  </div>
+  <span class="soon soon--block"><span class="soon__dot"></span>Coming soon on iOS</span>
+</div>
+
+<main>
+  <!-- Screen 1: the hero, alone. -->
+  <section class="section hero">
+    <div class="wrap grid hero__grid">
+      <div class="hero__text">
+        <h1 class="display hero__h1">Say what you wanna&nbsp;say. <mark class="ribbon">To the world.</mark></h1>
+        <p class="hero__lead">Practise your English script, then record your&nbsp;video.</p>
+        <div class="hero__actions">
+          <span class="soon soon--lg"><span class="soon__dot"></span>Coming soon on iOS</span>
+          <p class="fact">Free, with every tool. No account needed.</p>
+        </div>
+      </div>
+      <div class="hero__stage" aria-hidden="true">
+        <!-- Video slots H1 (listen) and H2 (full-take at Darkness 0.85), side by side, both whole. -->
+        <div class="phone hero__listen"><div class="screen"><img src="../../site-screens/app/home-hero-listen.png" alt=""></div></div>
+        <div class="phone hero__full"><div class="screen"><img class="darkness" src="../../site-screens/app/home-hero-full-take.png" alt=""></div></div>
+        <button class="pp" aria-label="Pause the videos"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2, How it works V1 "the track" (final): the track drives a full saffron stage; the playhead runs into it and the phone hangs under it. -->
+  <section class="section how">
+    <div class="wrap v1">
+      <h2 class="display h2">From script to video</h2>
+      <div class="v1__track" role="tablist" aria-label="How it works">
+        <div class="ruler" aria-hidden="true"><span>0:00</span><span>0:06</span><span>0:13</span><span>0:19</span><span>0:24</span></div>
+        <div class="blocks">
+          <button class="blk" data-n="1" role="tab"><b>01</b><span class="display">Listen</span></button>
+          <button class="blk" data-n="2" role="tab"><b>02</b><span class="display">Record</span></button>
+          <button class="blk" data-n="3" role="tab"><b>03</b><span class="display">Add captions</span></button>
+          <button class="blk" data-n="4" role="tab"><b>04</b><span class="display">Post it</span></button>
+        </div>
+        <i class="head" aria-hidden="true"><img src="assets/brand/d1-symbol-small.svg" alt=""></i>
+      </div>
+      <div class="v1__stage" role="tabpanel">
+        <i class="v1__line" aria-hidden="true"></i>
+        <div class="v1__say">
+          <p class="v1__label" data-step="1"><i>01</i>Listen</p><p class="v1__label" data-step="2"><i>02</i>Record</p><p class="v1__label" data-step="3"><i>03</i>Add captions</p><p class="v1__label" data-step="4"><i>04</i>Post it</p>
+          <p class="display" data-step="1">Hear your script read out&nbsp;loud.</p>
+          <p class="display" data-step="2">One sentence at a time, or in one&nbsp;go.</p>
+          <p class="display" data-step="3">In your script’s words, timed to your&nbsp;voice.</p>
+          <p class="display" data-step="4">Share your video with the&nbsp;world.</p>
+        </div>
+        <div class="v1__disc" aria-hidden="true"></div>
+        <div class="phone v1__phone" aria-hidden="true"><div class="screen">
+          <img data-step="1" src="../../site-screens/app/home-step-listen.png" alt="">
+          <img data-step="2" class="darkness" src="../../site-screens/app/home-step-record.png" alt="">
+          <img data-step="3" src="../../site-screens/app/tools-captions-hero.png" alt="">
+        </div></div>
+        <!-- Step 4: Tim's real take spreading around a dark globe (S4-a). -->
+        <div class="world" aria-hidden="true">
+          <svg viewBox="0 0 600 560">
+            <defs><clipPath id="globe-clip"><circle cx="300" cy="260" r="200"/></clipPath></defs>
+            <g class="globe">
+              <circle class="globe__body" cx="300" cy="260" r="200"/>
+              <g class="globe__grid" clip-path="url(#globe-clip)">
+                <ellipse cx="300" cy="260" rx="200" ry="44"/><ellipse cx="300" cy="160" rx="173" ry="36"/><ellipse cx="300" cy="360" rx="173" ry="36"/><ellipse cx="300" cy="87" rx="100" ry="20"/><ellipse cx="300" cy="433" rx="100" ry="20"/>
+                <ellipse cx="300" cy="260" rx="70" ry="200"/><ellipse cx="300" cy="260" rx="140" ry="200"/><ellipse cx="300" cy="260" rx="188" ry="200"/><line x1="300" y1="60" x2="300" y2="460"/>
+              </g>
+              <circle class="globe__rim" cx="300" cy="260" r="190"/>
+              <g><circle class="gglow lit" cx="196" cy="168" r="17"/><circle class="gdot lit" cx="196" cy="168" r="8"/><circle class="gglow lit" cx="414" cy="150" r="17"/><circle class="gdot lit" cx="414" cy="150" r="8"/><circle class="gglow lit late" cx="452" cy="300" r="17"/><circle class="gdot lit late" cx="452" cy="300" r="8"/><circle class="gglow lit late" cx="160" cy="300" r="17"/><circle class="gdot lit late" cx="160" cy="300" r="8"/><circle class="gglow lit late" cx="330" cy="112" r="17"/><circle class="gdot lit late" cx="330" cy="112" r="8"/><circle class="gglow lit late" cx="250" cy="236" r="17"/><circle class="gdot lit late" cx="250" cy="236" r="8"/></g>
+            </g>
+            <path class="arc-under arc--tl" d="M286,300 Q150,296 72,198"/><path class="arc-under arc--tr" d="M314,300 Q460,296 528,194"/><path class="arc-under arc--r" d="M372,392 Q446,392 502,352"/><path class="arc-under arc--l" d="M228,392 Q160,392 98,370"/><path class="arc arc--tl" d="M286,300 Q150,296 72,198"/><path class="arc arc--tr" d="M314,300 Q460,296 528,194"/><path class="arc arc--r" d="M372,392 Q446,392 502,352"/><path class="arc arc--l" d="M228,392 Q160,392 98,370"/>
+            <g><path class="spark" transform="translate(150 44) scale(1.1)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/><path class="spark" transform="translate(586 238) scale(.9)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/><path class="spark" transform="translate(28 250) scale(.8)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/></g>
+          </svg>
+          <div class="wt wt--tl"><img src="assets/post/take-hi.png" width="450" height="800" alt=""></div><div class="wt wt--tr"><img src="assets/post/take-name.png" width="450" height="800" alt=""></div><div class="wt wt--r"><img src="assets/post/take-street.png" width="450" height="800" alt=""></div><div class="wt wt--l"><img src="assets/post/take-first.png" width="450" height="800" alt=""></div><div class="wt wt--main"><img src="assets/post/take-first.png" width="450" height="800" alt=""></div>
+        </div>
+        <button class="pp" aria-label="Pause the videos"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Screen 3: the close, a saffron band. -->
+<section class="section closing">
+  <div class="wrap closing__wrap">
+    <div class="closing__top">
+      <img class="sticker closing__sticker closing__sticker--proposed" src="assets/brand/proposed-d1-symbol-white-tile.svg" alt="" aria-hidden="true">
+      <img class="sticker closing__sticker closing__sticker--master" src="assets/brand/d1-symbol-white-master.svg" alt="" aria-hidden="true">
+      <h2 class="display closing__h2">Say what you wanna&nbsp;say. <mark class="ribbon ribbon--light">To the world.</mark></h2>
+      <p class="who">For <span class="pill pill--on">language learners</span> <span class="pill">teachers</span> <span class="pill">creators</span> <span class="pill">founders</span> <span class="pill pill--wide">job seekers</span> <span class="pill pill--wide">shy people</span></p>
+      <p class="promise"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Your voice and your videos stay on your phone. No account needed. No tracking.</p>
+    </div>
+  </div>
+</section>
+<!-- Footer: its own paper strip under the band, with the colour lockup (no mark on an ink tile, round 5). -->
+<footer class="sitefoot">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot__brand"><img src="assets/brand/d1-lockup-light.svg" alt="Sayfie"><p class="foot__name">Sayfie: English on Camera</p><span class="soon"><span class="soon__dot"></span>Coming soon to the App Store</span></div>
+      <div class="foot__cols">
+        <div><p class="foot__h">Product</p><ul><li><a href="#">Tools</a></li><li><a href="#">Pricing</a></li><li><a href="#">Android <small>Coming</small></a></li></ul></div>
+        <div><p class="foot__h">Company</p><ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Press kit</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><p class="foot__h">Help</p><ul><li><a href="#">Help center</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+      </div>
+      <p class="foot__legal">© 2026 Sayfie</p>
+    </div>
+  </div>
+</footer>
+<script>
+const st = +document.documentElement.dataset.state;
+document.querySelectorAll('.blk').forEach((el) => { const n = +el.dataset.n; el.classList.toggle('done', n < st); el.classList.toggle('on', n === st); });
+</script>
+<script src="page.js"></script>
+</body>
+</html>

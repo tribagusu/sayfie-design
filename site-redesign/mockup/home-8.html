@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfie: Home (round 8)</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="how.css">
+<link rel="stylesheet" href="r6.css">
+<link rel="stylesheet" href="r7.css">
+<link rel="stylesheet" href="r8.css">
+<script>{ const q = new URLSearchParams(location.search), d = document.documentElement; d.dataset.state = q.get('state') || '1'; d.dataset.frame = q.get('frame') || '3'; d.dataset.hero = q.get('hero') || 'h7'; d.dataset.nav = q.get('nav') || 'n2'; d.dataset.band = q.get('band') || '1'; d.dataset.bandbg = q.get('bandbg') || 'dark'; d.dataset.foot = q.get('foot') || 'light'; for (const k of ['only', 'dl', 'listen']) if (q.get(k)) d.dataset[k] = q.get(k); }</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="darkness" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="gamma" exponent="1.4"/><feFuncG type="gamma" exponent="1.4"/><feFuncB type="gamma" exponent="1.4"/></feComponentTransfer></filter></svg>
+
+<!-- Header N-2 (founder, round 7): logo left, Tools and Pricing centred, Download right; no ground, over the hero. -->
+<header class="nav6">
+  <div class="wrap nav6__bar">
+    <a href="#" class="nav6__brand" aria-label="Sayfie home"><img class="desktop-only" src="assets/brand/sayfie-lockup-horizontal-dark.svg" alt="Sayfie"><img class="phone-only" src="assets/brand/sayfie-lockup-horizontal-dark-small.svg" alt="Sayfie"></a>
+    <nav class="nav6__links desktop-only" aria-label="Main">
+      <button class="nav__link" aria-expanded="false">Tools <b class="count">12</b> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="#" class="nav__link">Pricing</a>
+    </nav>
+    <button class="dl desktop-only" aria-disabled="true" aria-describedby="tip-nav"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download<span class="dl__tip" role="tooltip" id="tip-nav"><i></i>Coming soon on iOS</span></button>
+    <button class="nav6__menu phone-only" aria-label="Open the menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<!-- Phone menu, open: a full-screen dark sheet, the 12 tools as text. -->
+<div class="sheet phone-only" role="dialog" aria-label="Menu">
+  <div class="sheet__bar"><img src="assets/brand/sayfie-lockup-horizontal-dark-small.svg" alt="Sayfie"><button class="nav6__menu" aria-label="Close the menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></button></div>
+  <div class="sheet__body">
+    <p class="sheet__h">Practise and record</p>
+    <ul class="sheet__list"><li><a href="#">Listen</a></li><li><a href="#">Split take</a></li><li><a href="#">Full take</a></li><li><a href="#">Thumb scroll</a></li><li><a href="#">Dual camera</a></li></ul>
+    <p class="sheet__h">Edit</p>
+    <ul class="sheet__list"><li><a href="#">Trim</a></li><li><a href="#">Captions</a></li><li><a href="#">Cover</a></li><li><a href="#">Frame</a></li><li><a href="#">Overlay</a></li></ul>
+    <p class="sheet__h">Keep</p>
+    <ul class="sheet__list"><li><a href="#">Day 1 vs today</a></li><li><a href="#">Storage</a></li></ul>
+    <div class="sheet__foot"><a href="#">See all tools</a><a href="#">Pricing</a></div>
+  </div>
+  <div class="sheet__dl"><button class="dl" aria-disabled="true" aria-describedby="tip-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download</button><span class="dl__tip" id="tip-menu"><i></i>Coming soon on iOS</span></div>
+</div>
+
+<main>
+  <!-- Screen 1: the hero, the screen's height. Words left in the 1200 column; the video panel runs to the right, top and bottom edges. -->
+  <section class="hero6">
+    <div class="wrap hero6__wrap">
+      <div class="hero6__text">
+        <h1 class="display hero6__h1">Say what you wanna&nbsp;say. <mark class="ribbon">To the world.</mark></h1>
+        <p class="hero6__lead">Practise your English script, then record your&nbsp;video.</p>
+        <div class="hero6__actions">
+          <button class="dl dl--lg phone-only" aria-disabled="true" aria-describedby="tip-hero"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download<span class="dl__tip" role="tooltip" id="tip-hero"><i></i>Coming soon on iOS</span></button>
+        </div>
+      </div>
+      <!-- Round 7 hero: ONE looping video (4 to 6 s, no sound). A generated scene, camera locked: Tim from behind, only his head and a hand, the phone on a small stand;
+           the real app clip (Full take) is laid onto the phone's screen before encoding. Mockup: a stand-in scene (blurred room, drawn silhouette), the real Full take screenshot on the screen.
+           No visible Pause: click or tap pauses and plays, it takes keyboard focus and Space does the same. -->
+      <div class="hero6__media scene7" tabindex="0" role="img" aria-label="Video: Tim records his English script with Sayfie. Click to pause.">
+        <img class="s7-room" src="assets/r6/h3-room.jpg" alt="">
+        <span class="s7-stand" aria-hidden="true"></span>
+        <div class="phone s7-phone" aria-hidden="true"><div class="screen"><img src="../../site-screens/app/home-hero-full-take.png" width="1206" height="2622" alt=""></div></div>
+        <svg class="s7-tim" viewBox="0 0 900 720" aria-hidden="true">
+          <defs>
+            <linearGradient id="s7-nape" x1="0" y1="0" x2="0" y2="1"><stop offset=".78" stop-color="#0c0908"/><stop offset="1" stop-color="#211812"/></linearGradient>
+            <linearGradient id="s7-skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a3325"/><stop offset=".3" stop-color="#2c1f17"/><stop offset="1" stop-color="#1c140f"/></linearGradient>
+            <filter id="s7-soft"><feGaussianBlur stdDeviation="5"/></filter>
+            <filter id="s7-near" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter>
+          </defs>
+          <!-- hand, raised as he talks, seen from behind (the back of the hand), nearer the lens than the phone -->
+          <g class="s7-hand" filter="url(#s7-near)">
+            <path d="M318 720 C 312 640 300 560 290 500 L 356 488 C 366 548 384 630 402 720 Z" fill="url(#s7-skin)"/>
+            <path d="M262 470 C 250 420 262 372 290 352 C 304 342 320 344 326 356 C 330 334 350 328 362 340 C 372 326 392 330 398 346 C 410 340 428 350 426 372 C 424 404 412 450 396 486 C 380 512 320 520 290 506 C 276 498 268 486 262 470 Z" fill="url(#s7-skin)"/>
+            <path d="M262 470 C 236 452 222 420 228 398 C 234 382 252 386 262 404 Z" fill="#4a3426"/>
+            <path d="M292 352 C 304 342 320 344 326 356 M 362 340 C 372 326 392 330 398 346" stroke="#a8784f" stroke-width="5" fill="none" opacity=".35" filter="url(#s7-soft)"/>
+          </g>
+          <!-- head and shoulders from behind, turned a little toward the phone -->
+          <g class="s7-head">
+            <path d="M260 720 L 264 660 C 330 612 430 592 512 584 C 536 574 548 552 550 528 L 652 528 C 654 552 666 574 690 584 C 770 596 860 624 920 668 L 920 720 Z" fill="#17120e"/>
+            <path d="M545 392 L 655 392 L 652 548 C 630 566 570 566 548 548 Z" fill="#2b1f18"/>
+            <ellipse cx="452" cy="290" rx="15" ry="34" transform="rotate(-8 452 290)" fill="#2a1d15"/>
+            <ellipse cx="752" cy="286" rx="20" ry="40" transform="rotate(8 752 286)" fill="#33231a"/>
+            <path d="M450 306 C 440 176 512 92 604 90 C 700 88 768 168 756 306 C 752 368 724 410 684 424 C 644 436 562 436 522 424 C 482 410 454 368 450 306 Z" fill="url(#s7-nape)"/>
+            <path d="M452 300 C 446 190 512 104 600 96" stroke="#d99a5c" stroke-width="5" fill="none" opacity=".42" filter="url(#s7-soft)"/>
+            <path d="M268 664 C 330 616 430 596 512 588" stroke="#c48a55" stroke-width="6" fill="none" opacity=".35" filter="url(#s7-soft)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 2, How it works V1 (r5-b) in the dark: track and page dark, the stage stays saffron, step 4 is the dark globe. -->
+  <section class="section how how6">
+    <div class="wrap v1">
+      <h2 class="display h2">From script to video</h2>
+      <div class="v1__track" role="tablist" aria-label="How it works">
+        <div class="ruler" aria-hidden="true"><span>0:00</span><span>0:06</span><span>0:13</span><span>0:19</span><span>0:24</span></div>
+        <div class="blocks">
+          <button class="blk" data-n="1" role="tab"><b>01</b><span class="display">Listen</span></button>
+          <button class="blk" data-n="2" role="tab"><b>02</b><span class="display">Record</span></button>
+          <button class="blk" data-n="3" role="tab"><b>03</b><span class="display">Add captions</span></button>
+          <button class="blk" data-n="4" role="tab"><b>04</b><span class="display">Post it</span></button>
+        </div>
+        <i class="head" aria-hidden="true"><img src="assets/brand/d1-symbol-small.svg" alt=""></i>
+      </div>
+      <div class="v1__stage" role="tabpanel">
+        <i class="v1__line" aria-hidden="true"></i>
+        <div class="v1__say">
+          <p class="v1__label" data-step="1"><i>01</i>Listen</p><p class="v1__label" data-step="2"><i>02</i>Record</p><p class="v1__label" data-step="3"><i>03</i>Add captions</p><p class="v1__label" data-step="4"><i>04</i>Post it</p>
+          <p class="display" data-step="1">Hear your script read out&nbsp;loud.</p>
+          <p class="display" data-step="2">One sentence at a time, or in one&nbsp;go.</p>
+          <p class="display" data-step="3">In your script’s words, timed to your&nbsp;voice.</p>
+          <p class="display" data-step="4">Share your video with the&nbsp;world.</p>
+        </div>
+        <div class="v1__disc" aria-hidden="true"></div>
+        <div class="phone v1__phone" aria-hidden="true"><div class="screen">
+          <img data-step="1" src="../../site-screens/app/home-step-listen.png" alt="">
+          <img data-step="2" class="darkness" src="../../site-screens/app/home-step-record.png" alt="">
+          <img data-step="3" src="../../site-screens/app/tools-captions-hero.png" alt="">
+        </div></div>
+        <!-- Step 4: Tim's real take spreading around a dark globe (S4-a). -->
+        <div class="world" aria-hidden="true">
+          <svg viewBox="0 0 600 560">
+            <defs><clipPath id="globe-clip"><circle cx="300" cy="260" r="200"/></clipPath></defs>
+            <g class="globe">
+              <circle class="globe__body" cx="300" cy="260" r="200"/>
+              <g class="globe__grid" clip-path="url(#globe-clip)">
+                <ellipse cx="300" cy="260" rx="200" ry="44"/><ellipse cx="300" cy="160" rx="173" ry="36"/><ellipse cx="300" cy="360" rx="173" ry="36"/><ellipse cx="300" cy="87" rx="100" ry="20"/><ellipse cx="300" cy="433" rx="100" ry="20"/>
+                <ellipse cx="300" cy="260" rx="70" ry="200"/><ellipse cx="300" cy="260" rx="140" ry="200"/><ellipse cx="300" cy="260" rx="188" ry="200"/><line x1="300" y1="60" x2="300" y2="460"/>
+              </g>
+              <circle class="globe__rim" cx="300" cy="260" r="190"/>
+              <g><circle class="gglow lit" cx="196" cy="168" r="17"/><circle class="gdot lit" cx="196" cy="168" r="8"/><circle class="gglow lit" cx="414" cy="150" r="17"/><circle class="gdot lit" cx="414" cy="150" r="8"/><circle class="gglow lit late" cx="452" cy="300" r="17"/><circle class="gdot lit late" cx="452" cy="300" r="8"/><circle class="gglow lit late" cx="160" cy="300" r="17"/><circle class="gdot lit late" cx="160" cy="300" r="8"/><circle class="gglow lit late" cx="330" cy="112" r="17"/><circle class="gdot lit late" cx="330" cy="112" r="8"/><circle class="gglow lit late" cx="250" cy="236" r="17"/><circle class="gdot lit late" cx="250" cy="236" r="8"/></g>
+            </g>
+            <path class="arc-under arc--tl" d="M286,300 Q150,296 72,198"/><path class="arc-under arc--tr" d="M314,300 Q460,296 528,194"/><path class="arc-under arc--r" d="M372,392 Q446,392 502,352"/><path class="arc-under arc--l" d="M228,392 Q160,392 98,370"/><path class="arc arc--tl" d="M286,300 Q150,296 72,198"/><path class="arc arc--tr" d="M314,300 Q460,296 528,194"/><path class="arc arc--r" d="M372,392 Q446,392 502,352"/><path class="arc arc--l" d="M228,392 Q160,392 98,370"/>
+            <g><path class="spark" transform="translate(150 44) scale(1.1)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/><path class="spark" transform="translate(586 238) scale(.9)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/><path class="spark" transform="translate(28 250) scale(.8)" d="M0,-11 C1.2,-2.4 2.4,-1.2 11,0 C2.4,1.2 1.2,2.4 0,11 C-1.2,2.4 -2.4,1.2 -11,0 C-2.4,-1.2 -1.2,-2.4 0,-11Z"/></g>
+          </svg>
+          <div class="wt wt--tl"><img src="assets/post/take-hi.png" width="450" height="800" alt=""></div><div class="wt wt--tr"><img src="assets/post/take-name.png" width="450" height="800" alt=""></div><div class="wt wt--r"><img src="assets/post/take-street.png" width="450" height="800" alt=""></div><div class="wt wt--l"><img src="assets/post/take-first.png" width="450" height="800" alt=""></div><div class="wt wt--main"><img src="assets/post/take-first.png" width="450" height="800" alt=""></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 3: the banner, round 8: a light paper ground in the light version (dark on ?foot=dark), centred; the privacy promise moved to the footer. "For" and one audience word in a saffron box that changes every 2.2 s, looping; hover, focus or a tap on the word pauses it (WCAG 2.2.2), no visible button. -->
+  <section class="band6" aria-labelledby="band-h">
+    <div class="wrap">
+      <div class="band6__inner">
+        <p class="display band6__kicker">Say what you wanna&nbsp;say. To the world.</p>
+        <h2 class="display band6__for" id="band-h"><span>For</span><span class="w6" data-bf="1"><span>language learners</span></span><span class="w6 w6--mid" data-bf="2"><span>language learners</span><span>teachers</span></span><span class="w6" data-bf="3"><span>job seekers</span></span><span class="w6" data-bf="still" hidden></span></h2>
+        <p class="chips6"><span>language learners</span><span>teachers</span><span>creators</span><span>founders</span><span>job seekers</span><span>shy people</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot6">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot__brand"><img class="lk-light" src="assets/brand/d1-lockup-light.svg" alt="Sayfie"><img class="lk-dark" src="assets/brand/sayfie-lockup-horizontal-dark.svg" alt=""><p class="foot__name">Sayfie: English on Camera</p><p class="foot__promise"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Your voice and your videos stay on your phone. No account needed. No tracking.</p></div>
+      <div class="foot__cols">
+        <div><p class="foot__h">Product</p><ul><li><a href="#">Tools</a></li><li><a href="#">Pricing</a></li><li><a href="#">Android <small>Coming</small></a></li></ul></div>
+        <div><p class="foot__h">Company</p><ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Press kit</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><p class="foot__h">Help</p><ul><li><a href="#">Help center</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+      </div>
+      <p class="foot__legal">© 2026 Sayfie</p>
+    </div>
+  </div>
+</footer>
+<script>
+const st = +document.documentElement.dataset.state;
+document.querySelectorAll('.blk').forEach((el) => { const n = +el.dataset.n; el.classList.toggle('done', n < st); el.classList.toggle('on', n === st); });
+</script>
+<script src="page.js"></script>
+</body>
+</html>

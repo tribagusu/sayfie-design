@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Round 10 sheet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #3a3a3a; color: #f4f0e8; width: 1600px; padding: 28px 28px 32px; }
+h1 { font: 800 38px/1.05 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+h2 { font: 800 24px/1.1 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; margin: 34px 0 10px; }
+.sub { font-size: 17px; font-weight: 600; color: #d6d1c7; margin: 6px 0 22px; max-width: 1440px; line-height: 1.45; }
+h3 { font: 800 16px/1.2 "Jakarta", sans-serif; margin-bottom: 8px; color: #d6d1c7; }
+img { display: block; height: auto; border-radius: 8px; }
+.row { display: flex; gap: 24px; margin-top: 26px; align-items: flex-start; }
+.st { display: grid; grid-template-columns: 760px 300px; gap: 18px 24px; align-items: start; }
+.m img { border-radius: 16px; }
+section[hidden] { display: none; }
+</style></head>
+<body>
+<section data-k="first" hidden><h1>Round 10c, first screen: the ribbon rises to the right</h1><p class="sub">The founder's call: every saffron ribbon and word box tilts 1.5deg counter-clockwise (rotate(-1.5deg)), the left side lower, the right side higher, so the words rise to the right. The live site's clockwise tilt is not kept. Everything else on the first screen is round 9b: the paper body, the real scene, the header.</p>
+<div class="row"><div><h3>1440</h3><img decoding="sync" width="760" height="475" src="../exports/parts/small/r10-first-1440-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r10-first-390-240.png" alt=""></div><div class="m"><h3>360</h3><img decoding="sync" width="222" height="493" src="../exports/parts/small/r10-first-360-222.png" alt=""></div></div></section>
+<section data-k="band" hidden><h1>Round 10c, the dark ending: a straight edge and the banner in three lines</h1><p class="sub">The #1e1e1e block (banner and footer, grain only here) now meets the paper on a straight, full-width line, on every page. The banner reads from the top: "Let's go," in ivory at about three quarters of the box, the saffron word box still the biggest thing, then the closing sentence, a little larger, on one line from 1024 and on two below it (broken between the two sentences), "Say what you wanna say. To the world!" with "To the world!" in saffron text, tilted like the hero ribbon. Since round 10c the box and "To the world!" rise to the right (rotate(-1.5deg)). No chips. The footer is unchanged.</p>
+<div class="row"><div><h3>1440, frame 1</h3><img decoding="sync" width="760" height="478" src="../exports/parts/small/r10-band-1-760.png" alt=""></div><div class="m"><h3>390, frame 1</h3><img decoding="sync" width="300" height="577" src="../exports/parts/small/r10-band-390-1-300.png" alt=""></div><div class="m"><h3>360, frame 1</h3><img decoding="sync" width="277" height="577" src="../exports/parts/small/r10-band-360-1-277.png" alt=""></div></div>
+<div class="row"><div><h3>Home 1440</h3><img decoding="sync" width="360" height="658" src="../exports/parts/small/r10-home-1440-360.png" alt=""></div><div class="m"><h3>Home 390</h3><img decoding="sync" width="180" height="1076" src="../exports/parts/small/r10-home-390-180.png" alt=""></div></div></section>
+<section data-k="states" hidden><h1>Round 10c, the word box: three words, the slide, and reduced motion</h1><p class="sub">The box takes the width of its word, centred; its row has a fixed height. "Let's go," and the tagline are rows of their own, so they never move when the word changes: every frame below is the same height and the two lines sit at the same place. Reduced motion shows one word, still, with no slide.</p>
+<div class="st">
+<div><h3>"language learners" (the longest)</h3><img decoding="sync" width="760" height="201" src="../exports/parts/small/r10-state-1-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="300" height="154" src="../exports/parts/small/r10-state-390-1-300.png" alt=""></div>
+<div><h3>"job seekers"</h3><img decoding="sync" width="760" height="201" src="../exports/parts/small/r10-state-3-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="300" height="154" src="../exports/parts/small/r10-state-390-3-300.png" alt=""></div>
+<div><h3>"teachers" (the shortest)</h3><img decoding="sync" width="760" height="201" src="../exports/parts/small/r10-state-4-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="300" height="154" src="../exports/parts/small/r10-state-390-4-300.png" alt=""></div>
+<div><h3>Mid-slide, "language learners" leaving, "teachers" arriving, the width easing</h3><img decoding="sync" width="760" height="201" src="../exports/parts/small/r10-state-2-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="300" height="154" src="../exports/parts/small/r10-state-390-2-300.png" alt=""></div>
+<div><h3>Reduced motion: one word, still</h3><img decoding="sync" width="760" height="201" src="../exports/parts/small/r10-state-still-760.png" alt=""></div><div class="m"><h3>390</h3><img decoding="sync" width="300" height="154" src="../exports/parts/small/r10-state-390-still-300.png" alt=""></div>
+</div></section>
+<script>const k = new URLSearchParams(location.search).get('k') || 'band'; document.querySelector(`[data-k="${k}"]`).hidden = false; document.body.setAttribute('data-h', document.documentElement.scrollHeight);</script>
+</body></html>

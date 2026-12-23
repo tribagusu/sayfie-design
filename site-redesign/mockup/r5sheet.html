@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Round 5 sheet</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body { background: #ece7dc; color: #33302a; width: 1600px; padding: 28px 28px 32px; }
+h1 { font: 800 38px/1.05 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; letter-spacing: -.02em; }
+h2 { font: 800 26px/1.1 "Bricolage", sans-serif; font-variation-settings: "opsz" 96; margin-bottom: 12px; }
+.sub { font-size: 17px; font-weight: 600; color: #57534a; margin: 6px 0 22px; }
+h3 { font: 800 17px/1.1 "Jakarta", sans-serif; margin-bottom: 8px; }
+img { display: block; height: auto; border-radius: 8px; box-shadow: 0 8px 24px -12px rgba(0,0,0,.4); }
+.g2 { display: grid; grid-template-columns: repeat(2, 760px); gap: 22px 24px; }
+.firstm { display: flex; gap: 24px; margin-top: 24px; }
+.firstm > div { display: flex; gap: 20px; width: 760px; }
+.m img { border-radius: 16px; border: 3px solid #2e2008; }
+.posts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+.prow { display: flex; gap: 20px; align-items: start; } .stack { display: grid; gap: 14px; }
+section[hidden] { display: none; }
+</style></head>
+<body>
+<section data-k="first" hidden>
+  <h1>First screens: 5-A and 5-B</h1><p class="sub">Left 5-A (round 1's home-a kept). Right 5-B (round 4's style). Both: centred nav, the ribbon tilted 1.5deg, no hero sticker.</p>
+  <div class="g2"><div><h2>5-A, calm</h2><img decoding="sync" width="760" height="475" src="../exports/parts/small/r5-first-a.png"></div><div><h2>5-B, sticker style</h2><img decoding="sync" width="760" height="475" src="../exports/parts/small/r5-first-b.png"></div></div>
+  <div class="firstm"><div class="m"><h3>5-A at 390</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r5-first-390-a.png"></div><div class="m"><h3>5-B at 390</h3><img decoding="sync" width="240" height="519" src="../exports/parts/small/r5-first-390-b.png"></div></div>
+</section>
+<section data-k="post" hidden>
+  <h1>Step 4, the dark globe (S4-a)</h1><p class="sub">The stage only, three motion frames at 1440, then the end at 390. The frame 3 picture is the reduced-motion still.</p>
+  <div class="posts"><div class="pcol"><h2>5-A, cream stage</h2><div class="prow"><div class="stack"><div><h3>Start: the take is posted</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-a-1.png"></div><div><h3>Middle: copies travel out</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-a-2.png"></div><div><h3>End, also the still</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-a-3.png"></div></div><div class="m"><h3>390, end</h3><img decoding="sync" width="240" height="400" src="../exports/parts/small/r5-post-a-390.png"></div></div></div><div class="pcol"><h2>5-B, saffron stage</h2><div class="prow"><div class="stack"><div><h3>Start: the take is posted</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-b-1.png"></div><div><h3>Middle: copies travel out</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-b-2.png"></div><div><h3>End, also the still</h3><img decoding="sync" width="500" height="194" src="../exports/parts/small/r5-post-b-3.png"></div></div><div class="m"><h3>390, end</h3><img decoding="sync" width="240" height="400" src="../exports/parts/small/r5-post-b-390.png"></div></div></div></div>
+</section>
+<section data-k="close" hidden>
+  <h1>Closing band and footer: ribbon and mark options</h1><p class="sub">No mark on an ink tile anywhere. The footer moves onto paper with the colour lockup, so it needs no new asset.</p>
+  <div class="g2"><div><h3>1. Light ribbon, white-tile mark (proposed variant). Recommended</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r5-close-light.png"></div><div><h3>2. Ink ribbon, the white one-colour master (exists, approved)</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r5-close-ink-master.png"></div><div><h3>3. Light ribbon, no mark</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r5-close-light-none.png"></div><div><h3>4. 5-A: light ribbon, no mark, calm pills</h3><img decoding="sync" width="760" height="429" src="../exports/parts/small/r5-close-a.png"></div></div>
+  <div class="firstm"><div class="m"><h3>Option 1 at 390</h3><img decoding="sync" width="300" height="668" src="../exports/parts/small/r5-close-390.png"></div></div>
+</section>
+<script>const k = new URLSearchParams(location.search).get('k') || 'first'; document.querySelector(`[data-k="${k}"]`).hidden = false; document.body.setAttribute('data-h', document.documentElement.scrollHeight);</script>
+</body></html>

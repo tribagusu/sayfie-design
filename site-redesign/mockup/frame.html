@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>frame</title>
+<style>html,body{margin:0;padding:0;background:#fff}iframe{display:block;border:0;width:390px}</style></head>
+<body>
+<!-- Mockup only: headless Chrome will not open a window narrower than about 500px, so the narrow renders load the page in an iframe of that width (390 unless ?fw= says otherwise). -->
+<script>
+const q = new URLSearchParams(location.search);
+const f = document.createElement('iframe');
+const inner = new URLSearchParams(q); inner.delete('src'); inner.delete('h'); inner.delete('fw');
+f.src = q.get('src') + '?' + inner;
+f.style.height = (q.get('h') || 844) + 'px';
+f.style.width = (q.get('fw') || 390) + 'px';
+document.body.appendChild(f);
+addEventListener('message', (e) => { if (e.data && e.data.h) { if (q.get('h') === 'full') f.style.height = e.data.h + 'px'; document.body.setAttribute('data-h', e.data.h); } });
+</script>
+</body></html>

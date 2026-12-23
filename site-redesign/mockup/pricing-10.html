@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing: Sayfie (round 10)</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="r6.css">
+<link rel="stylesheet" href="r7.css">
+<link rel="stylesheet" href="r8.css">
+<link rel="stylesheet" href="r9.css">
+<link rel="stylesheet" href="r10.css">
+<script>{ const q = new URLSearchParams(location.search), d = document.documentElement; d.dataset.state = q.get('state') || '1'; d.dataset.frame = q.get('frame') || '3'; d.dataset.hero = q.get('hero') || 'h7'; d.dataset.nav = q.get('nav') || 'n2'; d.dataset.band = q.get('band') || '1'; d.dataset.bandbg = q.get('bandbg') || 'dark'; for (const k of ['only', 'dl', 'listen']) if (q.get(k)) d.dataset[k] = q.get(k); }</script>
+</head>
+<body class="page-pricing page-light">
+
+<header class="nav6">
+  <div class="wrap nav6__bar">
+    <a href="#" class="nav6__brand" aria-label="Sayfie home"><img class="desktop-only" src="assets/brand/d1-lockup-light.svg" alt="Sayfie"><img class="phone-only" src="assets/brand/d1-lockup-light-small.svg" alt="Sayfie"></a>
+    <nav class="nav6__links desktop-only" aria-label="Main">
+      <button class="nav__link" aria-expanded="false">Tools <b class="count">12</b> <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="#" class="nav__link" aria-current="page">Pricing</a>
+    </nav>
+    <button class="dl desktop-only" aria-disabled="true" aria-describedby="tip-nav"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download<span class="dl__tip" role="tooltip" id="tip-nav"><i></i>Coming soon on iOS</span></button>
+    <button class="nav6__menu phone-only" aria-label="Open the menu" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<!-- Phone menu, open: a full-screen paper sheet, the 12 tools as text. -->
+<div class="sheet phone-only" role="dialog" aria-label="Menu">
+  <div class="sheet__bar"><img src="assets/brand/d1-lockup-light-small.svg" alt="Sayfie"><button class="nav6__menu" aria-label="Close the menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg></button></div>
+  <div class="sheet__body">
+    <p class="sheet__h">Practise and record</p>
+    <ul class="sheet__list"><li><a href="#">Listen</a></li><li><a href="#">Split take</a></li><li><a href="#">Full take</a></li><li><a href="#">Thumb scroll</a></li><li><a href="#">Dual camera</a></li></ul>
+    <p class="sheet__h">Edit</p>
+    <ul class="sheet__list"><li><a href="#">Trim</a></li><li><a href="#">Captions</a></li><li><a href="#">Cover</a></li><li><a href="#">Frame</a></li><li><a href="#">Overlay</a></li></ul>
+    <p class="sheet__h">Keep</p>
+    <ul class="sheet__list"><li><a href="#">Day 1 vs today</a></li><li><a href="#">Storage</a></li></ul>
+    <div class="sheet__foot"><a href="#">See all tools</a><a href="#">Pricing</a></div>
+  </div>
+  <div class="sheet__dl"><button class="dl" aria-disabled="true" aria-describedby="tip-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download</button><span class="dl__tip" id="tip-menu"><i></i>Coming soon on iOS</span></div>
+</div>
+
+
+
+<main>
+  <!-- Screen 1: the answer and the two plans. Round 7 dark: Free is the one saffron field of the page; Pro is a dark card with a saffron edge. -->
+  <section class="section phero pr-hero">
+    <div class="wrap grid pr-hero__grid">
+      <div class="pr-hero__text">
+        <h1 class="display phero__h1">Free, with<br><mark class="ribbon">every tool.</mark></h1>
+        <p class="phero__lead">Pro adds the AI voice, 1080p saves and longer takes. Try it free for 1&nbsp;month.</p>
+        <button class="dl dl--lg phone-only" aria-disabled="true" aria-describedby="tip-hero"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>Download<span class="dl__tip" role="tooltip" id="tip-hero"><i></i>Coming soon on iOS</span></button>
+      </div>
+      <div class="plans">
+        <article class="plan plan--free" aria-labelledby="plan-free">
+          <h2 class="display plan__name" id="plan-free">Free</h2>
+          <p class="display plan__price">$0</p>
+          <ul class="plan__list">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Every tool, with no watermark</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Listen with the iPhone voice</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Unlimited scripts and takes</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Takes up to 9 minutes</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Save and share in 720p</li>
+          </ul>
+        </article>
+        <article class="plan plan--pro" aria-labelledby="plan-pro">
+          <h2 class="display plan__name" id="plan-pro">Pro</h2>
+          <p class="display plan__price">Monthly or yearly</p>
+          <p class="plan__trial">1 month free. Then it renews unless you&nbsp;cancel.</p>
+          <p class="plan__plus">Everything in Free, plus:</p>
+          <ul class="plan__list">
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>A natural AI voice reads your script in Listen, about 30 minutes a month</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Save and share in 1080p, including every take you’ve already recorded</li>
+            <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Record takes longer than 9 minutes</li>
+          </ul>
+          
+        </article>
+      </div>
+      <p class="plans__note">Your price is shown in the App Store, in your currency.</p>
+    </div>
+  </section>
+
+  <!-- Screen 2: the questions, one open. Native details/summary: works without JavaScript. -->
+  <section class="section faq">
+    <div class="wrap grid faq__grid">
+      <h2 class="display h2 faq__h2">Questions about plans</h2>
+      <div class="faq__list">
+        <details class="qa" open><summary>Is Pro a subscription?<i aria-hidden="true"></i></summary><p>Yes. Pro is monthly or yearly, paid through the App Store. You can cancel in your Apple ID’s subscriptions, at least 24 hours before it renews.</p></details>
+        <details class="qa"><summary>Is there a free trial?<i aria-hidden="true"></i></summary><p>Yes. Pro is free for 1 month, once per Apple ID, with about 5 minutes of AI voice. If you allow notifications, Sayfie reminds you 3 days before it ends. Then the plan you chose starts, unless you cancel.</p></details>
+        <details class="qa"><summary>What does Pro add?<i aria-hidden="true"></i></summary><p>The AI voice in Listen, saving and sharing in 1080p, and takes longer than 9 minutes. Every tool is free without it, with no watermark.</p></details>
+        <details class="qa"><summary>How does the AI voice work?<i aria-hidden="true"></i></summary><p>A natural AI voice reads your script in Listen, in the voice and accent you pick. Pro includes 300 credits a month: 1 credit is 100 characters of your script, about 30 minutes of audio in all. The audio stays on your phone.</p></details>
+        <details class="qa"><summary>What leaves my phone?<i aria-hidden="true"></i></summary><p>Your voice and your videos never do. When you tap Make AI voice, your script’s text is sent to our server to make the audio. Our <a href="#">Privacy Policy</a> names the voice provider and what it keeps.</p></details>
+        <details class="qa"><summary>What happens if I cancel?<i aria-hidden="true"></i></summary><p>Pro stays on until the end of the period you paid for. Everything you made stays: AI audio keeps playing, and long takes stay whole. New saves go back to 720p.</p></details>
+        <details class="qa"><summary>Will a free tool ever move to Pro?<i aria-hidden="true"></i></summary><p>No. What is free now stays free.</p></details>
+        <details class="qa"><summary>Can I get a refund?<i aria-hidden="true"></i></summary><p>Apple handles every payment, so refunds go through Apple, at reportaproblem.apple.com.</p></details>
+        <details class="qa"><summary>I have a new iPhone. How do I get Pro back?<i aria-hidden="true"></i></summary><p>Sign in with the same Apple ID, open Sayfie and tap Restore Purchases.</p></details>
+        <details class="qa"><summary>Is there a watermark on Free?<i aria-hidden="true"></i></summary><p>No. There is no watermark on any plan.</p></details>
+        <details class="qa"><summary>Does Pro carry over to Android?<i aria-hidden="true"></i></summary><p>No. Pro bought on iPhone, through the App Store, doesn’t unlock Android.</p></details>
+        <details class="qa"><summary>Which phones does Sayfie work on?<i aria-hidden="true"></i></summary><p>iPhones with iOS 18 or later. Android is coming.</p></details>
+      </div>
+    </div>
+  </section>
+
+<!-- Screen 3: the banner, round 10: the dark ending block (#1e1e1e, straight full-width top edge) with the footer, centred, three lines: "Let's go," / the saffron word box (one audience word, changing every 2.2 s) / "Say what you wanna say. To the world!". Hover, focus on the heading or a tap pauses it (WCAG 2.2.2), no visible button. -->
+  <section class="band6" aria-labelledby="band-h">
+    <div class="wrap">
+      <div class="band6__inner">
+        <h2 class="display band10" id="band-h" tabindex="0">
+          <span class="vh">Let's go, language learners, teachers, creators, founders, job seekers and shy people. Say what you wanna say. To the world!</span>
+          <span class="band10__go" aria-hidden="true">Let's go,</span>
+          <span class="band10__slot" aria-hidden="true"><span class="w6" data-bf="1"><span>language learners</span></span><span class="w6 w6--mid" data-bf="2"><span>language learners</span><span>teachers</span></span><span class="w6" data-bf="3"><span>job seekers</span></span><span class="w6" data-bf="4"><span>teachers</span></span><span class="w6" data-bf="still"><span>language learners</span></span></span>
+          <span class="band10__tag" aria-hidden="true"><span class="band10__say">Say what you wanna&nbsp;say.</span> <span class="band10__world">To&nbsp;the&nbsp;world!</span></span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot6">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot__brand"><img src="assets/brand/sayfie-lockup-horizontal-dark.svg" alt="Sayfie"><p class="foot__name">Sayfie: English on Camera</p><p class="foot__promise"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Your voice and your videos stay on your phone. No account needed. No tracking.</p></div>
+      <div class="foot__cols">
+        <div><p class="foot__h">Product</p><ul><li><a href="#">Tools</a></li><li><a href="#">Pricing</a></li><li><a href="#">Android <small>Coming</small></a></li></ul></div>
+        <div><p class="foot__h">Company</p><ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Press kit</a></li><li><a href="#">Contact</a></li></ul></div>
+        <div><p class="foot__h">Help</p><ul><li><a href="#">Help center</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+      </div>
+      <p class="foot__legal">© 2026 Sayfie</p>
+    </div>
+  </div>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
